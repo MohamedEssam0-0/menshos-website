@@ -3739,8 +3739,11 @@
                 var headerH = (document.querySelector('header') || {}).offsetHeight || 0;
                 var menuNav = document.querySelector('.menu-nav');
                 var navH = menuNav ? menuNav.offsetHeight : 0;
+                // The category bar is sticky: once it is stuck, its own position is "wherever you are",
+                // so measure from the menu content that follows it instead.
+                if (target === menuNav) target = document.getElementById('menu-body');
                 // Only add sticky menu-nav offset when it's actually visible (in menu section)
-                var inMenu = target.closest('#menu-body') !== null || target.id.startsWith('sec-');
+                var inMenu = target.id === 'menu-body' || target.closest('#menu-body') !== null || target.id.startsWith('sec-');
                 var offset = headerH + (inMenu ? navH : 0) + 8;
                 var top = target.getBoundingClientRect().top + window.scrollY - offset;
                 window.scrollTo({ top: Math.max(0, top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
