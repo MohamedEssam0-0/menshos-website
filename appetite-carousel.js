@@ -130,8 +130,8 @@
     document.querySelector("#appetite-previous").addEventListener("click", () => selectProduct(activeIndex - 1));
     document.querySelector("#appetite-next").addEventListener("click", () => selectProduct(activeIndex + 1));
     carousel.setAttribute("aria-label", lang === "ar" ? "اختار مزاجك، تلات أصناف" : "Choose your craving, three dishes");
-    document.querySelector("#appetite-previous").setAttribute("aria-label", lang === "ar" ? "الصنف اللي قبله" : "Previous dish");
-    document.querySelector("#appetite-next").setAttribute("aria-label", lang === "ar" ? "الصنف اللي بعده" : "Next dish");
+    document.querySelector("#appetite-previous").setAttribute("aria-label", lang === "ar" ? "الصنف السابق" : "Previous dish");
+    document.querySelector("#appetite-next").setAttribute("aria-label", lang === "ar" ? "الصنف التالي" : "Next dish");
 
     carousel.addEventListener("keydown", event => {
         if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
