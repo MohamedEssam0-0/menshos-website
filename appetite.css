@@ -84,7 +84,7 @@ header .cart-btn:hover{background:#ffe04a}
 [lang="en"] .appetite-links{justify-content:flex-end}
 [lang="en"] .appetite-product h2{font-family:'Barlow Condensed',sans-serif;font-size:25px}
 [lang="en"] .cat-name,[lang="en"] #bestsellers .sec-title{font-family:'Barlow Condensed',sans-serif;letter-spacing:.02em}
-@media(hover:hover) and (pointer:fine){.appetite-food:hover img{transform:translateY(-8px) rotate(2deg)}.appetite-arrow:hover{background:#ffffff12;border-color:var(--yellow)}.appetite-order:hover{background:#ffe04a;transform:translateY(-2px)}.icard:hover{border-color:#ffd10070;transform:translateY(-3px)}}
+@media(hover:hover) and (pointer:fine){.appetite-food:hover img{transform:translateY(-8px) rotate(2deg)}.appetite-arrow:hover{background:#ffffff12;border-color:var(--yellow)}.appetite-order:hover{background:#ffe04a}.icard:hover{border-color:#ffd10070;transform:translateY(-3px)}}
 @media(min-width:1500px){.appetite-stage{--stage-height:450px}.appetite-hero{padding-top:25px;padding-bottom:50px}}
 @media(max-width:1100px) and (min-width:769px){header nav{gap:1rem}header .hdr-right{gap:.65rem}.appetite-hero{grid-template-columns:38% 62%;padding-top:35px}.appetite-copy{padding-inline-end:6%}.appetite-copy h1{font-size:clamp(77px,9vw,100px)}.appetite-description{font-size:14px}.appetite-links{gap:15px;flex-wrap:wrap}.appetite-stage{--stage-height:340px}.appetite-selection{width:300px}.card-grid{gap:15px}.icard-body{padding:13px}.icard-name{font-size:14px}}
 @media(max-width:768px){
@@ -599,13 +599,16 @@ html[lang] .go-arrow.up{transform:rotate(-45deg)}
 .empty-basket-action .go-arrow{vertical-align:middle}
 /* Hover sticks after a tap on touch screens, so the swap only runs where a real hover exists. */
 @media(hover:hover){
- :is(a,button):is(:hover,:focus-visible)>.go-arrow{--chip:var(--yellow);--ink:#080808}
- :is(.appetite-menu-link,.appetite-order,.wa-btn,.empty-basket-action):is(:hover,:focus-visible)>.go-arrow{--chip:#080808;--ink:var(--yellow)}
- :is(a,button):is(:hover,:focus-visible)>.go-arrow::before{translate:160% -160%}
- :is(a,button):is(:hover,:focus-visible)>.go-arrow::after{translate:0 0}
+ :is(a,button):hover:not(:disabled)>.go-arrow{--chip:var(--yellow);--ink:#080808}
+ :is(.appetite-menu-link,.appetite-order,.wa-btn,.empty-basket-action):hover:not(:disabled)>.go-arrow{--chip:#080808;--ink:var(--yellow)}
+ :is(a,button):hover:not(:disabled)>.go-arrow::before{translate:160% -160%}
+ :is(a,button):hover:not(:disabled)>.go-arrow::after{translate:0 0}
 }
-:disabled>.go-arrow{--chip:color-mix(in srgb,currentColor 15%,transparent);--ink:currentColor}
-:disabled>.go-arrow::before{translate:none}:disabled>.go-arrow::after{translate:-160% 160%}
+/* Keyboard focus gets the same swap on every device; a disabled button never does. */
+:is(a,button):focus-visible:not(:disabled)>.go-arrow{--chip:var(--yellow);--ink:#080808}
+:is(.appetite-menu-link,.appetite-order,.wa-btn,.empty-basket-action):focus-visible:not(:disabled)>.go-arrow{--chip:#080808;--ink:var(--yellow)}
+:is(a,button):focus-visible:not(:disabled)>.go-arrow::before{translate:160% -160%}
+:is(a,button):focus-visible:not(:disabled)>.go-arrow::after{translate:0 0}
 
 /* ── Button motion ──
    Uses the separate translate / scale / rotate properties on purpose: transform already carries state
@@ -614,7 +617,7 @@ html[lang] .go-arrow.up{transform:rotate(-45deg)}
  :is(.appetite-menu-link,.appetite-call,.appetite-order,.appetite-arrow,.appetite-text-link,.appetite-directions,.appetite-guide-basket,.appetite-back-top,.icard-btn,#menu-body .icard-btn,.modal-add-btn,.wa-btn,.empty-basket-action,.pay-opt,.drawer .pay-opt,.mtab,.qbtn,.modal-qty-btn,.modal-close,.drw-close,.drw-clear,.ci-edit,.ci-del,.lang-btn,.cart-btn,.mob-btn,.scroll-up,.contact-trigger){transition:translate .22s cubic-bezier(.2,.8,.2,1),scale .16s cubic-bezier(.2,.8,.2,1),rotate .3s cubic-bezier(.2,.8,.2,1),transform .25s,opacity .25s,background-color .2s,color .2s,border-color .2s,box-shadow .25s}
  .appetite-arrow svg{transition:translate .25s cubic-bezier(.2,.8,.2,1)}
  @media(hover:hover) and (pointer:fine){
-  :is(.appetite-menu-link,.appetite-call,.appetite-directions,.icard-btn,.modal-add-btn,.wa-btn,.empty-basket-action):hover:not(:disabled){translate:0 -2px}
+  :is(.appetite-menu-link,.appetite-call,.appetite-order,.appetite-directions,.icard-btn,.modal-add-btn,.wa-btn,.empty-basket-action):hover:not(:disabled){translate:0 -2px}
   :is(.appetite-menu-link,.appetite-order,.icard-btn,.modal-add-btn,.wa-btn,.empty-basket-action):hover:not(:disabled){box-shadow:0 10px 24px -12px #ffd100b0}
   .pay-opt:hover{translate:0 -1px}
   :is(.qbtn,.modal-qty-btn,.ci-edit,.ci-del,.lang-btn,.cart-btn,.scroll-up,.contact-trigger,.appetite-arrow):hover{scale:1.08}
