@@ -33,7 +33,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="MENSHOS Restaurant | مطعم منشوز — Dokki, Cairo">
     <meta property="og:description" content="فرايد تشيكن كريسبي، برجر، وينجز، ماك اند تشيز، حواوشي وأكتر · نادي الصيد، الدقي، القاهرة. Crispy chicken sandwiches, burgers, wings, mac & cheese, hawawshi & more · El Said Club, Dokki, Cairo.">
-    <meta property="og:image" content="https://menshos.netlify.app/images/lf1.jpg">
+    <meta property="og:image" content="https://menshos.netlify.app/images/renewal/lf1.webp">
     <meta property="og:image:alt" content="MENSHOS — Crispy Fried Chicken, Dokki Cairo">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -46,7 +46,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="MENSHOS Restaurant | مطعم منشوز — Dokki, Cairo">
     <meta name="twitter:description" content="فرايد تشيكن، برجر، وينجز، ماك اند تشيز وأكتر · نادي الصيد، الدقي، القاهرة. Fried chicken, burgers, wings & more · El Said Club, Dokki, Cairo.">
-    <meta name="twitter:image" content="https://menshos.netlify.app/images/lf1.jpg">
+    <meta name="twitter:image" content="https://menshos.netlify.app/images/renewal/lf1.webp">
 
     <!-- Restaurant structured data for Google -->
     <script type="application/ld+json">
@@ -82,9 +82,9 @@
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
       },
       "image": [
-        "https://menshos.netlify.app/images/lf1.jpg",
-        "https://menshos.netlify.app/images/fc1.jpg",
-        "https://menshos.netlify.app/images/b1.jpg"
+        "https://menshos.netlify.app/images/renewal/lf1.webp",
+        "https://menshos.netlify.app/images/renewal/fc1.webp",
+        "https://menshos.netlify.app/images/renewal/b1.webp"
       ],
       "hasMap": "https://maps.app.goo.gl/GD3JFvigdbrw57aB8",
       "sameAs": [
@@ -153,11 +153,6 @@
     </script>
     <script>
         history.scrollRestoration = 'manual';
-        // Strip any leftover hash so the browser cannot auto-scroll to it on load.
-        // This runs synchronously before the DOM is parsed, so it wins the race.
-        if (location.hash) {
-            history.replaceState(null, '', location.pathname + location.search);
-        }
     </script>
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cairo:wght@400;600;700;900&family=Barlow+Condensed:wght@700;900&display=swap"
@@ -352,67 +347,6 @@
             transform: scale(1.5);
         }
 
-        /* HERO */
-        .hero {
-            min-height: 88vh;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            align-items: center;
-            padding: 4rem 6vw;
-            gap: 3rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse 55% 70% at 65% 50%, rgba(255, 209, 0, .07) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .eyebrow {
-            font-family: 'Barlow Condensed', sans-serif;
-            font-size: .75rem;
-            font-weight: 700;
-            letter-spacing: .3em;
-            color: var(--yellow);
-            margin-bottom: .8rem;
-        }
-
-        .hero h1 {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: clamp(3.5rem, 7.5vw, 8rem);
-            line-height: .88;
-            letter-spacing: .02em;
-        }
-
-        /* In RTL mode the BiDi algorithm pulls trailing dots to the visual left.
-           Force LTR direction on the all-Latin h1 while keeping it right-aligned. */
-        [dir="rtl"] .hero h1 {
-            direction: ltr;
-            text-align: right;
-        }
-
-        .hero h1 .y {
-            color: var(--yellow);
-        }
-
-        .hero-sub {
-            margin: 1.4rem 0 2rem;
-            color: var(--gray);
-            font-size: .95rem;
-            line-height: 1.8;
-            max-width: 400px;
-        }
-
-        .btns {
-            display: flex;
-            gap: .8rem;
-            flex-wrap: wrap;
-        }
-
         .btn-y {
             background: var(--yellow);
             color: var(--black);
@@ -455,114 +389,6 @@
         .btn-o:hover {
             background: var(--yellow);
             color: var(--black);
-        }
-
-        .hero-phones {
-            margin-top: 1.5rem;
-            display: flex;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .hero-phones a {
-            color: var(--gray);
-            text-decoration: none;
-            font-size: .85rem;
-            font-weight: 700;
-            transition: color .2s;
-        }
-
-        .hero-phones a:hover {
-            color: var(--yellow);
-        }
-
-        .pickup-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: .35rem;
-            margin-top: 1rem;
-            background: rgba(255, 209, 0, .08);
-            border: 1px solid var(--yellow);
-            color: var(--yellow);
-            padding: 7px 15px;
-            font-size: clamp(13px, 1.6vw, 15px);
-            font-weight: 700;
-            letter-spacing: .07em;
-        }
-        @media (max-width: 768px) {
-            .pickup-tag { font-size: 13px; padding: 6px 13px; }
-        }
-
-        .hero-visual {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-box {
-            width: 100%;
-            max-width: 480px;
-            aspect-ratio: 1;
-            background: var(--card);
-            border: 1px solid var(--border);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: .7rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero-box::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at center, rgba(255, 209, 0, .07) 0%, transparent 70%);
-        }
-
-        .float-food {
-            font-size: 7rem;
-            animation: flt 3.5s ease-in-out infinite;
-            filter: drop-shadow(0 0 28px rgba(255, 209, 0, .35));
-        }
-
-        @keyframes flt {
-
-            0%,
-            100% {
-                transform: translateY(0)
-            }
-
-            50% {
-                transform: translateY(-14px)
-            }
-        }
-
-        .live-tag {
-            position: absolute;
-            top: 1rem;
-            right: 1rem;
-            background: var(--red);
-            color: #fff;
-            padding: .22rem .65rem;
-            font-family: 'Barlow Condensed', sans-serif;
-            font-weight: 700;
-            font-size: .7rem;
-            letter-spacing: .1em;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-
-            0%,
-            100% {
-                opacity: 1
-            }
-
-            50% {
-                opacity: .55
-            }
         }
 
         /* SECTION */
@@ -840,290 +666,6 @@
         .add-btn.added {
             background: #00c8a0 !important;
             color: #fff !important;
-        }
-
-        /* ABOUT */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 5rem;
-            align-items: center;
-        }
-
-        .about-img {
-            width: 100%;
-            aspect-ratio: 4/5;
-            background: var(--card);
-            border: 1px solid var(--border);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 8rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .about-img::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(ellipse at center, rgba(255, 209, 0, .08) 0%, transparent 70%);
-        }
-
-        .gbox {
-            position: absolute;
-            bottom: -1rem;
-            left: -1rem;
-            background: var(--yellow);
-            color: var(--black);
-            padding: 1.3rem;
-            max-width: 220px;
-        }
-
-        .gbox .gt {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 1.3rem;
-            line-height: 1.1;
-            margin-bottom: .2rem;
-        }
-
-        .gbox .gs {
-            font-size: .7rem;
-            font-weight: 700;
-            opacity: .7;
-        }
-
-        .about-h {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: clamp(2rem, 4vw, 3.2rem);
-            line-height: 1;
-            margin-bottom: 1.2rem;
-        }
-
-        .about-h .y {
-            color: var(--yellow);
-        }
-
-        .about-p {
-            color: var(--gray);
-            line-height: 1.8;
-            margin-bottom: 1rem;
-            font-size: .9rem;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.2rem;
-            margin-top: 2rem;
-        }
-
-        .stat {
-            border-right: 1px solid var(--border);
-            padding-right: 1.2rem;
-        }
-
-        .stat:last-child {
-            border: none;
-        }
-
-        .snum {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 2.2rem;
-            color: var(--yellow);
-            letter-spacing: .05em;
-            line-height: 1;
-        }
-
-        .slbl {
-            color: var(--gray);
-            font-size: .75rem;
-            margin-top: .2rem;
-        }
-
-        /* PICKUP */
-        .pickup-sec {
-            background: var(--yellow);
-            padding: 4rem 5vw;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-
-        .pl-lbl {
-            font-family: 'Barlow Condensed', sans-serif;
-            font-size: .7rem;
-            font-weight: 700;
-            letter-spacing: .3em;
-            color: rgba(0, 0, 0, .5);
-            margin-bottom: .4rem;
-            text-transform: uppercase;
-        }
-
-        .pl-h {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: clamp(2rem, 4vw, 3.2rem);
-            color: var(--black);
-            line-height: 1;
-            letter-spacing: .03em;
-            margin-bottom: .8rem;
-        }
-
-        .pl-sub {
-            color: rgba(0, 0, 0, .65);
-            font-size: .88rem;
-            line-height: 1.75;
-        }
-
-        .pboxes {
-            display: flex;
-            flex-direction: column;
-            gap: .9rem;
-        }
-
-        .pbox {
-            background: rgba(0, 0, 0, .08);
-            padding: .9rem 1.1rem;
-            display: flex;
-            align-items: center;
-            gap: .8rem;
-        }
-
-        .pbox-icon {
-            font-size: 1.3rem;
-        }
-
-        .pbox-lbl {
-            font-size: .62rem;
-            font-weight: 700;
-            letter-spacing: .1em;
-            text-transform: uppercase;
-            opacity: .75;
-            color: var(--black);
-        }
-
-        .pbox-val {
-            font-weight: 700;
-            color: var(--black);
-            font-size: .88rem;
-        }
-
-        .pickbtns {
-            display: flex;
-            gap: .7rem;
-            margin-top: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn-dk {
-            background: var(--black);
-            color: var(--yellow);
-            padding: .7rem 1.4rem;
-            font-family: 'Barlow Condensed', sans-serif;
-            font-weight: 900;
-            font-size: .85rem;
-            letter-spacing: .1em;
-            text-transform: uppercase;
-            border: none;
-            cursor: pointer;
-            clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
-            transition: all .2s;
-            text-decoration: none;
-            display: inline-block;
-        }
-
-        .btn-dk:hover {
-            background: #222;
-            transform: translateY(-2px);
-        }
-
-        /* FOOTER */
-        footer {
-            background: #050505;
-            border-top: 1px solid var(--border);
-            padding: 3.5rem 5vw 2rem;
-        }
-
-        .ftg {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 2.5rem;
-            margin-bottom: 2.5rem;
-        }
-
-        .ft-logo {
-            font-family: 'Bebas Neue', sans-serif;
-            font-size: 2.3rem;
-            color: var(--yellow);
-            letter-spacing: .08em;
-            line-height: 1;
-            margin-bottom: .7rem;
-        }
-
-        .ft-desc {
-            color: var(--gray);
-            font-size: .78rem;
-            line-height: 1.7;
-            max-width: 230px;
-        }
-
-        .ft-g {
-            margin-top: 1rem;
-            color: var(--yellow);
-            font-family: 'Barlow Condensed', sans-serif;
-            font-weight: 700;
-            font-size: .72rem;
-            letter-spacing: .15em;
-        }
-
-        .ft-ct {
-            font-family: 'Barlow Condensed', sans-serif;
-            font-weight: 700;
-            font-size: .68rem;
-            letter-spacing: .3em;
-            color: var(--yellow);
-            text-transform: uppercase;
-            margin-bottom: .9rem;
-        }
-
-        .ftl {
-            list-style: none;
-        }
-
-        .ftl li {
-            margin-bottom: .45rem;
-        }
-
-        .ftl a {
-            color: var(--gray);
-            text-decoration: none;
-            font-size: .8rem;
-            transition: color .2s;
-        }
-
-        .ftl a:hover {
-            color: var(--yellow);
-        }
-
-        .ftbot {
-            border-top: 1px solid var(--border);
-            padding-top: 1.2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            color: var(--gray);
-            font-size: .72rem;
-            flex-wrap: wrap;
-            gap: .5rem;
-        }
-
-        .ftbot-g {
-            font-family: 'Barlow Condensed', sans-serif;
-            font-weight: 700;
-            font-size: .78rem;
-            color: var(--yellow);
-            letter-spacing: .1em;
         }
 
         /* SCROLL-UP BUTTON */
@@ -2177,46 +1719,13 @@
         }
 
         /* RESPONSIVE */
-        @media(max-width:1024px) {
-            .ftg {
-                grid-template-columns: 1fr 1fr;
-                gap: 2rem;
-            }
-
-            .pickup-sec {
-                grid-template-columns: 1fr;
-            }
-
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .about-img {
-                display: none;
-            }
-        }
-
         @media(max-width:768px) {
             nav {
                 display: none;
             }
 
-            .hero {
-                grid-template-columns: 1fr;
-                min-height: auto;
-                padding: 2.5rem 5vw;
-            }
-
-            .hero-visual {
-                display: none;
-            }
-
             .bs-grid {
                 grid-template-columns: 1fr 1fr;
-            }
-
-            .ftg {
-                grid-template-columns: 1fr;
             }
 
             .mob-bar {
@@ -2266,24 +1775,6 @@
             right: -7px;
         }
 
-        /* Hero — swap columns: text left, image right */
-        [dir="ltr"] .hero {
-            direction: ltr;
-        }
-
-        /* POPULAR NOW tag — keep top-left in LTR hero box */
-        [dir="ltr"] .live-tag {
-            right: auto;
-            left: 1rem;
-        }
-
-        /* Hero text block — align left */
-        [dir="ltr"] .hero .fi,
-        [dir="ltr"] .hero-sub,
-        [dir="ltr"] .eyebrow {
-            text-align: left;
-        }
-
         /* Category headers — align left */
         [dir="ltr"] .cat-block {
             direction: ltr;
@@ -2316,25 +1807,6 @@
         [dir="ltr"] .itags,
         [dir="ltr"] .sauce-row {
             justify-content: flex-start;
-        }
-
-        /* About section — force LTR text direction */
-        [dir="ltr"] .about-p,
-        [dir="ltr"] .about-h {
-            direction: ltr;
-            unicode-bidi: isolate;
-        }
-        [dir="ltr"] .sec-title,
-        [dir="ltr"] .yl,
-        [dir="ltr"] .about-h,
-        [dir="ltr"] .about-p,
-        [dir="ltr"] .stats {
-            text-align: left;
-        }
-
-        [dir="ltr"] .about-grid > div {
-            direction: ltr;
-            text-align: left;
         }
 
         [dir="ltr"] .yl {
@@ -2423,18 +1895,6 @@
             direction: ltr;
         }
 
-        [dir="ltr"] .ftg,
-        [dir="ltr"] .ft-desc,
-        [dir="ltr"] .ft-logo,
-        [dir="ltr"] .ft-g,
-        [dir="ltr"] .ft-ct,
-        [dir="ltr"] .ftl,
-        [dir="ltr"] .ftbot,
-        [dir="ltr"] .ftbot-g {
-            text-align: left;
-            direction: ltr;
-        }
-
         /* Cart drawer — form elements in LTR mode */
         [dir="ltr"] .pay-selector-label,
         [dir="ltr"] .pay-opt-text,
@@ -2455,12 +1915,6 @@
 
         [dir="ltr"] .instapay-steps li {
             text-align: left;
-        }
-
-        [dir="ltr"] .pbox-val,
-        [dir="ltr"] .pbox-label {
-            text-align: left;
-            direction: ltr;
         }
 
         /* ══ CARD GRID (Instagram-style) ══ */
@@ -2616,9 +2070,22 @@
         /* ══ END CARD GRID ══ */
         /* ══ END LTR OVERRIDES ══ */
     </style>
+    <link rel="preload" as="image" href="images/hero-fries.webp?v=20261208g" fetchpriority="high">
+    <link rel="stylesheet" href="appetite.css?v=20261208g">
+    <script>
+        // Language switch reloads the page: keep the loader up from the very first paint.
+        if (sessionStorage.getItem('menshos_loader')) {
+            sessionStorage.removeItem('menshos_loader');
+            document.documentElement.classList.add('is-loading');
+            // Never trap the visitor behind the loader if the page script fails.
+            setTimeout(() => document.documentElement.classList.remove('is-loading'), 6000);
+        }
+    </script>
+    <script src="appetite-carousel.js?v=20261208g" defer></script>
 </head>
 
 <body>
+    <div class="page-loader" aria-hidden="true"><div class="loader-burger"><i></i><i></i><i></i><i></i><i></i></div></div>
 
     <!-- TICKER -->
     <div class="ticker">
@@ -2683,211 +2150,123 @@
 
     <!-- HERO -->
     <div id="top"></div>
-    <section class="hero">
-        <div class="fi">
-            <div class="eyebrow" data-ar="نادي الصيد — الدقي · القاهرة" data-en="El Said Club — Dokki · Cairo">نادي
-                الصيد — الدقي · القاهرة</div>
-            <h1>MENS<span class="y">HOS</span><br>CRISPY.<br><span class="y">LOADED.</span></h1>
-            <p class="hero-sub"
-                data-ar="ساندوتشات، برجر، وينجز، باستا، حواوشي، وأكتر — كل حاجة اتعملت عشان الأكل الحقيقي."
-                data-en="Sandwiches, burgers, wings, pasta, hawawshi & more — everything built for real food lovers.">
-                ساندوتشات، برجر، وينجز، باستا، حواوشي، وأكتر — كل حاجة اتعملت عشان الأكل الحقيقي.</p>
-            <div class="btns">
-                <a href="#menu-start" class="btn-y" data-ar="اتفرج على المنيو" data-en="See the Menu">اتفرج على
-                    المنيو</a>
-                <button class="btn-o" onclick="openCart()" data-ar="🛒 السلة" data-en="🛒 Cart">🛒 السلة</button>
+    <section class="appetite-hero" aria-labelledby="appetite-title">
+        <div class="appetite-copy">
+            <p class="appetite-location" data-ar="نادي الصيد · الدقي" data-en="El Said Club · Dokki">نادي الصيد · الدقي</p>
+            <h1 id="appetite-title" data-local-direction data-ar='<span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">محمّل.</span>' data-en='<span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span>' lang="ar" dir="rtl"><span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span></h1>
+            <p class="appetite-description" data-ar="فرايد تشيكن، بطاطس محمّلة،<br>برجر، وحواوشي بطعم منشوز." data-en="Crispy chicken, loaded fries,<br>burgers & hawawshi. The MENSHOS way.">فرايد تشيكن، بطاطس محمّلة،<br>برجر، وحواوشي بطعم منشوز.</p>
+            <div class="appetite-links">
+                <a href="#menu-start" class="appetite-menu-link"><span data-ar="شوف المنيو" data-en="Explore the menu">شوف المنيو</span><span class="go-arrow" aria-hidden="true"></span></a>
+                <a href="tel:01147324430" class="appetite-call" data-ar="اتصل بينا" data-en="Call us">اتصل بينا</a>
             </div>
-            <div class="hero-phones">
-                <a href="tel:01147324430">📞 01147324430</a>
-                <a href="tel:01117467651">📞 01117467651</a>
-            </div>
-            <div class="pickup-tag" data-ar="🛵 عايز توصيل؟ كلّمنا." data-en="<span dir='ltr'>🛵 Want delivery? Call us.</span>">🛵 عايز توصيل؟ كلّمنا.</div>
         </div>
-        <div class="hero-visual">
-            <div style="display:flex;flex-direction:column;gap:.75rem;width:100%;max-width:480px;">
-                <div class="hero-box" style="aspect-ratio:4/3;">
-                    <div class="live-tag">🔥 POPULAR NOW</div>
-                    <img src="images/lf1.jpg" alt="Crispy Chicken Loaded Fries"
-                        decoding="async" fetchpriority="high"
-                        style="width:100%;height:100%;object-fit:cover;display:block;"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                    <span class="float-food" style="display:none">🍟</span>
+        <div class="appetite-carousel" id="appetite-carousel" role="region" aria-roledescription="carousel" aria-label="اختار مزاجك" tabindex="0">
+            <div class="appetite-stage" id="appetite-stage" dir="ltr" aria-describedby="appetite-help">
+                <button class="appetite-food" data-menu-id="fc1" data-slot="right" type="button" aria-label="اعرض فرايد تشيكن ساندوتش"><img src="images/hero-chicken.webp" alt="" width="1000" height="1000" decoding="async" draggable="false"></button>
+                <button class="appetite-food" data-menu-id="b1" data-slot="left" type="button" aria-label="اعرض أولد سكول برجر"><img src="images/hero-burger.webp?v=20261208g" alt="" width="1000" height="1000" decoding="async" draggable="false"></button>
+                <button class="appetite-food" data-menu-id="lf1" data-slot="center" type="button" aria-label="اختار لودد فرايز كريسبي تشيكن"><img src="images/hero-fries.webp?v=20261208g" alt="" width="1000" height="1000" fetchpriority="high" draggable="false"></button>
+            </div>
+            <div class="appetite-selection">
+                <div class="appetite-product" aria-live="polite" aria-atomic="true"><h2 id="appetite-product-name"></h2><p id="appetite-product-price"></p></div>
+                <button class="appetite-order" id="appetite-order" type="button"><span data-ar="اختار ده" data-en="Make it mine">اختار ده</span><span class="go-arrow" aria-hidden="true"></span></button>
+                <div class="appetite-navigation" dir="ltr">
+                    <button class="appetite-arrow" id="appetite-previous" type="button" aria-label="الصنف السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M8 12h12"/></svg></button>
+                    <span class="appetite-position"><span id="appetite-position">03</span><span class="appetite-position-line"></span><span>03</span></span>
+                    <button class="appetite-arrow" id="appetite-next" type="button" aria-label="الصنف التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6M16 12H4"/></svg></button>
                 </div>
+                <p class="appetite-help" id="appetite-help" data-ar="اسحب أو اضغط على الأكل عشان تختار" data-en="Swipe or tap a dish to choose">اسحب أو اضغط على الأكل عشان تختار</p>
             </div>
         </div>
     </section>
 
     <!-- BEST SELLERS -->
     <section class="sec sec-alt" id="bestsellers">
-        <div class="fi">
-            <div class="sec-label" data-ar="⭐ الأكثر طلباً" data-en="⭐ Most Ordered">⭐ الأكثر طلباً
+        <div class="appetite-section-heading fi">
+          <div>
+            <div class="sec-label" data-ar="من اختياراتكم" data-en="YOUR GO-TO PICKS">من اختياراتكم
             </div>
-            <h2 class="sec-title">BEST SELLERS</h2>
+            <h2 class="sec-title" data-ar="جرّب دول الأول" data-en="START WITH THESE">جرّب دول الأول</h2>
             <div class="yl"></div>
+          </div>
+          <a href="#menu-start" class="appetite-text-link"><span data-ar="شوف المنيو كله" data-en="EXPLORE THE FULL MENU">شوف المنيو كله</span><span class="go-arrow" aria-hidden="true"></span></a>
         </div>
         <div class="bs-grid" id="bs-grid"></div>
     </section>
 
+    <div class="appetite-menu-section">
+    <section class="appetite-menu-intro" aria-labelledby="full-menu-title">
+        <div class="fi"><p class="appetite-section-label" data-ar="كل المزاجات هنا" data-en="SOMETHING FOR EVERY CRAVING">كل المزاجات هنا</p><h2 id="full-menu-title" data-ar="اختار. ظبّط. استمتع." data-en="PICK. CUSTOMIZE. ENJOY.">اختار. ظبّط. استمتع.</h2></div>
+        <p class="appetite-menu-summary fi" id="appetite-menu-summary"></p>
+    </section>
+
     <!-- MENU NAV -->
     <div class="menu-nav" id="menu-start">
+        <label class="menu-category-picker" for="menu-category-select"><span data-ar="اختار القسم" data-en="Browse categories">اختار القسم</span><select id="menu-category-select" onchange="jumpToSection(this.value)"></select></label>
         <div class="menu-tabs" id="menu-tabs"></div>
     </div>
 
     <!-- MENU CATEGORIES -->
     <div id="menu-body"></div>
+    </div>
 
     <!-- ABOUT -->
-    <section class="sec" id="about">
-        <div class="about-grid">
-            <div class="about-img fi">
-                <img src="images/mc5.jpg" alt="Mix Mac & Cheese"
-                    loading="lazy" decoding="async"
-                    style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;"
-                    onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                <span style="font-size:7rem;filter:drop-shadow(0 0 28px rgba(255,209,0,.3));display:none">🍗</span>
-                <div class="gbox">
-                    <div class="gt" data-ar="استمتع بكل قضمة أو استرد فلوسك"
-                        data-en="Enjoy Every Bite OR Get Your Money Back">Enjoy Every Bite OR Get Your Money Back</div>
-                    <div class="gs" data-ar="— ده الوعد بتاعنا —" data-en="— that's our promise —">— ده الوعد بتاعنا —
-                    </div>
-                </div>
-            </div>
-            <div class="fi">
-                <div class="sec-label" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</div>
-                <h2 class="about-h" data-ar="أكل حقيقي.<br><span class='y'>بلا مجاملة.</span>"
-                    data-en="Real food.<br><span class='y'>No BS.</span>">أكل حقيقي.<br><span class="y">بلا
-                        مجاملة.</span></h2>
-                <div class="yl"></div>
-                <p class="about-p"
-                    data-ar="منشوز اتعملت لناس بتحب الأكل الحقيقي — كريسبي، صوصي مليان، وبيشبع. من فرايد تشيكن وبرجر لحواوشي وفتة فراخ وماك أند تشيز، كل حاجة اتعملت عشان المذاق الحقيقي."
-                    data-en="MENSHOS was built for people who love real food — crispy, saucy, loaded, satisfying. From fried chicken and burgers to hawawshi, chicken fatteh, and mac & cheese, everything is made for real flavor">
-                    منشوز اتعملت لناس بتحب الأكل الحقيقي — كريسبي، صوصي مليان، وبيشبع.</p>
-                <p class="about-p"
-                    data-ar="إحنا في نادي الصيد — الدقي. عايز توصيل؟ كلّمنا."
-                    data-en="<span dir='ltr'>We're at El Said Club — Dokki. Want delivery? Call us.</span>">
-                    إحنا في نادي الصيد — الدقي. عايز توصيل؟ كلّمنا.</p>
-                <div class="stats">
-                    <div class="stat">
-                        <div class="snum">15+</div>
-                        <div class="slbl" data-ar="كاتيجوري في المنيو" data-en="Menu categories">كاتيجوري في المنيو
-                        </div>
-                    </div>
-                    <div class="stat">
-                        <div class="snum">4</div>
-                        <div class="slbl" data-ar="صوصات أساسية" data-en="Signature sauces">صوصات أساسية</div>
-                    </div>
-                    <div class="stat">
-                        <div class="snum">100%</div>
-                        <div class="slbl" data-ar="ضمان المذاق" data-en="Taste guarantee">ضمان المذاق</div>
-                    </div>
-                </div>
-            </div>
+    <section class="appetite-story" id="about" aria-labelledby="story-title">
+        <figure class="appetite-story-photo">
+            <video id="menshos-drop" poster="images/renewal/menshos-drop-master.webp" preload="none" muted playsinline loop disablepictureinpicture aria-describedby="drop-description">
+                <source src="images/renewal/menshos-drop-master.mp4" type="video/mp4">
+            </video>
+            <figcaption class="sr-only" id="drop-description" data-ar="مكونات تشيز برجر منشوز بتنزل فوق بعض، وبعد لفتين إيد بتختم العيش بحرف M." data-en="The cheeseburger layers drop into place. After two turns, a hand stamps an M on the bun.">مكونات تشيز برجر منشوز بتنزل فوق بعض، وبعد لفتين إيد بتختم العيش بحرف M.</figcaption>
+        </figure>
+        <div class="appetite-story-copy fi">
+            <p class="appetite-section-label" data-ar="منشوز · نادي الصيد، الدقي" data-en="MENSHOS · EL SAID CLUB, DOKKI">منشوز · نادي الصيد، الدقي</p>
+            <h2 id="story-title" data-ar="كل مزاج،<br><span>وله أكله.</span>" data-en="BIG FLAVOUR.<br><span>YOUR WAY.</span>">كل مزاج،<br><span>وله أكله.</span></h2>
+            <p data-ar="من قرمشة الفرايد تشيكن لبرجر مليان، ومن الحواوشي للماك أند تشيز. المنيو فيه أكلة لكل مزاج." data-en="Crispy chicken. Loaded burgers. Hawawshi and mac &amp; cheese. A menu for whatever you are craving.">من قرمشة الفرايد تشيكن لبرجر مليان، ومن الحواوشي للماك أند تشيز. المنيو فيه أكلة لكل مزاج.</p>
+            <p data-ar="اختار أكلك وظبّطه على ذوقك من الاختيارات المتاحة لكل صنف. إحنا في نادي الصيد، الدقي." data-en="Pick your dish and make it yours with the available options. Find us at El Said Club, Dokki.">اختار أكلك وظبّطه على ذوقك من الاختيارات المتاحة لكل صنف. إحنا في نادي الصيد، الدقي.</p>
+            <a href="#menu-start" class="appetite-text-link"><span data-ar="اكتشف المنيو" data-en="FIND YOUR NEXT BITE">اكتشف المنيو</span><span class="go-arrow" aria-hidden="true"></span></a>
+            <div class="appetite-promise"><span aria-hidden="true">✳</span><p data-ar="استمتع بكل قضمة أو استرد فلوسك." data-en="Enjoy every bite or get your money back.">استمتع بكل قضمة أو استرد فلوسك.</p></div>
         </div>
     </section>
 
-    <!-- PICKUP -->
-    <div class="pickup-sec" id="pickup">
-        <div>
-            <div class="pl-lbl" data-ar="تعالانا" data-en="Come Visit">تعالانا</div>
-            <div class="pl-h">PICK UP OR DELIVERY</div>
-            <div class="pl-sub" data-ar="عايز توصيل؟ كلّمنا."
-                data-en="<span dir='ltr'>Want delivery? Call us.</span>">عايز توصيل؟ كلّمنا.</div>
-            <div class="pickbtns">
-                <a href="tel:01147324430" class="btn-dk">📞 01147324430</a>
-                <a href="tel:01117467651" class="btn-dk">📞 01117467651</a>
-            </div>
+    <!-- VISIT & ORDER -->
+    <section class="appetite-visit" id="pickup" aria-labelledby="visit-title">
+        <div class="appetite-visit-copy fi">
+            <p class="appetite-section-label" data-ar="جوعان؟ تعالانا." data-en="COME HUNGRY.">جوعان؟ تعالانا.</p>
+            <h2 id="visit-title" data-ar="نادي الصيد.<br>الدقي." data-en="EL SAID CLUB.<br>DOKKI.">نادي الصيد.<br>الدقي.</h2>
+            <p data-ar="تعالى استلم أكلك، أو كلّمنا لترتيب التوصيل." data-en="Come pick up your food, or call us to arrange delivery.">تعالى استلم أكلك، أو كلّمنا لترتيب التوصيل.</p>
+            <a class="appetite-directions" href="https://www.google.com/maps/search/?api=1&query=Shooting%20Club%2C%20%D9%86%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%2C%20El%20Said%20Club%2C%20Ad%20Doqi%2C%20Cairo%20Governorate%2012627%2C%20Egypt" target="_blank" rel="noopener noreferrer"><span data-ar="افتح الخريطة" data-en="GET DIRECTIONS">افتح الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a>
+            <div class="appetite-visit-phones" dir="ltr"><a href="tel:01147324430">01147324430</a><a href="tel:01117467651">01117467651</a></div>
         </div>
-        <div class="pboxes">
-            <div class="pbox"><span class="pbox-icon">📍</span>
-                <div>
-                    <div class="pbox-lbl" data-ar="الموقع" data-en="Location">الموقع</div>
-                    <div class="pbox-val"><a href="https://www.google.com/maps/search/?api=1&query=Shooting%20Club%2C%20%D9%86%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%2C%20El%20Said%20Club%2C%20Ad%20Doqi%2C%20Cairo%20Governorate%2012627%2C%20Egypt" target="_blank" rel="noopener noreferrer"
-                            style="color:inherit;text-decoration:none;" data-ar="نادي الصيد — الدقي، القاهرة"
-                            data-en="El Said Club — Dokki, Cairo">نادي الصيد — الدقي، القاهرة 📌</a></div>
-                </div>
-            </div>
-            <div class="pbox"><span class="pbox-icon">📞</span>
-                <div>
-                    <div class="pbox-lbl" data-ar="اتصل بنا" data-en="Call Us">اتصل بنا</div>
-                    <div class="pbox-val">01147324430 / 01117467651</div>
-                </div>
-            </div>
-            <div class="pbox"><span class="pbox-icon">🏪</span>
-                <div>
-                    <div class="pbox-lbl" data-ar="نوع الخدمة" data-en="Service Type">نوع الخدمة</div>
-                    <div class="pbox-val" data-ar="استلام أو توصيل — اتصل بنا" data-en="<span dir='ltr'>Pick up or delivery — call us</span>">استلام أو توصيل — اتصل بنا</div>
-                </div>
-            </div>
-            <div class="pbox"><span class="pbox-icon">💬</span>
-                <div>
-                    <div class="pbox-lbl" data-ar="الطلب" data-en="Ordering">الطلب</div>
-                    <div class="pbox-val" data-ar="واتساب أو اتصال مباشر" data-en="WhatsApp or direct call">واتساب أو
-                        اتصال مباشر</div>
-                </div>
-            </div>
+        <div class="appetite-order-guide fi">
+            <p class="appetite-section-label" data-ar="طلبك في ٣ خطوات" data-en="YOUR ORDER, IN 3 STEPS">طلبك في ٣ خطوات</p>
+            <ol>
+                <li><span class="appetite-step-number" aria-hidden="true">01</span><div><h3 data-ar="اختار أكلك" data-en="FIND YOUR FAVOURITE">اختار أكلك</h3><p data-ar="لف في المنيو واختار اللي على مزاجك." data-en="Explore the menu and choose your dish.">لف في المنيو واختار اللي على مزاجك.</p></div></li>
+                <li><span class="appetite-step-number" aria-hidden="true">02</span><div><h3 data-ar="ظبّطه على ذوقك" data-en="MAKE IT YOURS">ظبّطه على ذوقك</h3><p data-ar="اختار الحجم والإضافات المتاحة، وضيفه للسلة." data-en="Choose available sizes and extras, then add to your basket.">اختار الحجم والإضافات المتاحة، وضيفه للسلة.</p></div></li>
+                <li><span class="appetite-step-number" aria-hidden="true">03</span><div><h3 data-ar="راجع وابعث طلبك" data-en="REVIEW &amp; SEND">راجع وابعث طلبك</h3><p data-ar="كمّل بياناتك في السلة وابعث الطلب على واتساب." data-en="Complete your details in the basket and send your order on WhatsApp.">كمّل بياناتك في السلة وابعث الطلب على واتساب.</p></div></li>
+            </ol>
+            <button type="button" class="appetite-guide-basket" onclick="openCart()"><span data-ar="افتح سلتي" data-en="OPEN MY BASKET">افتح سلتي</span><span class="go-arrow" aria-hidden="true"></span></button>
         </div>
-    </div>
-
+    </section>
     </main>
 
     <!-- FOOTER -->
-    <footer id="contact">
-        <div class="ftg">
-            <div>
-                <div class="ft-logo">MENSHOS</div>
-                <div class="ft-desc" data-ar="<span dir='ltr'>Crispy. Saucy. Loaded.</span> — أكل حقيقي لناس حقيقية. نادي الصيد، الدقي."
-                    data-en="Crispy. Saucy. Loaded. — Real food for real people. El Said Club, Dokki."><span dir="ltr">Crispy. Saucy.
-                    Loaded.</span> — أكل حقيقي لناس حقيقية. نادي الصيد، الدقي.</div>
-                <div class="ft-g">"ENJOY EVERY BITE OR GET YOUR MONEY BACK" 🔥</div>
-            </div>
-            <div>
-                <div class="ft-ct" data-ar="المنيو" data-en="Menu">المنيو</div>
-                <ul class="ftl">
-                    <li><a href="#bestsellers" data-ar="⭐ الأكثر طلباً" data-en="⭐ Best Sellers">⭐ Best Sellers</a></li>
-                    <li><a href="#menu-start" data-ar="فرايد تشيكن" data-en="Fried Chicken">فرايد تشيكن</a></li>
-                    <li><a href="#menu-start" data-ar="ونجز وتندرز" data-en="Wings & Tenders">ونجز وتندرز</a></li>
-                    <li><a href="#menu-start" data-ar="برجر وساندوتشات" data-en="Burgers & Sandwiches">برجر
-                            وساندوتشات</a></li>
-                    <li><a href="#menu-start" data-ar="حواوشي وفتة" data-en="Hawawshi & Fatteh">حواوشي وفتة</a></li>
-                    <li><a href="#menu-start" data-ar="باستا وماك أند تشيز" data-en="Pasta & Mac & Cheese">باستا وماك
-                            أند تشيز</a></li>
-                </ul>
-            </div>
-            <div>
-                <div class="ft-ct" data-ar="روابط" data-en="Links">روابط</div>
-                <ul class="ftl">
-                    <li><a href="#top" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
-                    <li><a href="#about" data-ar="عن منشوز" data-en="About">عن منشوز</a></li>
-                    <li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer" data-ar="📍 نادي الصيد — الدقي" data-en="📍 Shooting Club — Dokki">📍 نادي الصيد — الدقي</a></li>
-                    <li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" data-ar="اترك تقييمك" data-en="Leave a review">اترك تقييمك</a></li>
-                </ul>
-            </div>
-            <div>
-                <div class="ft-ct" data-ar="تواصل" data-en="Connect">تواصل</div>
-                <ul class="ftl">
-                    <li><a href="tel:01147324430">📞 01147324430</a></li>
-                    <li><a href="tel:01117467651">📞 01117467651</a></li>
-                    <li><a href="https://www.instagram.com/menshoss?igsh=MWpibzdyajBzcW9mMg%3D%3D" target="_blank">📸
-                            Instagram</a></li>
-                    <li><a href="https://www.tiktok.com/@menshos_?_r=1&_t=ZS-94f9nc9ZtNl" target="_blank">🎵 TikTok</a>
-                    </li>
-                </ul>
-            </div>
+    <footer id="contact" class="appetite-footer">
+        <div class="appetite-footer-top"><p data-ar="آخر لقمة؟ لسه بدري." data-en="ONE MORE BITE?">آخر لقمة؟ لسه بدري.</p><a href="#top" class="appetite-back-top"><span data-ar="فوق تاني" data-en="BACK TO TOP">فوق تاني</span><span class="go-arrow up" aria-hidden="true"></span></a></div>
+        <a href="#top" class="appetite-footer-wordmark" lang="en" dir="ltr" aria-label="MENSHOS — home">MENSHOS</a>
+        <div class="appetite-footer-grid">
+            <div class="appetite-footer-intro"><p data-local-direction data-ar="قرمشة. صوصات.<br><span>محمّل.</span>" data-en="CRISPY. SAUCY.<br><span>LOADED.</span>">قرمشة. صوصات.<br><span>محمّل.</span></p><p class="appetite-footer-address" data-ar="نادي الصيد · الدقي · القاهرة" data-en="El Said Club · Dokki · Cairo">نادي الصيد · الدقي · القاهرة</p></div>
+            <div><h2 data-ar="على مزاجك" data-en="THE MENU">على مزاجك</h2><ul><li><a href="#sec-chicken" data-ar="فرايد تشيكن" data-en="Fried chicken">فرايد تشيكن</a></li><li><a href="#sec-burgers" data-ar="برجر" data-en="Burgers">برجر</a></li><li><a href="#sec-loaded" data-ar="لودد فرايز" data-en="Loaded fries">لودد فرايز</a></li><li><a href="#sec-wawshi" data-ar="حواوشي" data-en="Hawawshi">حواوشي</a></li><li><a href="#sec-mac" data-ar="ماك أند تشيز" data-en="Mac &amp; cheese">ماك أند تشيز</a></li></ul></div>
+            <div><h2 data-ar="تعالى نتقابل" data-en="FIND US">تعالى نتقابل</h2><ul><li><a href="#about" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</a></li><li><a href="#pickup" data-ar="الاستلام والتوصيل" data-en="Pickup &amp; delivery">الاستلام والتوصيل</a></li><li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer"><span data-ar="موقعنا على الخريطة" data-en="Find us on the map">موقعنا على الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="قولنا رأيك" data-en="Leave a review">قولنا رأيك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
+            <div><h2 data-ar="خلّينا على تواصل" data-en="SAY HELLO">خلّينا على تواصل</h2><ul class="appetite-footer-contact"><li><a href="tel:01147324430" dir="ltr">01147324430</a></li><li><a href="tel:01117467651" dir="ltr">01117467651</a></li><li><a href="https://www.instagram.com/menshoss?igsh=MWpibzdyajBzcW9mMg%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="إنستجرام" data-en="Instagram">إنستجرام</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.tiktok.com/@menshos_?_r=1&amp;_t=ZS-94f9nc9ZtNl" target="_blank" rel="noopener noreferrer"><span data-ar="تيك توك" data-en="TikTok">تيك توك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
         </div>
-        <div class="ftbot">
-            <div data-ar="© MENSHOS. All rights reserved. — Proudly local. نادي الصيد، الدقي." data-en="© MENSHOS. All rights reserved. — Proudly local. El Said Club, Dokki">© MENSHOS. All rights reserved. — Proudly local. نادي الصيد، الدقي.</div>
-            <div class="ftbot-g">ENJOY EVERY BITE OR GET YOUR MONEY BACK 🔥</div>
-        </div>
+        <div class="appetite-footer-bottom"><span data-ar="© MENSHOS · منشوز. كل الحقوق محفوظة." data-en="© MENSHOS. All rights reserved.">© MENSHOS · منشوز. كل الحقوق محفوظة.</span></div>
     </footer>
 
     <!-- MOBILE BAR -->
     <div class="mob-bar">
+        <a href="#menu-start" class="mob-btn"><span class="mi">☰</span><span data-ar="المنيو"
+                data-en="Menu">المنيو</span></a>
         <a href="tel:01147324430" class="mob-btn yel"><span class="mi">📞</span><span data-ar="اتصل"
                 data-en="Call">اتصل</span></a>
-        <button class="mob-btn grn" onclick="openWA()" style="color:var(--green)"><span class="mi">💬</span><span
-                data-ar="واتساب" data-en="WhatsApp">واتساب</span></button>
-        <a href="#menu-start" class="mob-btn"><span class="mi">🍗</span><span data-ar="المنيو"
-                data-en="Menu">المنيو</span></a>
         <button class="mob-btn" onclick="openCart()">
             <span class="mi">🛒</span><span data-ar="السلة" data-en="Cart">السلة</span>
             <span class="cart-badge" id="mob-count"
@@ -2896,7 +2275,7 @@
     </div>
 
     <!-- SCROLL UP -->
-    <button class="scroll-up" id="scroll-up-btn" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <button class="scroll-up" id="scroll-up-btn" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})">
         <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
     </button>
 
@@ -2922,160 +2301,115 @@
     <div class="overlay" id="overlay" onclick="closeCart()"></div>
 
     <!-- CART DRAWER -->
-    <div class="drawer" id="drawer">
-        <div class="drw-hdr">
-            <h2>🛒 <span data-ar="طلبك" data-en="Your Order">طلبك</span></h2>
-            <button class="drw-close" onclick="closeCart()">✕</button>
+    <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+        <div class="drw-hdr"><div><p class="order-eyebrow" data-ar="اختياراتك الحلوة" data-en="YOUR GOOD STUFF">اختياراتك الحلوة</p><h2 id="cart-title" data-ar="طلبك، على مزاجك." data-en="YOUR NEXT GOOD BITE.">طلبك، على مزاجك.</h2></div><button class="drw-close" type="button" onclick="closeCart()" aria-label="إغلاق السلة / Close basket">×</button></div>
+        <div class="drawer-scroll">
+            <section class="cart-products"><div class="cart-products-heading"><h3 data-ar="في السلة" data-en="IN YOUR BASKET">في السلة</h3><button class="drw-clear" id="clear-btn" type="button" onclick="clearCart()"><span data-ar="مسح الكل" data-en="Clear all">مسح الكل</span></button></div><div class="drw-body" id="cart-list"></div></section>
+            <div class="drawer-checkout">
+                <section class="checkout-section pickup-loc-selector" aria-labelledby="service-heading">
+                    <div class="checkout-heading"><span aria-hidden="true">01</span><h3 id="service-heading" data-ar="استلام ولا توصيل؟" data-en="HOW WILL YOU GET IT?">استلام ولا توصيل؟</h3></div>
+                    <div class="service-options">
+                        <button type="button" class="pay-opt selected" id="svc-pickup" onclick="selectService('pickup')"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="استلام" data-en="Pick up">استلام</span></button>
+                        <button type="button" class="pay-opt" id="svc-inside" onclick="selectService('inside')"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="داخل النادي" data-en="Inside club">داخل النادي</span></button>
+                        <button type="button" class="pay-opt" id="svc-outside" onclick="selectService('outside')"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="توصيل" data-en="Delivery">توصيل</span></button>
+                    </div>
+                    <div id="svc-detail-pickup" class="service-details">
+                        <p class="checkout-field-hint" data-ar="مكان الاستلام" data-en="Pickup point">مكان الاستلام</p>
+                        <div class="pay-opts"><button type="button" class="pay-opt selected" id="loc-restaurant" onclick="selectPickupPoint('restaurant')"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="من المطعم" data-en="At the restaurant">من المطعم</span></button><button type="button" class="pay-opt" id="loc-custom-gate" onclick="selectPickupPoint('custom')"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="حدد البوابة" data-en="Choose a gate">حدد البوابة</span></button></div>
+                        <div id="custom-gate-input" class="checkout-field" style="display:none"><label for="custom-gate-val" data-ar="اسم أو رقم البوابة *" data-en="Gate name or number *">اسم أو رقم البوابة *</label><input type="text" id="custom-gate-val" data-ar-placeholder="مثال: البوابة 3" data-en-placeholder="e.g. Gate 3" placeholder="مثال: البوابة 3" required></div>
+                        <div class="time-box checkout-field"><label for="pickup-time" data-ar="وقت الاستلام *" data-en="Pickup time *">وقت الاستلام *</label><input type="text" id="pickup-time" data-ar data-ar-placeholder="مثال: الساعة 7 مساءً" data-en-placeholder="e.g. 7:00 PM" placeholder="مثال: الساعة 7 مساءً" required></div>
+                        <div class="checkout-field"><label for="pickup-name" data-ar="اسمك *" data-en="Your name *">اسمك *</label><input type="text" id="pickup-name" autocomplete="name" data-ar-placeholder="الاسم" data-en-placeholder="Full name" placeholder="الاسم" required></div>
+                        <div class="checkout-field"><label for="pickup-phone" data-ar="رقم موبايلك *" data-en="Mobile number *">رقم موبايلك *</label><input type="tel" id="pickup-phone" autocomplete="tel" inputmode="tel" dir="ltr" data-ar-placeholder="01xxxxxxxxx" data-en-placeholder="01xxxxxxxxx" placeholder="01xxxxxxxxx" required></div>
+                    </div>
+                    <div id="svc-detail-inside" class="service-details" style="display:none">
+                        <div class="checkout-field"><label for="inside-location" data-ar="مكانك داخل النادي *" data-en="Your location inside the club *">مكانك داخل النادي *</label><input type="text" id="inside-location" data-ar-placeholder="مثال: ملعب التنس، الحديقة" data-en-placeholder="e.g. Tennis court, garden" placeholder="مثال: ملعب التنس، الحديقة" required></div>
+                        <div class="checkout-field"><label for="inside-name" data-ar="اسمك *" data-en="Your name *">اسمك *</label><input type="text" id="inside-name" autocomplete="name" data-ar-placeholder="الاسم" data-en-placeholder="Full name" placeholder="الاسم" required></div>
+                        <div class="checkout-field"><label for="inside-phone" data-ar="رقم موبايلك *" data-en="Mobile number *">رقم موبايلك *</label><input type="tel" id="inside-phone" autocomplete="tel" inputmode="tel" dir="ltr" data-ar-placeholder="01xxxxxxxxx" data-en-placeholder="01xxxxxxxxx" placeholder="01xxxxxxxxx" required></div>
+                    </div>
+                    <div id="svc-detail-outside" class="service-details" style="display:none">
+                        <div class="delivery-callout"><h4 data-ar="كلّمنا الأول عشان نرتب التوصيل" data-en="Call us first to arrange delivery">كلّمنا الأول عشان نرتب التوصيل</h4><p data-ar="التوصيل يحتاج اتفاق مسبق. اتصل وأكد التفاصيل قبل إرسال الطلب." data-en="Delivery needs prior arrangement. Call and confirm the details before sending your order.">التوصيل يحتاج اتفاق مسبق. اتصل وأكد التفاصيل قبل إرسال الطلب.</p><div class="delivery-phones" dir="ltr"><a href="tel:01147324430">01147324430</a><a href="tel:01117467651">01117467651</a></div><label class="delivery-confirm"><input type="checkbox" id="outside-confirmed" onchange="validateOrder()"><span data-ar="اتصلت وأكدت تفاصيل التوصيل" data-en="I called and confirmed the delivery details">اتصلت وأكدت تفاصيل التوصيل</span></label></div>
+                        <div class="checkout-field"><label for="outside-address" data-ar="عنوانك بالتفصيل *" data-en="Full delivery address *">عنوانك بالتفصيل *</label><input type="text" id="outside-address" autocomplete="street-address" data-ar-placeholder="الشارع، العمارة، الدور، الشقة" data-en-placeholder="Street, building, floor, apartment" placeholder="الشارع، العمارة، الدور، الشقة" required></div>
+                        <div class="checkout-field"><label for="outside-name" data-ar="اسمك *" data-en="Your name *">اسمك *</label><input type="text" id="outside-name" autocomplete="name" data-ar-placeholder="الاسم" data-en-placeholder="Full name" placeholder="الاسم" required></div>
+                        <div class="checkout-field"><label for="outside-phone" data-ar="رقم موبايلك *" data-en="Mobile number *">رقم موبايلك *</label><input type="tel" id="outside-phone" autocomplete="tel" inputmode="tel" dir="ltr" data-ar-placeholder="01xxxxxxxxx" data-en-placeholder="01xxxxxxxxx" placeholder="01xxxxxxxxx" required></div>
+                    </div>
+                </section>
+                <section class="checkout-section checkout-payment" aria-labelledby="payment-heading">
+                    <div class="checkout-heading"><span aria-hidden="true">02</span><h3 id="payment-heading" data-ar="طريقة الدفع" data-en="PAYMENT">طريقة الدفع</h3></div>
+                    <div class="pay-selector"><div class="pay-opts"><button type="button" class="pay-opt selected" id="pay-instapay" onclick="showPaymentInstructions()" aria-controls="instapay-info" aria-expanded="false"><span class="pay-opt-radio" aria-hidden="true"></span><span class="pay-opt-text" data-ar="إنستاباي / تيلدا" data-en="Instapay / Telda">إنستاباي / تيلدا</span></button></div></div>
+                    <details class="instapay-info" id="instapay-info"><summary data-ar="اعرض تفاصيل التحويل" data-en="View transfer instructions">اعرض تفاصيل التحويل</summary><div class="payment-details"><p class="checkout-field-hint" data-ar="رقم التحويل" data-en="Transfer to this number">رقم التحويل</p><div class="instapay-number" dir="ltr">01012543514</div><ol class="instapay-steps"><li data-ar="افتح تطبيق إنستاباي أو تيلدا." data-en="Open the Instapay or Telda app.">افتح تطبيق إنستاباي أو تيلدا.</li><li data-ar="حوّل المبلغ الإجمالي بالظبط على الرقم ده." data-en="Transfer the exact total to this number.">حوّل المبلغ الإجمالي بالظبط على الرقم ده.</li><li data-ar="اكتب اسمك في خانة الملاحظة عشان نعرف طلبك." data-en="Write your name in the note so we can identify your order.">اكتب اسمك في خانة الملاحظة عشان نعرف طلبك.</li><li data-ar="ابعت الطلب على واتساب وإحنا هنأكد الاستلام." data-en="Send your order on WhatsApp and we will confirm receipt.">ابعت الطلب على واتساب وإحنا هنأكد الاستلام.</li></ol></div></details>
+                    <p class="instapay-warn" data-ar="الطلب بيتجهز بعد تأكيد الكاشير للدفعة." data-en="Your order is prepared after the cashier confirms payment.">الطلب بيتجهز بعد تأكيد الكاشير للدفعة.</p><p class="instapay-screenshot-warn" data-ar="خد صورة للتحويل وابعته مع طلبك على واتساب. الصورة مطلوبة لتأكيد الطلب." data-en="Take a screenshot of the transfer and send it with your WhatsApp order. It is required to confirm your order.">خد صورة للتحويل وابعته مع طلبك على واتساب. الصورة مطلوبة لتأكيد الطلب.</p>
+                </section>
+            </div>
         </div>
-        <div class="drw-body" id="cart-list"></div>
-        <div class="drw-foot">
-            <div class="drw-total">
-                <div class="drw-total-lbl" data-ar="الإجمالي" data-en="Total">الإجمالي</div>
-                <div class="drw-total-val"><span id="cart-total">0</span> EGP</div>
-            </div>
-            <button class="drw-clear" id="clear-btn" onclick="clearCart()">🗑️ <span data-ar="مسح الكل"
-                    data-en="Clear All">مسح الكل</span></button>
-            <div class="time-box">
-                <label data-ar="⏰ وقت الاستلام (بيك-أب)" data-en="⏰ Pickup Time">⏰ وقت الاستلام (بيك-أب)</label>
-                <input type="text" id="pickup-time" data-ar data-ar-placeholder="مثال: الساعة 7 مساءً أو 19:30"
-                    data-en-placeholder="e.g. 7:30 PM or 19:30" placeholder="مثال: الساعة 7 مساءً أو 19:30" />
-            </div>
-
-            <!-- ══ PAYMENT METHOD SELECTOR — NEW ══ -->
-            <div class="pay-selector">
-                <span class="pay-selector-label" data-ar="💳 طريقة الدفع" data-en="💳 Payment Method">💳 طريقة الدفع</span>
-                <div class="pay-opts">
-                    <div class="pay-opt selected" id="pay-instapay" onclick="selectPayment('instapay')">
-                        <div class="pay-opt-radio"></div>
-                        <span class="pay-opt-text" data-ar="📲 Instapay / Telda" data-en="📲 Instapay / Telda">📲 Instapay / Telda</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Instapay instructions — shown only when Instapay selected -->
-            <div class="instapay-info" id="instapay-info">
-                <div class="instapay-info-title" data-ar="📲 تعليمات الدفع بـ Instapay / Telda" data-en="📲 Instapay / Telda Payment Instructions">📲 تعليمات الدفع بـ Instapay / Telda</div>
-                <div class="instapay-number">01012543514</div>
-                <ul class="instapay-steps">
-                    <li data-ar="افتح تطبيق Instapay أو Telda" data-en="Open the Instapay or Telda app">افتح تطبيق Instapay أو Telda</li>
-                    <li data-ar="حوّل المبلغ الإجمالي بالظبط على الرقم ده" data-en="Transfer the exact total amount to this number">حوّل المبلغ الإجمالي بالظبط على الرقم ده</li>
-                    <li data-ar="اكتب اسمك في خانة الملاحظة عشان نعرف طلبك" data-en="Write your name in the note so we can identify your order">اكتب اسمك في خانة الملاحظة عشان نعرف طلبك</li>
-                    <li data-ar="ابعت الطلب على واتساب وإحنا هنأكد الاستلام" data-en="Send your order on WhatsApp and we'll confirm receipt">ابعت الطلب على واتساب وإحنا هنأكد الاستلام</li>
-                </ul>
-                <div class="instapay-warn" data-ar="⚠️ الطلب بيتجهز بس بعد تأكيد الكاشير للدفعة" data-en="⚠️ Order is prepared only after cashier confirms the payment">⚠️ الطلب بيتجهز بس بعد تأكيد الكاشير للدفعة</div>
-                <div class="instapay-screenshot-warn" data-ar="📸 مهم: خد سكرين شوت للتحويل وابعته مع طلبك على الواتساب — من غير السكرين شوت مش هنقدر نأكد الطلب" data-en="📸 Important: Take a screenshot of the transfer and send it with your order on WhatsApp — without it we cannot confirm your order">📸 مهم: خد سكرين شوت للتحويل وابعته مع طلبك على الواتساب — من غير السكرين شوت مش هنقدر نأكد الطلب</div>
-            </div>
-
-            <!-- ══ SERVICE TYPE SELECTOR ══ -->
-            <div class="pickup-loc-selector">
-                <span class="pay-selector-label" data-ar="🚀 نوع الخدمة" data-en="🚀 Service Type">🚀 نوع الخدمة</span>
-                <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.4rem;margin-bottom:.6rem;">
-                    <div class="pay-opt selected" id="svc-pickup" onclick="selectService('pickup')">
-                        <div class="pay-opt-radio"></div>
-                        <span class="pay-opt-text" style="font-size:.72rem;" data-ar="🚶 بيك-أب" data-en="🚶 Pick-Up">🚶 بيك-أب</span>
-                    </div>
-                    <div class="pay-opt" id="svc-inside" onclick="selectService('inside')">
-                        <div class="pay-opt-radio"></div>
-                        <span class="pay-opt-text" style="font-size:.72rem;" data-ar="🏌️ توصيل داخل النادي" data-en="🏌️ Delivery Inside Club">🏌️ توصيل داخل النادي</span>
-                    </div>
-                    <div class="pay-opt" id="svc-outside" onclick="selectService('outside')">
-                        <div class="pay-opt-radio"></div>
-                        <span class="pay-opt-text" style="font-size:.72rem;" data-ar="🚗 توصيل" data-en="🚗 Delivery">🚗 توصيل</span>
-                    </div>
-                </div>
-
-                <!-- Pick-Up sub-options -->
-                <div id="svc-detail-pickup">
-                    <div style="color:var(--gray);font-size:.68rem;margin-bottom:.4rem;" data-ar="اختار مكان الاستلام:" data-en="Choose pickup point:">اختار مكان الاستلام:</div>
-                    <div class="pay-opts" style="margin-bottom:.5rem;">
-                        <div class="pay-opt selected" id="loc-restaurant" onclick="selectPickupPoint('restaurant')">
-                            <div class="pay-opt-radio"></div>
-                            <span class="pay-opt-text" style="font-size:.74rem;" data-ar="🍽️ المطعم مباشرة" data-en="🍽️ At the Restaurant">🍽️ المطعم مباشرة</span>
-                        </div>
-                        <div class="pay-opt" id="loc-custom-gate" onclick="selectPickupPoint('custom')">
-                            <div class="pay-opt-radio"></div>
-                            <span class="pay-opt-text" style="font-size:.74rem;" data-ar="🚪 حدد البوابة" data-en="🚪 Specify Gate">🚪 حدد البوابة</span>
-                        </div>
-                    </div>
-                    <div id="custom-gate-input" style="display:none;margin-bottom:.5rem;">
-                        <input type="text" id="custom-gate-val" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;" placeholder="مثال: Gate 3 / البوابة 3" />
-                    </div>
-                    <input type="text" id="pickup-name" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;margin-bottom:.35rem;display:block;" data-ar-placeholder="اسمك" data-en-placeholder="Your name" placeholder="اسمك" />
-                    <input type="tel" id="pickup-phone" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;display:block;" dir="ltr" data-ar-placeholder="رقم موبايلك" data-en-placeholder="Your phone number" placeholder="رقم موبايلك" />
-                </div>
-
-                <!-- Inside Club sub-options -->
-                <div id="svc-detail-inside" style="display:none;">
-                    <div style="color:var(--gray);font-size:.68rem;margin-bottom:.4rem;" data-ar="📍 مكانك داخل النادي (ملعب، منطقة، إلخ)" data-en="📍 Your location inside the club (field, area, etc.)">📍 مكانك داخل النادي (ملعب، منطقة، إلخ)</div>
-                    <input type="text" id="inside-location" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;margin-bottom:.35rem;display:block;" data-ar-placeholder="مثال: ملعب التنس، الحديقة، المسبح" data-en-placeholder="e.g. Tennis court, Garden, Pool area" placeholder="مثال: ملعب التنس، الحديقة، المسبح" />
-                    <input type="text" id="inside-name" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;margin-bottom:.35rem;display:block;" data-ar-placeholder="اسمك" data-en-placeholder="Your name" placeholder="اسمك" />
-                    <input type="tel" id="inside-phone" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;display:block;" dir="ltr" data-ar-placeholder="رقم موبايلك" data-en-placeholder="Your phone number" placeholder="رقم موبايلك" />
-                </div>
-
-                <!-- Delivery sub-options -->
-                <div id="svc-detail-outside" style="display:none;">
-                    <!-- Call-first alert box -->
-                    <div style="background:rgba(255,209,0,.07);border:1.5px solid var(--yellow);padding:.65rem .8rem;margin-bottom:.7rem;">
-                        <div style="color:var(--yellow);font-size:.78rem;font-weight:800;margin-bottom:.4rem;" data-ar="⚠️ مهم جداً — لازم تتصل بينا الأول!" data-en="⚠️ Very Important — You must call us first!">⚠️ مهم جداً — لازم تتصل بينا الأول!</div>
-                        <div style="color:#ccc;font-size:.72rem;margin-bottom:.55rem;" data-ar="التوصيل مش متاح إلا بعد اتفاق مسبق معانا. اتصل دلوقتي واتفق على التفاصيل، وبعدين ابعت الطلب." data-en="<span dir='ltr'>Delivery is only available after prior arrangement. Call now, confirm the details, then place your order.</span>">التوصيل مش متاح إلا بعد اتفاق مسبق معانا. اتصل دلوقتي واتفق على التفاصيل، وبعدين ابعت الطلب.</div>
-                        <div style="display:flex;flex-direction:column;gap:.35rem;margin-bottom:.6rem;">
-                            <a href="tel:01147324430" style="display:flex;align-items:center;gap:.5rem;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.45rem .8rem;font-size:.84rem;font-family:'Cairo',sans-serif;text-decoration:none;font-weight:600;">📞 01147324430</a>
-                            <a href="tel:01117467651" style="display:flex;align-items:center;gap:.5rem;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.45rem .8rem;font-size:.84rem;font-family:'Cairo',sans-serif;text-decoration:none;font-weight:600;">📞 01117467651</a>
-                        </div>
-                        <!-- Confirmation checkbox -->
-                        <label style="display:flex;align-items:flex-start;gap:.5rem;cursor:pointer;">
-                            <input type="checkbox" id="outside-confirmed" onchange="validateOrder()" style="margin-top:.15rem;accent-color:var(--yellow);width:16px;height:16px;flex-shrink:0;" />
-                            <span style="font-size:.72rem;color:var(--yellow);font-weight:700;" data-ar="✅ اتصلت وأكدت — أنا عارف التفاصيل" data-en="✅ I called and confirmed — I know the details">✅ اتصلت وأكدت — أنا عارف التفاصيل</span>
-                        </label>
-                    </div>
-                    <!-- Customer details -->
-                    <input type="text" id="outside-address" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;margin-bottom:.35rem;display:block;box-sizing:border-box;" data-ar-placeholder="عنوانك بالتفصيل" data-en-placeholder="Your full address" placeholder="عنوانك بالتفصيل" />
-                    <input type="text" id="outside-name" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;margin-bottom:.35rem;display:block;box-sizing:border-box;" data-ar-placeholder="اسمك" data-en-placeholder="Your name" placeholder="اسمك" />
-                    <input type="tel" id="outside-phone" style="width:100%;background:var(--card2);border:1px solid var(--border);color:#fff;padding:.5rem .8rem;font-size:.82rem;outline:none;font-family:'Cairo',sans-serif;display:block;box-sizing:border-box;" dir="ltr" data-ar-placeholder="رقم موبايلك" data-en-placeholder="Your phone number" placeholder="رقم موبايلك" />
-                </div>
-            </div>
-            <!-- ══ END SERVICE TYPE SELECTOR ══ -->
-
-            <!-- ══ END PAYMENT SELECTOR ══ -->
-
-            <button class="wa-btn" onclick="sendOrder()" id="wa-btn">
-                <span style="font-size:1.2rem">💬</span>
-                <span data-ar="أرسل الطلب على واتساب" data-en="Send Order on WhatsApp">أرسل الطلب على واتساب</span>
-            </button>
-            <div class="cart-note" data-ar="💡 هيتفتح واتساب تلقائياً مع تفاصيل طلبك · MENSHOS نادي الصيد، الدقي"
-                data-en="💡 WhatsApp will open with your full order details · MENSHOS El Said Club, Dokki">💡 هيتفتح
-                واتساب تلقائياً مع تفاصيل طلبك · MENSHOS نادي الصيد، الدقي</div>
-        </div>
+        <div class="drw-foot"><div class="drw-total"><span class="drw-total-lbl" data-ar="إجمالي طلبك" data-en="Order total">إجمالي طلبك</span><div class="drw-total-val"><span id="cart-total">0</span> <small data-ar="ج.م" data-en="EGP">ج.م</small></div></div><p id="checkout-status" class="checkout-status" role="status" aria-live="polite"></p><button class="wa-btn" type="button" onclick="sendOrder()" id="wa-btn"><span data-ar="أرسل الطلب على واتساب" data-en="Send order on WhatsApp">أرسل الطلب على واتساب</span><span class="go-arrow" aria-hidden="true"></span></button><p class="cart-note" data-ar="هيتفتح واتساب بتفاصيل طلبك للمراجعة والإرسال." data-en="WhatsApp opens with your order details to review and send.">هيتفتح واتساب بتفاصيل طلبك للمراجعة والإرسال.</p></div>
     </div>
 
     <!-- CUSTOMIZATION MODAL -->
     <div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
-        <div class="modal" id="modal">
+        <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
             <div class="modal-hdr">
                 <h3 id="modal-title">Customize</h3>
-                <button class="modal-close" onclick="closeModal()">✕</button>
+                <button class="modal-close" onclick="closeModal()" aria-label="إغلاق / Close">✕</button>
             </div>
             <div class="modal-body" id="modal-body"></div>
             <div class="modal-footer">
-                <div class="modal-total" id="modal-total">0 EGP</div>
+                <div class="modal-qty" dir="ltr"><button class="modal-qty-btn" type="button" onclick="changeModalQty(-1)" aria-label="تقليل الكمية / Decrease quantity">−</button><span class="modal-qty-num" id="modal-qty-num" aria-live="polite">1</span><button class="modal-qty-btn" type="button" onclick="changeModalQty(1)" aria-label="زيادة الكمية / Increase quantity">+</button></div>
                 <button class="modal-add-btn" onclick="confirmAdd()" id="modal-add-btn">
                     <span data-ar="أضف للسلة" data-en="Add to Cart">أضف للسلة</span>
+                    <span class="modal-total" id="modal-total">0 EGP</span>
                 </button>
+                <p id="modal-choice-hint" class="modal-choice-hint" aria-live="polite"></p>
             </div>
         </div>
     </div>
 
-    <div id="toast"></div>
+    <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script>
         // ═══════════════════════ LANGUAGE ═══════════════════════
         let lang = 'ar';
+        function currencyLabel() { return lang === 'ar' ? 'ج.م' : 'EGP'; }
+        function formatMoney(amount) { return `${Number(amount).toLocaleString('en-US', { maximumFractionDigits: 2 })} ${currencyLabel()}`; }
+        function formatChoiceLabel(value) {
+            const original = String(value || '').replace(/\s*\+\d+\s*$/, '').trim();
+            const parts = original.split(/\s*\/\s*/);
+            if (parts.length > 1) return parts[lang === 'ar' ? 0 : parts.length - 1].trim();
+            const localized = lang === 'ar' ? original.replace(/[\p{Script=Latin}&]+/gu, '') : original.replace(/[\p{Script=Arabic}]+/gu, '');
+            return localized.replace(/\s+/g, ' ').trim() || original;
+        }
+        const MODIFIER_LABELS = {
+            syrian: { ar: 'عيش سوري', en: 'Syrian bread' }, french: { ar: 'عيش فرنساوي', en: 'French bread' },
+            small: { ar: 'صغير', en: 'Small' }, large: { ar: 'كبير', en: 'Large' },
+            basmati: { ar: 'أرز بسمتي', en: 'Basmati Rice' }, white: { ar: 'أرز أبيض', en: 'White Rice' },
+            'pasta-white': { ar: 'باستا وايت صوص', en: 'Pasta White Sauce' }, 'pasta-red': { ar: 'باستا ريد صوص', en: 'Pasta Red Sauce' },
+            fries: { ar: 'فرايز', en: 'Fries' }, veggies: { ar: 'خضار سوتيه', en: 'Sautéed Veggies' }
+        };
+        function modifierKey(value) {
+            const text = String(value || '').trim();
+            return Object.keys(MODIFIER_LABELS).find(key => key === text || Object.values(MODIFIER_LABELS[key]).some(label => label.toLowerCase() === text.toLowerCase())) || text;
+        }
+        function normalizeModifiers(mods = {}) {
+            return {
+                bread: modifierKey(mods.bread),
+                size: modifierKey(mods.size),
+                sauce: [...new Set(String(mods.sauce || '').split(',').map(value => value.trim()).filter(Boolean))].sort().join(', '),
+                removed: [...new Set(mods.removed || [])].sort(), extras: [...new Set(mods.extras || [])].sort(),
+                extrasTotal: Number(mods.extrasTotal) || 0,
+                side: String(mods.side || '').split(' + ').map(modifierKey).filter(Boolean).join(' + '),
+                note: String(mods.note || '')
+            };
+        }
         function setLang(l) {
+            if (!['ar', 'en'].includes(l) || l === lang) return;
+            persistCheckoutDraft();
             sessionStorage.setItem('menshos_lang', l);
             sessionStorage.setItem('menshos_cart', JSON.stringify(cart));
             sessionStorage.setItem('menshos_payment', selectedPayment);
             sessionStorage.setItem('menshos_service', selectedService);
-            location.reload();
+            sessionStorage.setItem('menshos_loader', '1');
+            document.documentElement.classList.add('is-loading');
+            // Let the loader fade in first, so the reload happens behind it.
+            setTimeout(() => location.reload(), 300);
         }
 
         // ═══════════════════════ MENU DATA ═══════════════════════
@@ -3083,7 +2417,7 @@
             {
                 id: 'chicken', icon: '🍗',
                 name: { ar: 'فرايد تشيكن', en: 'Fried Chicken' },
-                sub: { ar: 'Fried Chicken', en: 'Crispy chicken sandwiches' },
+                sub: { ar: 'ساندوتشات فراخ كريسبي', en: 'Crispy chicken sandwiches' },
                 items: [
                     { id: 'fc1', name: { ar: 'فرايد تشيكن ساندوتش', en: 'Fried Chicken Sandwich' }, desc: { ar: 'صدور فراخ كريسبي · خس · طماطم · بصل', en: 'Crispy chicken breast · lettuce · tomato · onion' }, price: 120, sauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Buffalo بافلو'], removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10', 'جبنة أمريكان / American Cheese +15', 'هالبينو / Jalapeño +10'], tags: ['bs'] },
                     { id: 'fc2', name: { ar: 'فرايد تشيكن تشيز ساندوتش', en: 'Fried Chicken Cheese Sandwich' }, desc: { ar: 'صدور فراخ كريسبي · خس · طماطم · بصل · صوص شيدر', en: 'Crispy chicken breast · lettuce · tomato · onion · cheddar sauce' }, price: 120, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', 'صوص شيدر / Cheddar Sauce'], extras: ['موتزاريلا / Mozzarella +15', 'هالبينو / Jalapeño +10'], tags: [] },
@@ -3092,7 +2426,7 @@
             {
                 id: 'wings', icon: '🍖',
                 name: { ar: 'تشيكن ونجز وتندرز', en: 'Wings & Tenders' },
-                sub: { ar: 'Wings & Tenders', en: '6 pieces per order' },
+                sub: { ar: 'أجنحة وستربس فراخ', en: 'Wings and chicken tenders' },
                 items: [
                     { id: 'w1', name: { ar: 'باربكيو فرايد تشيكن ونجز', en: 'BBQ Fried Chicken Wings' }, desc: { ar: '6 قطع', en: '6 pieces' }, price: 95, sauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Buffalo بافلو'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: [] },
                     { id: 'w2', name: { ar: 'بافلو فرايد تشيكن ونجز', en: 'Buffalo Fried Chicken Wings' }, desc: { ar: '6 قطع', en: '6 pieces' }, price: 95, sauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Buffalo بافلو'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: ['spicy'] },
@@ -3105,25 +2439,25 @@
             {
                 id: 'burgers', icon: '🍔',
                 name: { ar: 'برجر', en: 'Burgers' },
-                sub: { ar: 'Burgers', en: '' },
+                sub: { ar: 'برجر', en: '' },
                 items: [
-                    { id: 'b1', name: { ar: 'أولد سكول برجر', en: 'Old School Burger' }, desc: { ar: 'برجر · خس · طاطم · بصل · كاتشب · مايونيز', en: 'Burger patty · lettuce · tomato · onion · ketchup · mayo' }, price: 110, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', 'كاتشب / Ketchup', 'مايونيز / Mayo'], extras: ['باتي إضافية / Extra Patty +35', 'جبنة / Cheese +15', 'هالبينو / Jalapeño +10'], tags: [] },
-                    { id: 'b2', name: { ar: 'تكساس برجر', en: 'Texas Burger' }, desc: { ar: 'برجر · خس · طاطم · بصل · صوص تكساس', en: 'Burger patty · lettuce · tomato · onion · Texas sauce' }, price: 110, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: ['باتي إضافية / Extra Patty +35', 'جبنة / Cheese +15'], tags: [] },
+                    { id: 'b1', name: { ar: 'أولد سكول برجر', en: 'Old School Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · كاتشب · مايونيز', en: 'Burger patty · lettuce · tomato · onion · ketchup · mayo' }, price: 110, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', 'كاتشب / Ketchup', 'مايونيز / Mayo'], extras: ['باتي إضافية / Extra Patty +35', 'جبنة / Cheese +15', 'هالبينو / Jalapeño +10'], tags: [] },
+                    { id: 'b2', name: { ar: 'تكساس برجر', en: 'Texas Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · صوص تكساس', en: 'Burger patty · lettuce · tomato · onion · Texas sauce' }, price: 110, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: ['باتي إضافية / Extra Patty +35', 'جبنة / Cheese +15'], tags: [] },
                     { id: 'b3', name: { ar: 'باربكيو برجر', en: 'BBQ Burger' }, desc: { ar: 'برجر · مشروم · بصل مكرمل · خس · صوص باربكيو', en: 'Burger patty · mushroom · caramelized onion · lettuce · BBQ sauce' }, price: 140, removables: ['مشروم / Mushroom', 'بصل مكرمل / Caramelized Onion', 'خس / Lettuce'], extras: ['باتي إضافية / Extra Patty +35', 'جبنة / Cheese +15'], tags: [] },
                 ]
             },
             {
                 id: 'sandwiches', icon: '🥪',
                 name: { ar: 'ساندوتشات', en: 'Sandwiches' },
-                sub: { ar: 'سوري أو فرنساوي', en: 'Soury or French bread' },
+                sub: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' },
                 items: [
-                    { id: 's1', name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: 'صدور فراخ مشوية · أمريكان تشيز · خس · طماطم · مايونيز', en: 'Grilled chicken breast · American cheese · lettuce · tomato · mayo' }, price: 100, removables: ['أمريكان تشيز / American Cheese', 'خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10', 'هالبينو / Jalapeño +10'], tags: [] },
-                    { id: 's2', name: { ar: 'كفتة ساندوتش', en: 'Kofta Sandwich' }, desc: { ar: 'كفتة مشوية · طحينة · طماطم · بصل', en: 'Grilled kofta · tahini · tomato · onion' }, price: 100, removables: ['طحينة / Tahini', 'طماطم / Tomato', 'بصل / Onion'], extras: ['قطعة كفتة إضافية / Extra Kofta +35'], tags: [] },
-                    { id: 's3', name: { ar: 'شيش طاووق ساندوتش', en: 'Shish Tawook Sandwich' }, desc: { ar: 'فراخ شيش · فلفل ألوان · بصل · صوص تكساس', en: 'Shish chicken · colored peppers · onion · Texas sauce' }, price: 95, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: [] },
-                    { id: 's4', name: { ar: 'كريسبي تشيكن ساندوتش', en: 'Crispy Chicken Sandwich' }, desc: { ar: 'فراخ كريسبي · خس · طماطم · صوص رانش', en: 'Crispy chicken · lettuce · tomato · ranch sauce' }, price: 95, removables: ['خس / Lettuce', 'طماطم / Tomato'], extras: ['هالبينو / Jalapeño +10', 'جبنة / Cheese +15'], tags: [] },
-                    { id: 's5', name: { ar: 'تشيكن فاهيتا ساندوتش', en: 'Chicken Fajita Sandwich' }, desc: { ar: 'صدور فراخ · بصل · فلفل ألوان · صوص تكساس', en: 'Chicken breast · onion · colored peppers · Texas sauce' }, price: 95, removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: [] },
-                    { id: 's6', name: { ar: 'تشيكن بانيه (Pane) ساندوتش', en: 'Chicken Pane Sandwich' }, desc: { ar: 'صدور فراخ بانيه · خس · طماطم · مايونيز', en: 'Pane chicken breast · lettuce · tomato · mayo' }, price: 100, removables: ['خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: ['جبنة / Cheese +15'], tags: [] },
-                    { id: 's7', name: { ar: 'هوت دوج مكسيكان', en: 'Mexican Hot Dog' }, desc: { ar: 'هوت دوج · فلفل ألوان · بصل · صوص تكساس', en: 'Hot dog · colored peppers · onion · Texas sauce' }, price: 85, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['جبنة / Cheese +15'], tags: [] },
+                    { id: 's1', breadOptions: true, name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: 'صدور فراخ مشوية · أمريكان تشيز · خس · طماطم · مايونيز', en: 'Grilled chicken breast · American cheese · lettuce · tomato · mayo' }, price: 100, removables: ['أمريكان تشيز / American Cheese', 'خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10', 'هالبينو / Jalapeño +10'], tags: [] },
+                    { id: 's2', breadOptions: true, name: { ar: 'كفتة ساندوتش', en: 'Kofta Sandwich' }, desc: { ar: 'كفتة مشوية · طحينة · طماطم · بصل', en: 'Grilled kofta · tahini · tomato · onion' }, price: 100, removables: ['طحينة / Tahini', 'طماطم / Tomato', 'بصل / Onion'], extras: ['قطعة كفتة إضافية / Extra Kofta +35'], tags: [] },
+                    { id: 's3', breadOptions: true, name: { ar: 'شيش طاووق ساندوتش', en: 'Shish Tawook Sandwich' }, desc: { ar: 'فراخ شيش · فلفل ألوان · بصل · صوص تكساس', en: 'Shish chicken · colored peppers · onion · Texas sauce' }, price: 95, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: [] },
+                    { id: 's4', breadOptions: true, name: { ar: 'كريسبي تشيكن ساندوتش', en: 'Crispy Chicken Sandwich' }, desc: { ar: 'فراخ كريسبي · خس · طماطم · صوص رانش', en: 'Crispy chicken · lettuce · tomato · ranch sauce' }, price: 95, removables: ['خس / Lettuce', 'طماطم / Tomato'], extras: ['هالبينو / Jalapeño +10', 'جبنة / Cheese +15'], tags: [] },
+                    { id: 's5', breadOptions: true, name: { ar: 'تشيكن فاهيتا ساندوتش', en: 'Chicken Fajita Sandwich' }, desc: { ar: 'صدور فراخ · بصل · فلفل ألوان · صوص تكساس', en: 'Chicken breast · onion · colored peppers · Texas sauce' }, price: 95, removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], extras: ['صوص تكساس إضافي / Extra Texas Sauce +10', 'صوص بافلو إضافي / Extra Buffalo Sauce +10', 'صوص باربكيو إضافي / Extra BBQ Sauce +10', 'صوص رانش إضافي / Extra Ranch Sauce +10'], tags: [] },
+                    { id: 's6', breadOptions: true, name: { ar: 'تشيكن بانيه ساندوتش', en: 'Chicken Pane Sandwich' }, desc: { ar: 'صدور فراخ بانيه · خس · طماطم · مايونيز', en: 'Pane chicken breast · lettuce · tomato · mayo' }, price: 100, removables: ['خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: ['جبنة / Cheese +15'], tags: [] },
+                    { id: 's7', breadOptions: true, name: { ar: 'هوت دوج مكسيكان', en: 'Mexican Hot Dog' }, desc: { ar: 'هوت دوج · فلفل ألوان · بصل · صوص تكساس', en: 'Hot dog · colored peppers · onion · Texas sauce' }, price: 85, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['جبنة / Cheese +15'], tags: [] },
                 ]
             },
             {
@@ -3131,8 +2465,8 @@
                 name: { ar: 'لودد فرايز', en: 'Loaded Fries' },
                 sub: { ar: 'صغير / كبير', en: 'Small / Large' },
                 items: [
-                    { id: 'lf1', name: { ar: 'لودد فرايز كريسبي تشيكن', en: 'Crispy Chicken Loaded Fries' }, desc: { ar: 'قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Crispy chicken pieces · lettuce · tomato · onion · choose 3 sauces' }, price: 100, priceNote: { ar: 'صغير 100 / كبير 130 EGP', en: 'Small 100 / Large 130 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Sweet Chilli سويت شيلي', 'Buffalo بافلو', 'Garlic Mayo جارلك مايو'], paidSauces: ['Cheddar شيدر +15'], removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: ['bs'] },
-                    { id: 'lf2', name: { ar: 'لودد فرايز برجر', en: 'Burger Loaded Fries' }, desc: { ar: 'برجر · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Burger · lettuce · tomato · onion · choose 3 sauces' }, price: 100, priceNote: { ar: 'صغير 100 / كبير 130 EGP', en: 'Small 100 / Large 130 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Sweet Chilli سويت شيلي', 'Buffalo بافلو', 'Garlic Mayo جارلك مايو'], paidSauces: ['Cheddar شيدر +15'], removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: [] },
+                    { id: 'lf1', name: { ar: 'لودد فرايز كريسبي تشيكن', en: 'Crispy Chicken Loaded Fries' }, desc: { ar: 'قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Crispy chicken pieces · lettuce · tomato · onion · choose 3 sauces' }, price: 100, priceNote: { ar: 'صغير 100 / كبير 130 ج.م', en: 'Small 100 / Large 130 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Sweet Chilli سويت شيلي', 'Buffalo بافلو', 'Garlic Mayo جارلك مايو'], paidSauces: ['Cheddar شيدر +15'], removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: ['bs'] },
+                    { id: 'lf2', name: { ar: 'لودد فرايز برجر', en: 'Burger Loaded Fries' }, desc: { ar: 'برجر · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Burger · lettuce · tomato · onion · choose 3 sauces' }, price: 100, priceNote: { ar: 'صغير 100 / كبير 130 ج.م', en: 'Small 100 / Large 130 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: ['Ranch رانش', 'Texas تكساس', 'BBQ باربكيو', 'Sweet Chilli سويت شيلي', 'Buffalo بافلو', 'Garlic Mayo جارلك مايو'], paidSauces: ['Cheddar شيدر +15'], removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: [] },
                 ]
             },
             {
@@ -3143,7 +2477,7 @@
                     { id: 'hw1', name: { ar: 'رغيف حواوشي بلدي وسط', en: 'Medium Hawawshi Bread' }, desc: { ar: '', en: '' }, price: 40, tags: [] },
                     { id: 'hw2', name: { ar: 'رغيف حواوشي بلدي كبير', en: 'Large Hawawshi Bread' }, desc: { ar: 'طحينة · طرشي', en: 'Tahini · pickles' }, price: 80, removables: ['طحينة / Tahini', 'طرشي / Pickles'], tags: [] },
                     { id: 'hw3', name: { ar: 'وجبة حواوشي بلدي', en: 'Hawawshi Baladi Meal' }, desc: { ar: 'رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب', en: 'Hawawshi bread · fries · tahini · pickles · ketchup' }, price: 100, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], extras: ['بطاطس إضافية / Extra Fries +25'], tags: ['bs'] },
-                    { id: 'hw4', name: { ar: 'وجبة حواوشي MENSHOS', en: 'MENSHOS Hawawshi Meal' }, desc: { ar: 'رغيف حواوشي + رغيف وسط · فرايز · طحينة · طرشي · كاتشب', en: 'Large + medium hawawshi bread · fries · tahini · pickles · ketchup' }, price: 130, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], extras: ['بطاطس إضافية / Extra Fries +25'], tags: ['bs'] },
+                    { id: 'hw4', name: { ar: 'وجبة حواوشي منشوز', en: 'MENSHOS Hawawshi Meal' }, desc: { ar: 'رغيف حواوشي + رغيف وسط · فرايز · طحينة · طرشي · كاتشب', en: 'Large + medium hawawshi bread · fries · tahini · pickles · ketchup' }, price: 130, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], extras: ['بطاطس إضافية / Extra Fries +25'], tags: ['bs'] },
                     { id: 'hw5', name: { ar: 'وجبة حواوشي دبل', en: 'Double Hawawshi Meal' }, desc: { ar: '2 رغيف كبير · فرايز · 2 طحينة · كاتشب · 2 طرشي', en: '2 large breads · fries · 2 tahini · ketchup · 2 pickles' }, price: 180, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], tags: [] },
                 ]
             },
@@ -3152,10 +2486,10 @@
                 name: { ar: 'وجبات رئيسية', en: 'Main Meals' },
                 sub: { ar: 'كل الوجبات مع أرز + فرايز + خضار أو باستا', en: 'All meals with rice + fries + veggies or pasta' },
                 items: [
-                    { id: 'm1', name: { ar: 'جريلد تشيكن Diet Meal', en: 'Grilled Chicken Diet Meal' }, desc: { ar: 'أرز بسمتي · خضار سوتيه', en: 'Basmati rice · sautéed veggies' }, price: 185, extras: ['أرز إضافي / Extra Rice +25', 'خضار سوتيه إضافية / Extra Veggies +50'], tags: [] },
+                    { id: 'm1', name: { ar: 'وجبة جريلد تشيكن دايت', en: 'Grilled Chicken Diet Meal' }, desc: { ar: 'أرز بسمتي · خضار سوتيه', en: 'Basmati rice · sautéed veggies' }, price: 185, extras: ['أرز إضافي / Extra Rice +25', 'خضار سوتيه إضافية / Extra Veggies +50'], tags: [] },
                     { id: 'm2', name: { ar: 'جريلد تشيكن مشروم', en: 'Grilled Chicken Mushroom' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
                     { id: 'm3', name: { ar: 'جريلد تشيكن ليمون صوص', en: 'Grilled Chicken Lemon Sauce' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
-                    { id: 'm4', name: { ar: 'تشيكن بانيه (Pane) وجبة', en: 'Chicken Pane Meal' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
+                    { id: 'm4', name: { ar: 'تشيكن بانيه وجبة', en: 'Chicken Pane Meal' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
                     { id: 'm5', name: { ar: 'كريسبي تشيكن وجبة', en: 'Crispy Chicken Meal' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
                     { id: 'm6', name: { ar: 'فاهيتا فراخ وجبة', en: 'Chicken Fajita Meal' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
                     { id: 'm7', name: { ar: 'شيش طاووق وجبة', en: 'Shish Tawook Meal' }, desc: { ar: 'أرز بسمتي · فرايز · خضار سوتيه أو باستا', en: 'Basmati rice · fries · sautéed veggies or pasta' }, price: 185, sideOptions: true, tags: [] },
@@ -3188,8 +2522,8 @@
                     { id: 'pa1', name: { ar: 'باستا وايت صوص سادة', en: 'Plain White Sauce Pasta' }, desc: { ar: 'مكرونه بنا · وايت صوص', en: 'Penne pasta · white sauce' }, price: 70, extras: ['تشيكن / Chicken +35', 'مشروم / Mushroom +20', 'بيروني / Pepperoni +15'], tags: [] },
                     { id: 'pa2', name: { ar: 'الفريدو تشيكن باستا', en: 'Alfredo Chicken Pasta' }, desc: { ar: 'مكرونه بنا · صدور فراخ · مشروم · وايت صوص', en: 'Penne pasta · chicken breast · mushroom · white sauce' }, price: 125, removables: ['مشروم / Mushroom'], extras: ['موتزاريلا / Mozzarella +15'], tags: [] },
                     { id: 'pa3', name: { ar: 'كريسبي تشيكن باستا', en: 'Crispy Chicken Pasta' }, desc: { ar: 'مكرونه بنا · فراخ كريسبي · وايت صوص بالتاويل المكسيكي', en: 'Penne pasta · crispy chicken · white sauce with Mexican spice' }, price: 110, extras: ['موتزاريلا / Mozzarella +15'], tags: [] },
-                    { id: 'pa4', name: { ar: 'نيجرسكو جريلد تشيكن (Negresco)', en: 'Negresco Grilled Chicken' }, desc: { ar: 'مكرونه بنا · فراخ جريلد · وايت صوص · موتزاريلا', en: 'Penne pasta · grilled chicken · white sauce · mozzarella' }, price: 125, removables: ['موتزاريلا / Mozzarella'], tags: [] },
-                    { id: 'pa5', name: { ar: 'نيجرسكو كريسبي تشيكن (Negresco)', en: 'Negresco Crispy Chicken' }, desc: { ar: 'مكرونه بنا · فراخ كريسبي · وايت صوص · موتزاريلا', en: 'Penne pasta · crispy chicken · white sauce · mozzarella' }, price: 125, removables: ['موتزاريلا / Mozzarella'], tags: [] },
+                    { id: 'pa4', name: { ar: 'نيجرسكو جريلد تشيكن', en: 'Negresco Grilled Chicken' }, desc: { ar: 'مكرونه بنا · فراخ جريلد · وايت صوص · موتزاريلا', en: 'Penne pasta · grilled chicken · white sauce · mozzarella' }, price: 125, removables: ['موتزاريلا / Mozzarella'], tags: [] },
+                    { id: 'pa5', name: { ar: 'نيجرسكو كريسبي تشيكن', en: 'Negresco Crispy Chicken' }, desc: { ar: 'مكرونه بنا · فراخ كريسبي · وايت صوص · موتزاريلا', en: 'Penne pasta · crispy chicken · white sauce · mozzarella' }, price: 125, removables: ['موتزاريلا / Mozzarella'], tags: [] },
                     { id: 'pa6', name: { ar: 'أرابياتا', en: 'Arrabbiata' }, desc: { ar: 'مكرونه بنا · فلفل ألوان · زيتون · ريد صوص', en: 'Penne pasta · colored peppers · olives · red sauce' }, price: 70, removables: ['زيتون / Olives', 'فلفل ألوان / Peppers'], extras: ['تشيكن / Chicken +35'], tags: [] },
                     { id: 'pa7', name: { ar: 'بولونيز', en: 'Bolognese' }, desc: { ar: 'سباجيتي · لحمة مفرومة · ريد صوص', en: 'Spaghetti · minced meat · red sauce' }, price: 125, tags: [] },
                 ]
@@ -3228,8 +2562,8 @@
                     { id: 'may', name: { ar: 'مايونيز', en: 'Mayonnaise' }, desc: { ar: '', en: '' }, price: 5, tags: [] },
                     { id: 'ket', name: { ar: 'كاتشب', en: 'Ketchup' }, desc: { ar: '', en: '' }, price: 5, tags: [] },
                     { id: 'trk', name: { ar: 'طرشي', en: 'Pickles' }, desc: { ar: '', en: '' }, price: 5, tags: [] },
-                    { id: 'fr1', name: { ar: 'ساندوتش بطاطس تكساس / رانش / باربكيو', en: 'Fries Sandwich Texas / Ranch / BBQ' }, desc: { ar: 'سوري أو فرنساوي', en: 'Soury or French bread' }, price: 35, tags: [] },
-                    { id: 'fr2', name: { ar: 'ساندوتش بطاطس صوص شيدر', en: 'Fries Sandwich Cheddar Sauce' }, desc: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' }, price: 40, tags: [] },
+                    { id: 'fr1', breadOptions: true, name: { ar: 'ساندوتش بطاطس تكساس / رانش / باربكيو', en: 'Fries Sandwich Texas / Ranch / BBQ' }, desc: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' }, price: 35, sauces: ['صوص تكساس / Texas Sauce', 'صوص رانش / Ranch', 'صوص باربكيو / BBQ Sauce'], tags: [] },
+                    { id: 'fr2', breadOptions: true, name: { ar: 'ساندوتش بطاطس صوص شيدر', en: 'Fries Sandwich Cheddar Sauce' }, desc: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' }, price: 40, tags: [] },
                     { id: 'fr3', name: { ar: 'علبة بطاطس صغيرة', en: 'Small Fries Box' }, desc: { ar: '', en: '' }, price: 25, tags: [] },
                     { id: 'fr4', name: { ar: 'علبة بطاطس كبيرة', en: 'Large Fries Box' }, desc: { ar: '', en: '' }, price: 35, tags: [] },
                     { id: 'so1', name: { ar: 'شوربة كريمة فراخ', en: 'Cream of Chicken Soup' }, desc: { ar: '', en: '' }, price: 50, tags: [] },
@@ -3253,18 +2587,58 @@
 
         function getItem(id) { for (const c of MENU) for (const it of c.items) if (it.id === id) return it; return null; }
 
+        function restoreSavedCart(raw) {
+            if (!raw) return [];
+            try {
+                const entries = JSON.parse(raw);
+                if (!Array.isArray(entries)) return [];
+                return entries.flatMap(entry => {
+                    const item = getItem(entry?.id);
+                    if (!item || !Number.isSafeInteger(entry.qty) || entry.qty < 1) return [];
+                    const source = entry.mods && typeof entry.mods === 'object' ? entry.mods : {};
+                    const mods = normalizeModifiers({ ...source, removed: Array.isArray(source.removed) ? source.removed : [], extras: Array.isArray(source.extras) ? source.extras : [] });
+                    mods.removed = mods.removed.filter(value => item.removables?.includes(value));
+                    mods.extras = mods.extras.filter(value => item.extras?.includes(value));
+                    mods.size = item.sizeOptions ? mods.size : '';
+                    mods.bread = item.breadOptions && ['syrian', 'french'].includes(mods.bread) ? mods.bread : '';
+                    if (item.sizeOptions && !['small', 'large'].includes(mods.size)) return [];
+                    const sides = mods.side.split(' + ');
+                    if (item.sideOptions) {
+                        if (!['basmati', 'white', 'pasta-white', 'pasta-red'].includes(sides[0])) return [];
+                        if (['basmati', 'white'].includes(sides[0]) && !['fries', 'veggies'].includes(sides[1])) return [];
+                        mods.side = sides[0].startsWith('pasta-') ? sides[0] : sides.slice(0, 2).join(' + ');
+                    } else mods.side = '';
+                    if (item.multiSauceOptions) {
+                        const allowed = [...item.freeSauces, ...item.paidSauces];
+                        const sauces = mods.sauce.split(', ').filter(value => allowed.includes(value));
+                        if (sauces.length > 3) return [];
+                        mods.sauce = sauces.join(', ');
+                    } else mods.sauce = item.sauces ? (item.sauces.includes(mods.sauce) ? mods.sauce : item.sauces[0]) : '';
+                    const extraPrice = value => Number(String(value).match(/\+(\d+)\s*$/)?.[1] || 0);
+                    mods.extrasTotal = mods.extras.reduce((sum, value) => sum + extraPrice(value), 0)
+                        + (mods.size === 'large' ? 30 : 0)
+                        + (item.multiSauceOptions ? mods.sauce.split(', ').reduce((sum, value) => sum + extraPrice(value), 0) : 0);
+                    return [{ id: item.id, name: item.name[lang], price: item.price + mods.extrasTotal, qty: entry.qty, mods }];
+                });
+            } catch (error) {
+                console.warn('Invalid saved basket discarded');
+                return [];
+            }
+        }
+
         function addToCart(id, mods, qty) {
             const item = getItem(id);
             if (!item) return;
-            const modKey = JSON.stringify(mods || {});
-            const ex = cart.find(c => c.id === id && JSON.stringify(c.mods || {}) === modKey);
+            mods = normalizeModifiers(mods);
+            const modKey = JSON.stringify(mods);
+            const ex = cart.find(c => c.id === id && JSON.stringify(normalizeModifiers(c.mods)) === modKey);
             const q = qty || 1;
             if (ex) ex.qty += q;
             else cart.push({ id, name: typeof item.name === 'object' ? item.name[lang] : item.name, price: item.price + (mods && mods.extrasTotal || 0), qty: q, mods: mods || {} });
             saveCart();
             updateCartUI();
             showToast((lang === 'ar' ? '✔ اتضاف للسلة: ' : '✔ Added to cart: ') + (typeof item.name === 'object' ? item.name[lang] : item.name));
-            document.querySelectorAll('[id="btn-' + id + '"]').forEach(btn => {
+            document.querySelectorAll('[id="btn-' + id + '"], [id="bs-btn-' + id + '"]').forEach(btn => {
                 btn.textContent = lang === 'ar' ? '✔ اتضاف' : '✔ Added';
                 btn.classList.add('added');
                 setTimeout(() => {
@@ -3282,6 +2656,8 @@
         function clearCart() { cart = []; saveCart(); updateCartUI(); }
 
         function updateCartUI() {
+            const focusedAction = document.activeElement?.dataset.cartAction;
+            const focusedIndex = document.activeElement?.dataset.cartIndex;
             const total = cart.reduce((s, c) => s + c.price * c.qty, 0);
             const count = cart.reduce((s, c) => s + c.qty, 0);
             document.getElementById('hdr-count').textContent = count;
@@ -3290,8 +2666,9 @@
             const list = document.getElementById('cart-list');
             const waBtn = document.getElementById('wa-btn');
             const clrBtn = document.getElementById('clear-btn');
+            document.getElementById('drawer').classList.toggle('is-empty', !cart.length);
             if (!cart.length) {
-                list.innerHTML = `<div class="drw-empty"><span class="ei">🛒</span><p>${lang === 'ar' ? 'السلة فاضية<br>اختار من المنيو وأضف حاجات' : 'Cart is empty<br>Browse the menu and add items'}</p></div>`;
+                list.innerHTML = `<div class="drw-empty"><span class="empty-basket-mark" aria-hidden="true">+</span><h3>${lang === 'ar' ? 'مزاجك لسه مستنيك.' : 'GOOD FOOD AWAITS.'}</h3><p>${lang === 'ar' ? 'اختار أكلك من المنيو، وظبّطه على ذوقك.' : 'Find your favourite dish and make it yours.'}</p><button class="empty-basket-action" type="button" onclick="closeCart();jumpToSection('chicken')">${lang === 'ar' ? 'شوف المنيو' : 'Explore the menu'} <span class="go-arrow" aria-hidden="true"></span></button></div>`;
                 waBtn.disabled = true; clrBtn.style.display = 'none';
             } else {
                 clrBtn.style.display = 'block';
@@ -3300,82 +2677,169 @@
                     // Always render name from MENU in current language
                     const menuItem = getItem(c.id);
                     const displayName = menuItem ? (typeof menuItem.name === 'object' ? menuItem.name[lang] : menuItem.name) : c.name;
-                    return `<div class="ci">
-        <div>
+                    return `<div class="ci${RENEWED_FOOD_IDS.has(c.id) ? ' has-photo' : ''}">
+        ${RENEWED_FOOD_IDS.has(c.id) ? `<img class="ci-photo" src="${getFoodImage(c.id)}" alt="" width="80" height="80">` : ''}
+        <div class="ci-content">
           <div class="ci-name">${esc(displayName)}</div>
-          ${modsText ? `<div class="ci-mods">✏️ ${esc(modsText)}</div>` : ''}
-          <div class="ci-price">${c.price * c.qty} EGP</div>
+          ${modsText ? `<div class="ci-mods">${esc(modsText)}</div>` : ''}
+          <div class="ci-price">${formatMoney(c.price * c.qty)}</div>
+          <button class="ci-edit" type="button" data-cart-action="edit" data-cart-index="${i}" onclick="openCustomize('${c.id}',${i})">${lang === 'ar' ? 'عدّل اختياراتك' : 'Edit choices'}</button>
           <div class="ci-qty">
-            <button class="qbtn" onclick="chgQty(${i},-1)">−</button>
+            <button class="qbtn" type="button" data-cart-action="decrease" data-cart-index="${i}" onclick="chgQty(${i},-1)" aria-label="${lang === 'ar' ? 'تقليل كمية' : 'Decrease quantity of'} ${esc(displayName)}">−</button>
             <span class="qnum">${c.qty}</span>
-            <button class="qbtn" onclick="chgQty(${i},1)">+</button>
-            <span style="color:var(--gray);font-size:.72rem;margin-right:.3rem;">× ${c.price} EGP</span>
+            <button class="qbtn" type="button" data-cart-action="increase" data-cart-index="${i}" onclick="chgQty(${i},1)" aria-label="${lang === 'ar' ? 'زيادة كمية' : 'Increase quantity of'} ${esc(displayName)}">+</button>
+            <span class="ci-unit-price">× ${formatMoney(c.price)}</span>
           </div>
         </div>
-        <button class="ci-del" onclick="removeItem(${i})">✕</button>
+        <button class="ci-del" type="button" data-cart-action="remove" data-cart-index="${i}" onclick="removeItem(${i})" aria-label="${lang === 'ar' ? 'احذف' : 'Remove'} ${esc(displayName)}">×</button>
       </div>`;
                 }).join('');
             }
             validateOrder();
+            if (focusedAction) {
+                const replacement = list.querySelector(`[data-cart-index="${Math.min(Number(focusedIndex), cart.length - 1)}"][data-cart-action="${focusedAction}"]`);
+                (replacement || list.querySelector('.empty-basket-action') || document.querySelector('.drw-close')).focus({ preventScroll: true });
+            } else if (!cart.length && document.activeElement === clrBtn) {
+                list.querySelector('.empty-basket-action').focus({ preventScroll: true });
+            }
         }
 
         function validateOrder() {
             const waBtn = document.getElementById('wa-btn');
             if (!waBtn) return;
-            if (!cart.length) { waBtn.disabled = true; return; }
-            if (!selectedPayment) { waBtn.disabled = true; return; }
-            if (!selectedService) { waBtn.disabled = true; return; }
+            if (!cart.length) { setCheckoutStatus(lang === 'ar' ? 'اختار أكلك من المنيو عشان تبدأ طلبك.' : 'Choose a dish from the menu to start.'); return; }
+            const needsBread = cart.find(entry => getItem(entry.id)?.breadOptions && !['syrian', 'french'].includes(entry.mods?.bread));
+            if (needsBread) {
+                const name = getItem(needsBread.id).name[lang];
+                setCheckoutStatus(lang === 'ar' ? `اضغط «عدّل اختياراتك» وحدد العيش لـ ${name}.` : `Use “Edit choices” to choose bread for ${name}.`);
+                return;
+            }
+            if (selectedPayment !== 'instapay') { setCheckoutStatus(lang === 'ar' ? 'اختار طريقة الدفع.' : 'Choose a payment method.'); return; }
+            if (!['pickup', 'inside', 'outside'].includes(selectedService)) { setCheckoutStatus(lang === 'ar' ? 'اختار الاستلام أو التوصيل.' : 'Choose pickup or delivery.'); return; }
             if (selectedService === 'pickup') {
                 const time = (document.getElementById('pickup-time')?.value || '').trim();
-                if (!time) { waBtn.disabled = true; return; }
-                if (!selectedPickupPoint) { waBtn.disabled = true; return; }
+                if (!time) { setCheckoutStatus(lang === 'ar' ? 'اكتب وقت الاستلام عشان تكمّل طلبك.' : 'Enter a pickup time to continue.'); return; }
+                if (!selectedPickupPoint) { setCheckoutStatus(lang === 'ar' ? 'اختار مكان الاستلام.' : 'Choose your pickup point.'); return; }
                 if (selectedPickupPoint === 'custom') {
                     const gv = (document.getElementById('custom-gate-val')?.value || '').trim();
-                    if (!gv) { waBtn.disabled = true; return; }
+                    if (!gv) { setCheckoutStatus(lang === 'ar' ? 'اكتب اسم أو رقم البوابة.' : 'Enter the gate name or number.'); return; }
                 }
                 const nm = (document.getElementById('pickup-name')?.value || '').trim();
                 const ph = (document.getElementById('pickup-phone')?.value || '').trim();
-                if (!nm || !ph) { waBtn.disabled = true; return; }
+                if (!nm || !ph) { setCheckoutStatus(lang === 'ar' ? 'كمّل اسمك ورقم موبايلك عشان نبعت طلبك.' : 'Enter your name and mobile number to continue.'); return; }
             } else if (selectedService === 'inside') {
                 const loc = (document.getElementById('inside-location')?.value || '').trim();
                 const nm  = (document.getElementById('inside-name')?.value || '').trim();
                 const ph  = (document.getElementById('inside-phone')?.value || '').trim();
-                if (!loc || !nm || !ph) { waBtn.disabled = true; return; }
+                if (!loc || !nm || !ph) { setCheckoutStatus(lang === 'ar' ? 'كمّل مكانك داخل النادي، اسمك ورقم موبايلك.' : 'Enter your club location, name and mobile number.'); return; }
             } else if (selectedService === 'outside') {
                 const confirmed = document.getElementById('outside-confirmed')?.checked;
-                if (!confirmed) { waBtn.disabled = true; return; }
+                if (!confirmed) { setCheckoutStatus(lang === 'ar' ? 'اتصل الأول وأكد اتفاق التوصيل من الاختيار فوق.' : 'Call first, then confirm the delivery agreement above.'); return; }
                 const addr = (document.getElementById('outside-address')?.value || '').trim();
                 const nm   = (document.getElementById('outside-name')?.value || '').trim();
                 const ph   = (document.getElementById('outside-phone')?.value || '').trim();
-                if (!addr || !nm || !ph) { waBtn.disabled = true; return; }
+                if (!addr || !nm || !ph) { setCheckoutStatus(lang === 'ar' ? 'كمّل عنوانك، اسمك ورقم موبايلك.' : 'Enter your address, name and mobile number.'); return; }
             }
-            waBtn.disabled = false;
+            const phone = document.getElementById(selectedService + '-phone')?.value || '';
+            if (!isValidOrderPhone(phone)) { setCheckoutStatus(lang === 'ar' ? 'اكتب رقم موبايل صحيح: من 7 إلى 15 رقم.' : 'Enter a valid phone number with 7–15 digits.'); return; }
+            setCheckoutStatus('');
         }
 
-        function buildModsText(mods) {
+        function isValidOrderPhone(value) {
+            const text = String(value).trim().replace(/[٠-٩]/g, digit => String(digit.charCodeAt(0) - 1632)).replace(/[۰-۹]/g, digit => String(digit.charCodeAt(0) - 1776));
+            return /^\+?[\d\s()-]+$/.test(text) && /^[0-9]{7,15}$/.test(text.replace(/\D/g, ''));
+        }
+
+        function setCheckoutStatus(reason) {
+            document.getElementById('wa-btn').disabled = !!reason;
+            const status = document.getElementById('checkout-status');
+            const message = reason || (lang === 'ar' ? 'راجع تفاصيل طلبك، وبعدها ابعته على واتساب.' : 'Review your details, then send your order on WhatsApp.');
+            if (status.textContent !== message) status.textContent = message;
+        }
+
+        function buildModsText(mods, joiner = ' | ') {
             if (!mods) return '';
+            mods = normalizeModifiers(mods);
             const parts = [];
-            if (mods.size) parts.push((lang === 'ar' ? 'الحجم: ' : 'Size: ') + mods.size);
-            if (mods.side) parts.push((lang === 'ar' ? 'السايد: ' : 'Side: ') + mods.side);
-            if (mods.sauce) parts.push((lang === 'ar' ? 'الصوص: ' : 'Sauce: ') + mods.sauce);
-            if (mods.removed && mods.removed.length) parts.push((lang === 'ar' ? 'بدون: ' : 'No: ') + mods.removed.join(', '));
-            if (mods.extras && mods.extras.length) parts.push((lang === 'ar' ? 'إضافات: ' : 'Extras: ') + mods.extras.join(', '));
+            const separator = lang === 'ar' ? '، ' : ', ';
+            const describe = value => {
+                const price = String(value).match(/\+(\d+)\s*$/);
+                return formatChoiceLabel(value) + (price ? ` (+${formatMoney(price[1])})` : '');
+            };
+            if (mods.bread) parts.push((lang === 'ar' ? 'العيش: ' : 'Bread: ') + (MODIFIER_LABELS[mods.bread]?.[lang] || mods.bread));
+            if (mods.size) parts.push((lang === 'ar' ? 'الحجم: ' : 'Size: ') + (MODIFIER_LABELS[mods.size]?.[lang] || mods.size));
+            if (mods.side) parts.push((lang === 'ar' ? 'السايد: ' : 'Side: ') + mods.side.split(' + ').map(key => MODIFIER_LABELS[key]?.[lang] || key).join(' + '));
+            if (mods.sauce) parts.push((lang === 'ar' ? 'الصوص: ' : 'Sauce: ') + mods.sauce.split(', ').map(describe).join(separator));
+            if (mods.removed.length) parts.push((lang === 'ar' ? 'بدون: ' : 'No: ') + mods.removed.map(formatChoiceLabel).join(separator));
+            if (mods.extras.length) parts.push((lang === 'ar' ? 'إضافات: ' : 'Extras: ') + mods.extras.map(describe).join(separator));
             if (mods.note) parts.push((lang === 'ar' ? 'ملاحظة: ' : 'Note: ') + mods.note);
-            return parts.join(' | ');
+            return parts.join(joiner);
         }
 
-        function openCart() { document.getElementById('drawer').classList.add('open'); document.getElementById('overlay').classList.add('open'); document.body.style.overflow = 'hidden'; }
-        function closeCart() { document.getElementById('drawer').classList.remove('open'); document.getElementById('overlay').classList.remove('open'); document.body.style.overflow = ''; }
+        let cartReturnFocus = null;
+        function openCart() {
+            cartReturnFocus = document.activeElement;
+            prepareCartControls();
+            document.getElementById('drawer').classList.add('open');
+            document.getElementById('overlay').classList.add('open');
+            document.getElementById('toast').style.opacity = '0';
+            document.body.style.overflow = 'hidden';
+            document.querySelector('.drw-close').focus({ preventScroll: true });
+        }
+        function closeCart() {
+            document.getElementById('drawer').classList.remove('open');
+            document.getElementById('overlay').classList.remove('open');
+            document.body.style.overflow = '';
+            if (cartReturnFocus?.isConnected) cartReturnFocus.focus({ preventScroll: true });
+        }
+        function prepareCartControls() {
+            document.querySelectorAll('#drawer .pay-opt').forEach(button => button.setAttribute('aria-pressed', String(button.classList.contains('selected'))));
+            document.querySelector('.drw-close').setAttribute('aria-label', lang === 'ar' ? 'إغلاق السلة' : 'Close basket');
+            document.getElementById('pay-instapay').setAttribute('aria-expanded', String(document.getElementById('instapay-info').open));
+        }
+        document.getElementById('drawer').addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') { e.preventDefault(); closeCart(); return; }
+            if (e.key !== 'Tab') return;
+            const controls = [...this.querySelectorAll('button:not(:disabled), input:not(:disabled), textarea, select, a[href], summary')].filter(control => control.getClientRects().length > 0);
+            const first = controls[0], last = controls[controls.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        });
+        document.getElementById('drawer').addEventListener('click', prepareCartControls);
+        document.getElementById('instapay-info').addEventListener('toggle', prepareCartControls);
+        document.getElementById('drawer').addEventListener('input', persistCheckoutDraft);
+        document.getElementById('drawer').addEventListener('change', persistCheckoutDraft);
+
+        let checkoutDraftReady = false;
+        function persistCheckoutDraft() {
+            if (!checkoutDraftReady) return;
+            const fields = {};
+            document.querySelectorAll('#drawer input[id]').forEach(input => {
+                fields[input.id] = input.type === 'checkbox' ? input.checked : input.value;
+            });
+            // This stays in the current tab's session; no customer details go to localStorage.
+            sessionStorage.setItem('menshos_checkout_draft', JSON.stringify({ fields, pickupPoint: selectedPickupPoint }));
+            sessionStorage.setItem('menshos_service', selectedService);
+            sessionStorage.setItem('menshos_payment', selectedPayment);
+        }
 
         // ═══════════════════════ PAYMENT METHOD — NEW ═══════════════════════
         let selectedPayment = 'instapay';
 
         function selectPayment(method) {
+            if (method !== 'instapay') return;
             selectedPayment = method;
             document.getElementById('pay-instapay').classList.toggle('selected', method === 'instapay');
             const info = document.getElementById('instapay-info');
             if (method === 'instapay') { info.classList.add('show'); } else { info.classList.remove('show'); }
             validateOrder();
+            persistCheckoutDraft();
+        }
+
+        function showPaymentInstructions() {
+            selectPayment('instapay');
+            document.getElementById('instapay-info').open = true;
+            prepareCartControls();
         }
 
         // ═══════════════════════ SERVICE TYPE ═══════════════════════
@@ -3383,6 +2847,7 @@
         let selectedPickupPoint = 'restaurant';
 
         function selectService(svc) {
+            if (!['pickup', 'inside', 'outside'].includes(svc)) return;
             selectedService = svc;
             ['pickup','inside','outside'].forEach(s => {
                 document.getElementById('svc-' + s).classList.toggle('selected', s === svc);
@@ -3395,9 +2860,12 @@
                 if (cb) cb.checked = false;
             }
             validateOrder();
+            prepareCartControls();
+            persistCheckoutDraft();
         }
 
         function selectPickupPoint(point) {
+            if (!['restaurant', 'custom'].includes(point)) return;
             selectedPickupPoint = point;
             ['restaurant','custom'].forEach(p => {
                 const el = document.getElementById('loc-' + (p === 'custom' ? 'custom-gate' : p));
@@ -3406,6 +2874,8 @@
             const customInput = document.getElementById('custom-gate-input');
             if (customInput) customInput.style.display = point === 'custom' ? 'block' : 'none';
             validateOrder();
+            prepareCartControls();
+            persistCheckoutDraft();
         }
 
         function selectLocation(loc) { selectPickupPoint(loc === 'gate' ? 'restaurant' : 'restaurant'); }
@@ -3424,48 +2894,60 @@
         let selectedBase = '';
         let selectedSideDish = '';
         let selectedSize = '';
+        let selectedBread = '';
         let sizePriceExtra = 0;
+        let modalReturnFocus = null;
+        let editingCartIndex = null;
 
-        function openCustomize(id) {
+        function openCustomize(id, editIndex = null) {
             const item = getItem(id);
             if (!item) return;
+            const existing = Number.isInteger(editIndex) && cart[editIndex]?.id === id ? cart[editIndex] : null;
+            const saved = normalizeModifiers(existing?.mods);
+            editingCartIndex = existing ? editIndex : null;
+            modalReturnFocus = document.activeElement;
             currentItemId = id;
-            modalQty = 1;
-            selectedSauce = item.sauces ? item.sauces[0] : '';
-            selectedSauces = new Set();
-            saucePriceTotal = 0;
-            selectedRemoved = new Set();
-            selectedExtras = new Set();
-            extrasPriceTotal = 0;
-            customComment = '';
-            selectedBase = '';
-            selectedSideDish = '';
-            selectedSize = '';
-            sizePriceExtra = 0;
+            modalQty = existing?.qty || 1;
+            selectedSauce = item.sauces ? (saved.sauce || item.sauces[0]) : '';
+            selectedSauces = new Set(item.multiSauceOptions ? saved.sauce.split(', ').filter(Boolean) : []);
+            saucePriceTotal = (item.paidSauces || []).filter(sauce => selectedSauces.has(sauce)).reduce((sum, sauce) => sum + Number(sauce.match(/\+(\d+)/)?.[1] || 0), 0);
+            selectedRemoved = new Set(saved.removed);
+            selectedExtras = new Set(saved.extras);
+            extrasPriceTotal = [...selectedExtras].reduce((sum, extra) => sum + Number(extra.match(/\+(\d+)/)?.[1] || 0), 0);
+            customComment = saved.note;
+            const sides = saved.side.split(' + ');
+            selectedBase = item.sideOptions ? sides[0] : '';
+            selectedSideDish = item.sideOptions ? (sides[1] || '') : '';
+            selectedSize = item.sizeOptions ? saved.size : '';
+            selectedBread = item.breadOptions ? saved.bread : '';
+            sizePriceExtra = selectedSize === 'large' ? 30 : 0;
 
             const name = typeof item.name === 'object' ? item.name[lang] : item.name;
             const desc = item.desc ? (typeof item.desc === 'object' ? item.desc[lang] : item.desc) : '';
 
-            document.getElementById('modal-title').textContent = lang === 'ar' ? 'تخصيص الطلب' : 'Customize Order';
+            document.getElementById('modal-title').textContent = lang === 'ar' ? 'ظبّطها على مزاجك' : 'MAKE IT YOURS';
             const addBtn = document.getElementById('modal-add-btn');
-            addBtn.querySelector('[data-ar]').textContent = lang === 'ar' ? 'أضف للسلة' : 'Add to Cart';
+            addBtn.querySelector('[data-ar]').textContent = existing ? (lang === 'ar' ? 'احفظ التعديل' : 'Save changes') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
             addBtn.disabled = !!item.sideOptions || !!item.sizeOptions;
 
-            let html = `<div class="modal-item-name">${name}</div>`;
-            if (desc) html += `<div class="modal-item-desc">${desc}</div>`;
+            let html = `<div class="custom-product${RENEWED_FOOD_IDS.has(id) ? ' has-photo' : ''}">${RENEWED_FOOD_IDS.has(id) ? `<img src="${getFoodImage(id)}" alt="" width="160" height="160">` : ''}<div><h4 class="modal-item-name">${esc(name)}</h4><p class="custom-base-price">${item.sizeOptions ? (lang === 'ar' ? 'من ' : 'From ') : ''}${formatMoney(item.price)}</p>${desc ? `<p class="modal-item-desc">${esc(desc)}</p>` : ''}</div></div>`;
+
+            if (item.breadOptions) {
+                html += `<div class="mod-section"><div class="mod-section-title"><span>${lang === 'ar' ? 'اختار العيش' : 'Choose your bread'}</span><span class="choice-badge">${lang === 'ar' ? 'مطلوب' : 'Required'}</span></div><div class="side-opts">${['syrian', 'french'].map(bread => `<div class="side-opt" id="bread-${bread}" onclick="pickBread('${bread}')"><div class="side-opt-radio"></div><span>${MODIFIER_LABELS[bread][lang]}</span></div>`).join('')}</div></div>`;
+            }
 
             // ── SIZE OPTIONS for loaded fries ──
             if (item.sizeOptions) {
                 html += `<div class="mod-section">
-  <div class="mod-section-title">${lang === 'ar' ? '📏 اختار الحجم (مطلوب)' : '📏 Choose Size (Required)'}</div>
+  <div class="mod-section-title"><span>${lang === 'ar' ? 'اختار الحجم' : 'Choose your size'}</span><span class="choice-badge">${lang === 'ar' ? 'مطلوب' : 'Required'}</span></div>
   <div class="side-opts">
     <div class="side-opt" id="size-small" onclick="pickSize('small')">
       <div class="side-opt-radio"></div>
-      <span style="font-size:.84rem;font-weight:700;">${lang === 'ar' ? 'صغير' : 'Small'} — ${item.price} EGP</span>
+      <span>${lang === 'ar' ? 'صغير' : 'Small'} — ${formatMoney(item.price)}</span>
     </div>
     <div class="side-opt" id="size-large" onclick="pickSize('large')">
       <div class="side-opt-radio"></div>
-      <span style="font-size:.84rem;font-weight:700;">${lang === 'ar' ? 'كبير' : 'Large'} — ${item.price + 30} EGP</span>
+      <span>${lang === 'ar' ? 'كبير' : 'Large'} — ${formatMoney(item.price + 30)}</span>
     </div>
   </div>
 </div>`;
@@ -3475,7 +2957,7 @@
             if (item.sideOptions) {
                 const ar = lang === 'ar';
                 html += `<div class="mod-section">
-  <div class="mod-section-title">${ar ? '🍽️ اختار السايد (مطلوب)' : '🍽️ Choose Your Side (Required)'}</div>
+  <div class="mod-section-title"><span>${ar ? 'اختار السايد' : 'Choose your side'}</span><span class="choice-badge">${ar ? 'مطلوب' : 'Required'}</span></div>
 
   <div class="side-opts">
     <div class="side-opt" id="so-basmati" onclick="pickBase('basmati')">
@@ -3514,19 +2996,19 @@
 
             if (item.multiSauceOptions) {
                 html += `<div class="mod-section">
-  <div class="mod-section-title">${lang === 'ar' ? 'اختار حتى 3 صوصات' : 'Choose Up to 3 Sauces'}</div>
+  <div class="mod-section-title"><span>${lang === 'ar' ? 'اختار حتى 3 صوصات' : 'Choose up to 3 sauces'}</span><span class="choice-badge" id="sauce-choice-count">0 / 3</span></div>
   <div style="color:var(--gray);font-size:.72rem;margin-bottom:.6rem;">${lang === 'ar' ? 'يمكنك اختيار حتى 3 صوصات. الشيدر يضيف +15 جنيه.' : 'You can choose up to 3 sauces. Cheddar adds +15 EGP.'}</div>
   <div class="mod-opts">`;
                 item.freeSauces.forEach(s => {
-                    html += `<div class="mod-opt" onclick="toggleFreeSauce(this,'${s.replace(/'/g,"\\'")}')">
-      <div class="mod-opt-left"><div class="mod-opt-check"></div><div class="mod-opt-name">${s}</div></div>
+                    html += `<div class="mod-opt" data-choice-kind="sauce" data-choice-value="${esc(s)}" onclick="toggleFreeSauce(this,'${s.replace(/'/g,"\\'")}')">
+      <div class="mod-opt-left"><div class="mod-opt-check"></div><div class="mod-opt-name">${esc(formatChoiceLabel(s))}</div></div>
       <div class="mod-opt-price free">${lang === 'ar' ? 'مجاناً' : 'Free'}</div>
     </div>`;
                 });
                 item.paidSauces.forEach(s => {
-                    html += `<div class="mod-opt" onclick="togglePaidSauce(this,'${s.replace(/'/g,"\\'")}',15)">
-      <div class="mod-opt-left"><div class="mod-opt-check"></div><div class="mod-opt-name">${s}</div></div>
-      <div class="mod-opt-price">+15 EGP</div>
+                    html += `<div class="mod-opt" data-choice-kind="sauce" data-choice-value="${esc(s)}" onclick="togglePaidSauce(this,'${s.replace(/'/g,"\\'")}',15)">
+      <div class="mod-opt-left"><div class="mod-opt-check"></div><div class="mod-opt-name">${esc(formatChoiceLabel(s))}</div></div>
+      <div class="mod-opt-price">+${formatMoney(15)}</div>
     </div>`;
                 });
                 html += `</div></div>`;
@@ -3538,70 +3020,104 @@
       <div class="mod-section-title">${sauceTitle}</div>
       <div class="sauce-opts-grid">`;
                 item.sauces.forEach((s, i) => {
-                    const isSel = i === 0;
-                    html += `<div class="sauce-opt${isSel ? ' sel' : ''}" onclick="pickSauce(this,'${s}')">
+                    const isSel = s === selectedSauce;
+                    html += `<div class="sauce-opt${isSel ? ' sel' : ''}" data-choice-kind="single" data-choice-value="${esc(s)}" onclick="pickSauce(this,'${s}')">
         <div class="sauce-radio"></div>
-        <div class="sauce-opt-name">${s}</div>
+        <div class="sauce-opt-name">${esc(formatChoiceLabel(s))}</div>
       </div>`;
                 });
                 html += `</div></div>`;
             }
 
             if (item.removables && item.removables.length) {
-                html += `<div class="mod-section">
-      <div class="mod-section-title">${lang === 'ar' ? 'اشيل إيه؟ (اختياري)' : 'Remove Ingredients (Optional)'}</div>
+                html += `<details class="mod-section mod-accordion">
+      <summary class="mod-section-title"><span>${lang === 'ar' ? 'شيل حاجة؟' : 'Leave something out?'}</span><span class="choice-optional">${lang === 'ar' ? 'اختياري' : 'Optional'}</span></summary>
       <div class="mod-opts">`;
                 item.removables.forEach(r => {
-                    html += `<div class="mod-opt" onclick="toggleRemove(this,'${r}')">
+                    html += `<div class="mod-opt" data-choice-kind="remove" data-choice-value="${esc(r)}" onclick="toggleRemove(this,'${r}')">
         <div class="mod-opt-left">
           <div class="mod-opt-check"></div>
-          <div class="mod-opt-name">${r}</div>
+          <div class="mod-opt-name">${esc(formatChoiceLabel(r))}</div>
         </div>
       </div>`;
                 });
-                html += `</div></div>`;
+                html += `</div></details>`;
             }
 
             if (item.extras && item.extras.length) {
                 html += `<div class="mod-section">
-      <div class="mod-section-title">${lang === 'ar' ? 'ضيف إيه؟' : 'Add Extras'}</div>
+      <div class="mod-section-title"><span>${lang === 'ar' ? 'زوّد المزاج' : 'Make it extra'}</span><span class="choice-optional">${lang === 'ar' ? 'اختياري' : 'Optional'}</span></div>
       <div class="mod-opts">`;
                 item.extras.forEach(e => {
                     const pMatch = e.match(/\+(\d+)/);
                     const p = pMatch ? parseInt(pMatch[1]) : 0;
-                    html += `<div class="mod-opt" data-price="${p}" onclick="toggleExtra(this,'${e}',${p})">
+                    html += `<div class="mod-opt" data-price="${p}" data-choice-kind="extra" data-choice-value="${esc(e)}" onclick="toggleExtra(this,'${e}',${p})">
         <div class="mod-opt-left">
           <div class="mod-opt-check"></div>
-          <div class="mod-opt-name">${e}</div>
+          <div class="mod-opt-name">${esc(formatChoiceLabel(e))}</div>
         </div>
-        <div class="mod-opt-price${p ? '' : ' free'}">+${p} EGP</div>
+        <div class="mod-opt-price${p ? '' : ' free'}">${p ? '+' + formatMoney(p) : (lang === 'ar' ? 'مجاناً' : 'Free')}</div>
       </div>`;
                 });
                 html += `</div></div>`;
             }
 
-            html += `<div class="mod-section">
-            <div class="mod-section-title">${lang === 'ar' ? 'إذا كنت تريد إضافة شيء غير موجود في الخيارات، اكتب هنا' : 'If you want to add something not in the options, please write it here'}</div>
+            html += `<details class="mod-section mod-accordion">
+            <summary class="mod-section-title"><span>${lang === 'ar' ? 'أي ملاحظات؟' : 'Any special requests?'}</span><span class="choice-optional">${lang === 'ar' ? 'اختياري' : 'Optional'}</span></summary>
             <textarea
                 class="mod-note"
                 id="custom-comment"
                 placeholder="${lang === 'ar' ? 'مثال: عايز الصوص على الجنب أو تحمير زيادة' : 'Example: sauce on the side, extra crispy, cut in half...'}"
             ></textarea>
-            </div>`;
-
-            html += `<div class="mod-section">
-    <div class="mod-section-title">${lang === 'ar' ? 'الكمية' : 'Quantity'}</div>
-    <div class="modal-qty">
-      <button class="modal-qty-btn" onclick="changeModalQty(-1)">−</button>
-      <span class="modal-qty-num" id="modal-qty-num">1</span>
-      <button class="modal-qty-btn" onclick="changeModalQty(1)">+</button>
-    </div>
-  </div>`;
+            </details>`;
 
             document.getElementById('modal-body').innerHTML = html;
+            document.getElementById('custom-comment').value = customComment;
+            if (customComment) document.getElementById('custom-comment').closest('details').open = true;
+            if (selectedRemoved.size) document.querySelector('#modal-body [data-choice-kind="remove"]')?.closest('details').setAttribute('open', '');
+            document.getElementById('modal-qty-num').textContent = modalQty;
+            document.getElementById('modal-body').scrollTop = 0;
+            prepareCustomizeControls();
             updateModalTotal();
             document.getElementById('modal-overlay').classList.add('open');
             document.body.style.overflow = 'hidden';
+            document.querySelector('#modal .modal-close').focus({ preventScroll: true });
+        }
+
+        function prepareCustomizeControls() {
+            document.querySelector('.modal-close').setAttribute('aria-label', lang === 'ar' ? 'إغلاق التخصيص' : 'Close customization');
+            const item = getItem(currentItemId);
+            const isRice = selectedBase === 'basmati' || selectedBase === 'white';
+            document.querySelectorAll('#modal-body [data-choice-kind]').forEach(control => {
+                const value = control.dataset.choiceValue;
+                const kind = control.dataset.choiceKind;
+                const selected = kind === 'sauce' ? selectedSauces.has(value) : kind === 'remove' ? selectedRemoved.has(value) : kind === 'extra' ? selectedExtras.has(value) : selectedSauce === value;
+                control.classList.toggle(kind === 'single' ? 'sel' : 'selected', selected);
+            });
+            ['small', 'large'].forEach(size => document.getElementById('size-' + size)?.classList.toggle('selected', selectedSize === size));
+            ['syrian', 'french'].forEach(bread => document.getElementById('bread-' + bread)?.classList.toggle('selected', selectedBread === bread));
+            ['basmati', 'white', 'pasta-white', 'pasta-red'].forEach(base => document.getElementById('so-' + base)?.classList.toggle('selected', selectedBase === base));
+            ['fries', 'veggies'].forEach(side => document.getElementById('sd-' + side)?.classList.toggle('selected', selectedSideDish === side));
+            const sideSection = document.getElementById('side-dish-section');
+            if (sideSection) sideSection.style.display = isRice ? 'block' : 'none';
+            const incomplete = !!(item?.breadOptions && !selectedBread) || !!(item?.sizeOptions && !selectedSize) || !!(item?.sideOptions && (!selectedBase || (isRice && !selectedSideDish)));
+            document.getElementById('modal-add-btn').disabled = incomplete;
+            document.querySelectorAll('#modal-body div[onclick]').forEach(control => {
+                control.tabIndex = 0;
+                control.setAttribute('role', 'button');
+                control.setAttribute('aria-pressed', String(control.classList.contains('selected') || control.classList.contains('sel')));
+            });
+            const note = document.getElementById('custom-comment');
+            if (note) note.setAttribute('aria-label', lang === 'ar' ? 'ملاحظات الطلب' : 'Order notes');
+            const quantityButtons = document.querySelectorAll('#modal .modal-qty-btn');
+            quantityButtons[0]?.setAttribute('aria-label', lang === 'ar' ? 'تقليل الكمية' : 'Decrease quantity');
+            quantityButtons[1]?.setAttribute('aria-label', lang === 'ar' ? 'زيادة الكمية' : 'Increase quantity');
+            if (quantityButtons[0]) quantityButtons[0].disabled = modalQty === 1;
+            const sauceCount = document.getElementById('sauce-choice-count');
+            if (sauceCount) sauceCount.textContent = `${selectedSauces.size} / 3`;
+            const hint = document.getElementById('modal-choice-hint');
+            hint.textContent = document.getElementById('modal-add-btn').disabled
+                ? (lang === 'ar' ? 'كمّل الاختيارات المطلوبة عشان تضيف للسلة' : 'Complete the required choices to add to your basket') : '';
         }
 
         function pickSauce(el, sauce) {
@@ -3620,6 +3136,12 @@
             const addBtn = document.getElementById('modal-add-btn');
             if (addBtn) addBtn.disabled = false;
             updateModalTotal();
+        }
+
+        function pickBread(bread) {
+            if (!['syrian', 'french'].includes(bread)) return;
+            selectedBread = bread;
+            prepareCustomizeControls();
         }
 
         function toggleFreeSauce(el, sauce) {
@@ -3654,6 +3176,7 @@
         }
 
         function pickBase(base) {
+            if (selectedBase === base) return;
             selectedBase = base;
             selectedSideDish = '';
             // Update base radio UI
@@ -3703,18 +3226,24 @@
             modalQty = Math.max(1, modalQty + d);
             document.getElementById('modal-qty-num').textContent = modalQty;
             updateModalTotal();
+            prepareCustomizeControls();
         }
 
         function updateModalTotal() {
             const item = getItem(currentItemId);
             if (!item) return;
             const t = (item.price + sizePriceExtra + extrasPriceTotal + saucePriceTotal) * modalQty;
-            document.getElementById('modal-total').textContent = t + ' EGP';
+            document.getElementById('modal-total').textContent = formatMoney(t);
+            prepareCustomizeControls();
         }
 
         function confirmAdd() {
             const item = getItem(currentItemId);
             if (!item) return;
+            if (item.breadOptions && !['syrian', 'french'].includes(selectedBread)) {
+                showToast(lang === 'ar' ? 'اختار العيش الأول' : 'Please choose your bread');
+                return;
+            }
             if (item.sizeOptions && !selectedSize) {
                 showToast(lang === 'ar' ? 'لازم تختار الحجم' : 'Please choose a size');
                 return;
@@ -3727,25 +3256,26 @@
                 showToast(lang === 'ar' ? 'لازم تختار فرايز أو خضار مع الأرز' : 'Please choose fries or veggies with rice');
                 return;
             }
-            let sideLabel = '';
-            if (item.sideOptions && selectedBase) {
-                const ar = lang === 'ar';
-                const baseLabels = { 'basmati': ar ? 'أرز بسمتي' : 'Basmati Rice', 'white': ar ? 'أرز أبيض' : 'White Rice', 'pasta-white': ar ? 'باستا وايت صوص' : 'Pasta White Sauce', 'pasta-red': ar ? 'باستا ريد صوص' : 'Pasta Red Sauce' };
-                const dishLabels = { 'fries': ar ? 'فرايز' : 'Fries', 'veggies': ar ? 'خضار سوتيه' : 'Sautéed Veggies' };
-                sideLabel = baseLabels[selectedBase] || '';
-                if (selectedSideDish) sideLabel += ' + ' + (dishLabels[selectedSideDish] || '');
-            }
-            const sizeLabel = selectedSize ? (lang === 'ar' ? (selectedSize === 'small' ? 'صغير' : 'كبير') : (selectedSize === 'small' ? 'Small' : 'Large')) : '';
-            const mods = {
-                size: sizeLabel,
+            const mods = normalizeModifiers({
+                bread: selectedBread,
+                size: selectedSize,
                 sauce: item.multiSauceOptions ? [...selectedSauces].join(', ') : (selectedSauce || ''),
                 removed: [...selectedRemoved],
                 extras: [...selectedExtras],
                 extrasTotal: extrasPriceTotal + sizePriceExtra + saucePriceTotal,
-                side: sideLabel,
+                side: [selectedBase, selectedSideDish].filter(Boolean).join(' + '),
                 note: document.getElementById('custom-comment') ? document.getElementById('custom-comment').value.trim() : ''
-            };
-            addToCart(currentItemId, mods, modalQty);
+            });
+            if (editingCartIndex !== null && cart[editingCartIndex]?.id === currentItemId) {
+                const previousIndex = editingCartIndex;
+                cart.splice(previousIndex, 1);
+                const match = cart.find(entry => entry.id === currentItemId && JSON.stringify(normalizeModifiers(entry.mods)) === JSON.stringify(mods));
+                if (match) match.qty += modalQty;
+                else cart.splice(previousIndex, 0, { id: currentItemId, name: item.name[lang], price: item.price + mods.extrasTotal, qty: modalQty, mods });
+                saveCart();
+                updateCartUI();
+                showToast(lang === 'ar' ? 'تم تعديل اختيارك' : 'Your choices are updated');
+            } else addToCart(currentItemId, mods, modalQty);
             closeModal();
         }
 
@@ -3753,57 +3283,84 @@
             if (e && e.target !== document.getElementById('modal-overlay')) return;
             document.getElementById('modal-overlay').classList.remove('open');
             if (!document.getElementById('drawer').classList.contains('open')) document.body.style.overflow = '';
+            if (modalReturnFocus?.isConnected) modalReturnFocus.focus({ preventScroll: true });
+            else if (document.getElementById('drawer').classList.contains('open')) {
+                const editButton = document.querySelector(`[data-cart-action="edit"][data-cart-index="${Math.min(editingCartIndex, cart.length - 1)}"]`);
+                (editButton || document.querySelector('.drw-close')).focus({ preventScroll: true });
+            }
         }
 
+        document.getElementById('modal').addEventListener('click', prepareCustomizeControls);
+        document.getElementById('modal').addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+            const choice = e.target.closest('[role="button"]');
+            if (choice && (e.key === 'Enter' || e.key === ' ')) {
+                e.preventDefault();
+                choice.click();
+                return;
+            }
+            if (e.key !== 'Tab') return;
+            const controls = [...this.querySelectorAll('button:not(:disabled), summary, textarea, input:not(:disabled), select:not(:disabled), [tabindex="0"]')]
+                .filter(control => control.getClientRects().length > 0);
+            const first = controls[0];
+            const last = controls[controls.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        });
+
         function sendOrder() {
-            if (!cart.length) return;
+            validateOrder();
+            if (!cart.length || document.getElementById('wa-btn').disabled) return;
             const time = selectedService === 'pickup' ? (document.getElementById('pickup-time')?.value.trim() || (lang === 'ar' ? 'لم يحدد' : 'Not specified')) : null;
             const total = cart.reduce((s, c) => s + c.price * c.qty, 0);
 
-            // ── Payment method ──
-            const payLabel = '📲 Instapay / Telda (بانتظار تأكيد الكاشير) · ارسل السكرين شوت مع طلبك';
+            const t = (ar, en) => lang === 'ar' ? ar : en;
+            const field = id => document.getElementById(id)?.value.trim() || '-';
+            const rule = '━━━━━━━━━━━━━━━━━━';
+            const bullet = '\n   • ';
 
-            // ── Service / delivery details ──
-            let serviceLabel = '';
+            let serviceTitle = '';
+            let serviceIcon = '';
+            let details = [];
             if (selectedService === 'pickup') {
-                let point = '';
-                if (selectedPickupPoint === 'restaurant') point = lang === 'ar' ? 'المطعم مباشرة' : 'At the Restaurant';
-                else {
-                    const customGate = document.getElementById('custom-gate-val');
-                    point = (customGate && customGate.value.trim()) || (lang === 'ar' ? 'بوابة غير محددة' : 'Unspecified gate');
-                }
-                const name  = (document.getElementById('pickup-name')?.value.trim())  || '-';
-                const phone = (document.getElementById('pickup-phone')?.value.trim()) || '-';
-                serviceLabel = `🚶 ${lang === 'ar' ? 'بيك-أب' : 'Pick-Up'} — ${point}\n👤 ${lang === 'ar' ? 'الاسم' : 'Name'}: ${name}\n📞 ${lang === 'ar' ? 'موبايل' : 'Phone'}: ${phone}`;
+                const point = selectedPickupPoint === 'restaurant'
+                    ? t('المطعم مباشرة', 'At the Restaurant')
+                    : (document.getElementById('custom-gate-val')?.value.trim() || t('بوابة غير محددة', 'Unspecified gate'));
+                serviceTitle = t('بيك-أب', 'Pick-Up');
+                serviceIcon = '🚶';
+                details = [['📍', t('نقطة الاستلام', 'Pick-up point'), point], ['⏰', t('وقت الاستلام', 'Time'), time], ['👤', t('الاسم', 'Name'), field('pickup-name')], ['📞', t('موبايل', 'Phone'), field('pickup-phone')]];
             } else if (selectedService === 'inside') {
-                const loc   = (document.getElementById('inside-location')?.value.trim()) || '-';
-                const name  = (document.getElementById('inside-name')?.value.trim())    || '-';
-                const phone = (document.getElementById('inside-phone')?.value.trim())   || '-';
-                serviceLabel = `🏌️ ${lang === 'ar' ? 'ديليفري داخل النادي' : 'Delivery Inside Club'}\n📍 ${lang === 'ar' ? 'المكان' : 'Location'}: ${loc}\n👤 ${lang === 'ar' ? 'الاسم' : 'Name'}: ${name}\n📞 ${lang === 'ar' ? 'موبايل' : 'Phone'}: ${phone}`;
+                serviceTitle = t('ديليفري داخل النادي', 'Delivery Inside Club');
+                serviceIcon = '🛵';
+                details = [['📍', t('المكان', 'Location'), field('inside-location')], ['👤', t('الاسم', 'Name'), field('inside-name')], ['📞', t('موبايل', 'Phone'), field('inside-phone')]];
             } else {
-                const addr  = (document.getElementById('outside-address')?.value.trim()) || '-';
-                const name  = (document.getElementById('outside-name')?.value.trim())    || '-';
-                const phone = (document.getElementById('outside-phone')?.value.trim())   || '-';
-                serviceLabel = `🚗 ${lang === 'ar' ? 'توصيل' : 'Delivery'}\n📍 ${lang === 'ar' ? 'العنوان' : 'Address'}: ${addr}\n👤 ${lang === 'ar' ? 'الاسم' : 'Name'}: ${name}\n📞 ${lang === 'ar' ? 'موبايل' : 'Phone'}: ${phone}`;
+                serviceTitle = t('توصيل', 'Delivery');
+                serviceIcon = '🚗';
+                details = [['📍', t('العنوان', 'Address'), field('outside-address')], ['👤', t('الاسم', 'Name'), field('outside-name')], ['📞', t('موبايل', 'Phone'), field('outside-phone')]];
             }
 
-            let msg = '🍗 *MENSHOS — طلب جديد*\n';
-            msg += '━━━━━━━━━━━━━━━━━━\n';
-            cart.forEach(c => {
+            const itemCount = cart.reduce((s, c) => s + c.qty, 0);
+            const lines = [`🍗 *${t('منشوز — طلب جديد', 'MENSHOS — NEW ORDER')}*`, '', `🧾 *${t('الطلب', 'ORDER')}* · ${t('عدد القطع', 'Items')}: ${itemCount}`, rule];
+            cart.forEach((c, index) => {
                 const menuItem = getItem(c.id);
                 const displayName = menuItem ? (typeof menuItem.name === 'object' ? menuItem.name[lang] : menuItem.name) : c.name;
-                msg += `• ${displayName} × ${c.qty} — ${c.price * c.qty} EGP\n`;
-                const mt = buildModsText(c.mods);
-                if (mt) msg += `  ↳ ${mt}\n`;
+                const mt = buildModsText(c.mods, bullet);
+                lines.push(`*${index + 1}) ${displayName} × ${c.qty}* — ${formatMoney(c.price * c.qty)}${mt ? bullet + mt : ''}`, '');
             });
-            msg += '━━━━━━━━━━━━━━━━━━\n';
-            msg += `💰 *${lang === 'ar' ? 'الإجمالي' : 'Total'}: ${total} EGP*\n`;
-            msg += `💳 *${lang === 'ar' ? 'طريقة الدفع' : 'Payment'}: ${payLabel}*\n`;
-            if (time) msg += `⏰ *${lang === 'ar' ? 'وقت الاستلام' : 'Time'}: ${time}*\n`;
-            msg += `📦 *${lang === 'ar' ? 'الخدمة' : 'Service'}:*\n${serviceLabel}\n`;
-            msg += '🏪 *MENSHOS — نادي الصيد، الدقي*\n';
-            msg += '\n_Enjoy Every Bite! 🔥_';
-            window.open('https://wa.me/201147324430?text=' + encodeURIComponent(msg), '_blank');
+            lines.splice(-1, 1, rule);
+            lines.push(
+                `💰 *${t('الإجمالي', 'TOTAL')}: ${formatMoney(total)}*`, '',
+                `💳 *${t('الدفع', 'PAYMENT')}*`,
+                `• ${t('إنستاباي / تيلدا — بانتظار تأكيد الكاشير', 'Instapay / Telda — awaiting cashier confirmation')}`,
+                `• 📸 ${t('ارسل سكرين شوت الدفع مع الطلب', 'Send your payment screenshot with this order')}`, '',
+                `${serviceIcon} *${t('الخدمة', 'SERVICE')} — ${serviceTitle}*`,
+                ...details.map(([icon, label, value]) => `${icon} ${label}: ${value}`), '',
+                `_${t('منشوز — نادي الصيد، الدقي', 'MENSHOS — Shooting Club, Dokki')}_`,
+                `_${t('استمتع بكل قضمة!', 'Enjoy Every Bite!')}_ 🔥`
+            );
+            const msg = lines.join('\n');
+            // Not wa.me: its redirect swaps every emoji for "\uFFFD" before WhatsApp ever sees the text (checked 2026-12-08).
+            window.open('https://api.whatsapp.com/send/?phone=201147324430&text=' + encodeURIComponent(msg), '_blank');
         }
         function openWA() { if (cart.length) sendOrder(); else window.open('https://wa.me/201147324430', '_blank'); }
 
@@ -3812,6 +3369,12 @@
         function showToast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.style.opacity = '1'; clearTimeout(toastT); toastT = setTimeout(() => t.style.opacity = '0', 2400); }
 
         // ═══════════════════════ RENDER ═══════════════════════
+        // Add an ID only after its replacement image has been delivered and checked.
+        const RENEWED_FOOD_IDS = new Set(MENU.flatMap(category => category.items.map(item => item.id)));
+        function getFoodImage(id) {
+            return RENEWED_FOOD_IDS.has(id) ? `images/renewal/${id}.webp` : `images/${id}.jpg`;
+        }
+
         function renderBS() {
             const bsItems = [];
             for (const cat of MENU) for (const it of cat.items) if (BS_IDS.includes(it.id)) bsItems.push(it);
@@ -3819,27 +3382,27 @@
             if (!grid) return;
             grid.className = 'card-grid';
             const catIcon = (id) => { for (const c of MENU) for (const it of c.items) if (it.id === id) return c.icon; return '🍽️'; };
-            grid.innerHTML = bsItems.map(it => {
+            grid.innerHTML = bsItems.slice(0, 3).map(it => {
                 const name = typeof it.name === 'object' ? it.name[lang] : it.name;
                 const desc = it.desc ? (typeof it.desc === 'object' ? it.desc[lang] : it.desc) : '';
                 const pnote = it.priceNote ? (typeof it.priceNote === 'object' ? it.priceNote[lang] : it.priceNote) : '';
-                const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions;
+                const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions;
                 const btnLabel = hasCustom ? (lang === 'ar' ? 'تخصيص + إضافة' : 'Customize + Add') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
                 const icon = catIcon(it.id);
                 return `<div class="icard fi">
   <div class="icard-img">
-    <img src="images/${it.id}.jpg" alt="${name}" loading="lazy" decoding="async"
+    <img src="${getFoodImage(it.id)}" alt="${name}" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">${icon}</div>
   </div>
   <div class="icard-body">
-    <div class="icard-name">⭐ ${name}</div>
+    <h3 class="icard-name">${name}</h3>
     ${desc ? `<div class="icard-desc">${desc}</div>` : ''}
     ${pnote ? `<div class="icard-pnote">📏 ${pnote}</div>` : ''}
-    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">🥣 ${s}</span>`).join('')}</div>` : ''}
+    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${formatChoiceLabel(s)}</span>`).join('')}</div>` : ''}
     <div class="icard-footer">
-      <div class="icard-price">${it.price} <small>EGP</small></div>
-      <button class="icard-btn" id="btn-${it.id}" data-has-custom="${hasCustom ? 'true' : 'false'}"
+      <div class="icard-price">${it.price} <small>${currencyLabel()}</small></div>
+      <button class="icard-btn" id="bs-btn-${it.id}" data-has-custom="${hasCustom ? 'true' : 'false'}"
         onclick="${hasCustom ? `openCustomize('${it.id}')` : `addToCart('${it.id}',{},1)`}">${btnLabel}</button>
     </div>
   </div>
@@ -3851,66 +3414,51 @@
             const tabs = document.getElementById('menu-tabs');
             const body = document.getElementById('menu-body');
             if (!tabs || !body) return;
-            tabs.innerHTML = MENU.map(c => `<button class="mtab" id="tab-${c.id}" onclick="jumpToSection('${c.id}')">${c.icon} ${typeof c.name === 'object' ? c.name[lang] : c.name}</button>`).join('');
-            body.innerHTML = MENU.map(c => {
+            const itemCount = MENU.reduce((total, category) => total + category.items.length, 0);
+            document.getElementById('appetite-menu-summary').textContent = lang === 'ar'
+                ? `${MENU.length} أقسام · ${itemCount} صنف. اختار القسم وابدأ بأكلك المفضل.`
+                : `${MENU.length} categories · ${itemCount} dishes. Pick a category and find your favourite.`;
+            document.getElementById('menu-category-select').innerHTML = MENU.map(c => `<option value="${c.id}">${c.name[lang]}</option>`).join('');
+            tabs.innerHTML = MENU.map(c => `<button class="mtab" id="tab-${c.id}" onclick="jumpToSection('${c.id}')">${typeof c.name === 'object' ? c.name[lang] : c.name}<span class="appetite-tab-count">${c.items.length}</span></button>`).join('');
+            body.innerHTML = MENU.map((c, categoryIndex) => {
                 const cname = typeof c.name === 'object' ? c.name[lang] : c.name;
                 const csub = typeof c.sub === 'object' ? c.sub[lang] : c.sub;
-                const useGrid = c.id !== 'sides';
-
-                const itemsHTML = useGrid
-                    ? `<div class="card-grid">${c.items.map(it => {
+                const itemsHTML = `<div class="card-grid">${c.items.map(it => {
                         const name = typeof it.name === 'object' ? it.name[lang] : it.name;
                         const desc = it.desc ? (typeof it.desc === 'object' ? it.desc[lang] : it.desc) : '';
                         const pnote = it.priceNote ? (typeof it.priceNote === 'object' ? it.priceNote[lang] : it.priceNote) : '';
-                        const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions;
+                        const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions;
                         const btnLabel = hasCustom ? (lang === 'ar' ? 'تخصيص + إضافة' : 'Customize + Add') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
                         return `<div class="icard fi">
   <div class="icard-img">
-    <img src="images/${it.id}.jpg" alt="${name}" loading="lazy" decoding="async"
+    <img src="${getFoodImage(it.id)}" alt="${name}" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">${c.icon}</div>
   </div>
   <div class="icard-body">
-    <div class="icard-name">${name}</div>
+    <h3 class="icard-name">${name}</h3>
     ${desc ? `<div class="icard-desc">${desc}</div>` : ''}
     <div class="icard-tags">
-      ${it.tags.includes('bs') ? `<span class="itag itag-y">⭐ Best Seller</span>` : ''}
+      ${it.tags.includes('bs') ? `<span class="itag itag-y">${lang === 'ar' ? 'الأكثر طلباً' : 'Best seller'}</span>` : ''}
       ${it.tags.includes('spicy') ? `<span class="itag itag-r">🌶️ ${lang === 'ar' ? 'حار' : 'Spicy'}</span>` : ''}
       ${it.tags.includes('new') ? `<span class="itag itag-g">🆕 ${lang === 'ar' ? 'جديد' : 'New'}</span>` : ''}
     </div>
-    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">🥣 ${s}</span>`).join('')}</div>` : ''}
+    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${formatChoiceLabel(s)}</span>`).join('')}</div>` : ''}
     ${pnote ? `<div class="icard-pnote">📏 ${pnote}</div>` : ''}
     <div class="icard-footer">
-      <div class="icard-price">${it.price} <small>EGP</small></div>
+      <div class="icard-price">${it.price} <small>${currencyLabel()}</small></div>
       <button class="icard-btn" id="btn-${it.id}" data-has-custom="${hasCustom ? 'true' : 'false'}"
         onclick="${hasCustom ? `openCustomize('${it.id}')` : `addToCart('${it.id}',{},1)`}">${btnLabel}</button>
     </div>
   </div>
 </div>`;
-                    }).join('')}</div>`
-                    : `<div class="items">${c.items.map(it => {
-                        const name = typeof it.name === 'object' ? it.name[lang] : it.name;
-                        const desc = it.desc ? (typeof it.desc === 'object' ? it.desc[lang] : it.desc) : '';
-                        const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions;
-                        const btnLabel = hasCustom ? (lang === 'ar' ? 'تخصيص + إضافة' : 'Customize + Add') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
-                        return `<div class="irow fi">
-            <div>
-              <div class="iname">${name}</div>
-              ${desc ? `<div class="idesc">${desc}</div>` : ''}
-            </div>
-            <div class="iright" onclick="event.stopPropagation()">
-              <div class="iprice">${it.price} <small>EGP</small></div>
-              <button class="add-btn" id="btn-${it.id}" data-has-custom="${hasCustom ? 'true' : 'false'}"
-                onclick="${hasCustom ? `openCustomize('${it.id}')` : `addToCart('${it.id}',{},1)`}">${btnLabel}</button>
-            </div>
-          </div>`;
                     }).join('')}</div>`;
 
                 return `<div class="cat-block" id="sec-${c.id}">
   <div class="cat-hdr fi">
-    <span class="cat-icon">${c.icon}</span>
+    <span class="appetite-category-number" aria-hidden="true">${String(categoryIndex + 1).padStart(2, '0')}</span>
     <div>
-      <div class="cat-name">${cname}</div>
+      <h2 class="cat-name">${cname}</h2>
       ${csub ? `<div class="cat-sub">${csub} · ${c.items.length} ${lang === 'ar' ? 'صنف' : 'items'}</div>` : ''}
     </div>
   </div>
@@ -3929,80 +3477,57 @@
             const hdrH = headerEl ? headerEl.offsetHeight : 0;
             const offset = hdrH + navH + 12;
             const top = el.getBoundingClientRect().top + window.scrollY - offset;
-            window.scrollTo({ top, behavior: 'smooth' });
+            window.scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
         }
 
         // ═══════════════════════ SCROLL SPY ═══════════════════════
         function initSpy() {
             let activeId = null;
             let ticking = false;
-
-            function getSections() {
-                return MENU
-                    .map(c => document.getElementById('sec-' + c.id))
-                    .filter(Boolean);
-            }
-
-            function getTabs() {
-                return [...document.querySelectorAll('.mtab')];
-            }
-
-            function setActiveCategory(id) {
-                if (!id || id === activeId) return;
-                activeId = id;
-
-                const tabs = getTabs();
-                tabs.forEach(t => t.classList.remove('on'));
-
-                const activeTab = document.getElementById('tab-' + id);
-                if (activeTab) {
-                    activeTab.classList.add('on');
-                    activeTab.scrollIntoView({
-                        block: 'nearest',
-                        inline: 'center',
-                        behavior: 'smooth'
-                    });
-                }
-            }
+            const strip = document.getElementById('menu-tabs');
+            const sections = MENU.map(c => document.getElementById('sec-' + c.id)).filter(Boolean);
 
             function detectActiveSection() {
-                const sections = getSections();
-                const viewportMiddle = window.innerHeight / 2;
-                let closestSection = null;
-                let closestDistance = Infinity;
-
-                sections.forEach(section => {
-                    const rect = section.getBoundingClientRect();
-                    const sectionMiddle = rect.top + rect.height / 2;
-                    const distance = Math.abs(sectionMiddle - viewportMiddle);
-
-                    if (distance < closestDistance) {
-                        closestDistance = distance;
-                        closestSection = section;
-                    }
-                });
-
-                // Only update if a section is actually near the viewport.
-                // Guards against the initial detectActiveSection() call (scroll=0) triggering
-                // setActiveTab → scrollIntoView, which would scroll the page to the menu.
-                if (closestSection && closestDistance < window.innerHeight * 1.5) {
-                    const id = closestSection.id.replace('sec-', '');
-                    setActiveCategory(id);
-                }
-
                 ticking = false;
-            }
-
-            function onScroll() {
-                if (!ticking) {
-                    window.requestAnimationFrame(detectActiveSection);
-                    ticking = true;
+                const header = document.querySelector('header');
+                const nav = document.querySelector('.menu-nav');
+                const line = header.offsetHeight + nav.offsetHeight + 24;
+                const menu = document.getElementById('menu-body').getBoundingClientRect();
+                let current = null;
+                if (menu.top <= line && menu.bottom > line) {
+                    current = sections[0];
+                    for (const section of sections) {
+                        if (section.getBoundingClientRect().top <= line) current = section;
+                        else break;
+                    }
+                }
+                const id = current ? current.id.slice(4) : null;
+                if (id === activeId) return;
+                activeId = id;
+                if (id) document.getElementById('menu-category-select').value = id;
+                strip.querySelectorAll('.mtab').forEach(tab => {
+                    const active = tab.id === 'tab-' + id;
+                    tab.classList.toggle('on', active);
+                    if (active) tab.setAttribute('aria-current', 'location');
+                    else tab.removeAttribute('aria-current');
+                });
+                const tab = id && document.getElementById('tab-' + id);
+                if (!tab) return;
+                // Move only the category strip; scrollIntoView also moves the page.
+                const bounds = strip.getBoundingClientRect();
+                const target = tab.getBoundingClientRect();
+                if (target.left < bounds.left || target.right > bounds.right) {
+                    strip.scrollBy({left: target.left + target.width / 2 - bounds.left - bounds.width / 2, behavior: 'instant'});
                 }
             }
-
-            window.addEventListener('scroll', onScroll, { passive: true });
-            window.addEventListener('resize', onScroll);
-
+            function scheduleDetection() {
+                if (ticking) return;
+                ticking = true;
+                requestAnimationFrame(detectActiveSection);
+            }
+            window.addEventListener('scroll', scheduleDetection, {passive: true});
+            window.addEventListener('resize', scheduleDetection);
+            new ResizeObserver(scheduleDetection).observe(document.getElementById('menu-body'));
             detectActiveSection();
         }
 
@@ -4016,7 +3541,7 @@
 
         // ═══════════════════════ TICKER ENGINE ═══════════════════════
         function startTicker(track, direction) {
-            if (!track) return;
+            if (!track || !track.getClientRects().length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             const sets = track.querySelectorAll('.ticker-set');
             if (sets.length < 2) return;
 
@@ -4100,11 +3625,10 @@
         // Restore from sessionStorage if available
         const _savedLang     = sessionStorage.getItem('menshos_lang');
         const _savedCart     = sessionStorage.getItem('menshos_cart');
-        const _savedPayment  = sessionStorage.getItem('menshos_payment');
         const _savedService  = sessionStorage.getItem('menshos_service');
 
-        if (_savedLang) {
-            lang = _savedLang;
+        {
+            lang = _savedLang === 'en' ? 'en' : 'ar';
             document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
             document.documentElement.setAttribute('lang', lang);
             document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
@@ -4116,6 +3640,7 @@
                     el.innerHTML = el.getAttribute('data-' + lang) || el.getAttribute('data-ar');
                 }
             });
+            document.querySelectorAll('[data-local-direction]').forEach(el => { el.lang = lang; el.dir = lang === 'ar' ? 'rtl' : 'ltr'; });
             // Switch ticker
             const arTrack = document.getElementById('ticker-ar');
             const enTrack = document.getElementById('ticker-en');
@@ -4127,22 +3652,48 @@
             });
         }
 
-        if (_savedCart) {
-            try { cart = JSON.parse(_savedCart); } catch(e) { cart = []; }
-        }
+        cart = restoreSavedCart(_savedCart);
 
-        if (_savedPayment && _savedPayment !== 'cash') {
-            selectedPayment = _savedPayment;
-            selectPayment(_savedPayment);
-        } else {
-            selectPayment('instapay');
-        }
+        selectPayment('instapay');
 
-        if (_savedService) {
+        if (['pickup', 'inside', 'outside'].includes(_savedService)) {
             selectService(_savedService);
         }
 
+        const checkoutDraft = sessionStorage.getItem('menshos_checkout_draft') || sessionStorage.getItem('menshos_language_draft');
+        sessionStorage.removeItem('menshos_language_draft');
+        if (checkoutDraft) {
+            try {
+                const draft = JSON.parse(checkoutDraft);
+                if (['restaurant', 'custom'].includes(draft.pickupPoint)) selectPickupPoint(draft.pickupPoint);
+                Object.entries(draft.fields || {}).forEach(([id, value]) => {
+                    const input = document.getElementById(id);
+                    if (!input || !input.matches('#drawer input')) return;
+                    if (input.type === 'checkbox') input.checked = value === true;
+                    else if (typeof value === 'string') input.value = value;
+                });
+            } catch (error) { console.warn('Invalid checkout draft discarded'); }
+        }
+        checkoutDraftReady = true;
+        // Hold the loader until the fonts are in, and long enough to read as a loader, not a flicker.
+        document.fonts.ready.then(() => setTimeout(() => document.documentElement.classList.remove('is-loading'), 700));
+
         // Render all dynamic content FIRST so layout is stable before we scroll.
+        const dropFilm = document.getElementById('menshos-drop');
+        dropFilm.setAttribute('aria-label', lang === 'ar' ? 'فيلم تشيز برجر منشوز' : 'The MENSHOS Drop');
+        if ('IntersectionObserver' in window) {
+
+            const observer = new IntersectionObserver(([entry]) => {
+                if (entry.intersectionRatio < 0.5) {
+                    dropFilm.pause();
+                    return;
+                }
+                if (matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+
+                dropFilm.play().catch(() => { /* Native controls allow manual playback. */ });
+            }, { threshold: [0, 0.5] });
+            observer.observe(dropFilm);
+        }
         renderBS();
         renderMenu();
         updateCartUI();
@@ -4153,16 +3704,8 @@
                 : (el.getAttribute('data-en-placeholder') || '');
         });
 
-        // ── Scroll-to-top reset ──────────────────────────────────────────────
-        // Multiple calls are needed because fonts and images load asynchronously
-        // and cause layout shifts that can push the browser's scroll position down.
-        // CSS scroll-behavior is intentionally NOT set on html (removed above) so
-        // these instant scrolls are never overridden by a CSS smooth animation.
-        (function forceTop() { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); })();
-        requestAnimationFrame(function() { window.scrollTo(0, 0); });
-        setTimeout(function() { window.scrollTo(0, 0); }, 50);
-        setTimeout(function() { window.scrollTo(0, 0); }, 250);
-        setTimeout(function() { window.scrollTo(0, 0); }, 700);
+        // Reset once; delayed resets can interrupt a customer's first interaction.
+        if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 
         // Handle bfcache: when Chrome/Safari restores the page from the
         // back-forward cache, scrollRestoration='manual' is not always honoured.
@@ -4188,7 +3731,7 @@
                 if (!hash || hash === '#') return;
                 e.preventDefault();
                 if (hash === '#top') {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
                     return;
                 }
                 var target = document.querySelector(hash);
@@ -4200,7 +3743,7 @@
                 var inMenu = target.closest('#menu-body') !== null || target.id.startsWith('sec-');
                 var offset = headerH + (inMenu ? navH : 0) + 8;
                 var top = target.getBoundingClientRect().top + window.scrollY - offset;
-                window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+                window.scrollTo({ top: Math.max(0, top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
             });
         });
 
