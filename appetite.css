@@ -689,7 +689,6 @@ html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
 
 /* Category heading: a real button, so a phone can open and close the category. */
 .cat-toggle{all:unset;cursor:pointer}
-.cat-toggle:disabled{cursor:auto}
 .cat-toggle:focus-visible{outline:2px solid var(--yellow);outline-offset:4px;border-radius:4px}
 .cat-all{display:none}
 
@@ -704,7 +703,7 @@ html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
  #menu-body .cat-block.is-open .cat-hdr::after{rotate:225deg;translate:0 -20%}
  /* An opened category must be readable at once, not fade in card by card. */
  #menu-body .icard.fi{opacity:1;transform:none}
- .cat-all{display:block;margin:14px 5% 0;padding:10px 0;border:0;background:none;color:var(--yellow);font:inherit;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+ .cat-all{display:block;margin:6px 5% 26px;padding:10px 0;border:0;background:none;color:var(--yellow);font:inherit;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 }
 /* Two per row needs about 150px of text width; narrower phones keep one card per row. Sides keep their short rows. */
 @media(min-width:340px) and (max-width:600px){
