@@ -478,8 +478,7 @@ summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px sol
  #menu-body .icard:hover .icard-img img,.icard-btn:active,.modal-add-btn:active,.wa-btn:active{transform:none}
 }
 
-/* The quick category picker complements the swipeable list on narrow screens. */
-.menu-category-picker{display:none}
+
 [lang="en"] body>header .hdr-right{direction:ltr}
 [lang="en"] .appetite-copy{text-align:left}
 [lang="en"] .appetite-copy h1{text-align:left}
@@ -489,9 +488,9 @@ summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px sol
 .ci-edit{display:inline-flex;align-items:center;min-height:44px;background:transparent;border:0;color:var(--yellow);font:700 12px 'Cairo',sans-serif;cursor:pointer;text-underline-offset:4px;text-decoration:underline;padding:4px 0}
 .drw-clear{min-width:44px;min-height:44px}
 @media(max-width:760px){
- .menu-category-picker{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:2px 3px 8px}
- .menu-category-picker>span{font:800 12px 'Cairo',sans-serif;color:#d9d4c7;white-space:nowrap}
- .menu-category-picker select{min-width:0;width:min(62%,260px);min-height:42px;padding:8px 12px;border:1px solid #ffffff30;border-radius:8px;background:#1a1a16;color:#f5f0e5;font:700 12px 'Cairo',sans-serif;cursor:pointer}
+ 
+ 
+ 
  [lang="en"] .appetite-copy,[lang="en"] .appetite-copy h1,[lang="en"] .appetite-description{text-align:center}
 }
 
@@ -537,7 +536,7 @@ html[lang] #mob-count{left:auto!important;right:auto!important;inset-inline-end:
 html[lang] .appetite-navigation{direction:inherit}
 html[lang="ar"] .appetite-arrow svg{transform:scaleX(-1)}
 header .lang-btn{min-width:44px;min-height:44px}
-.menu-category-picker select{min-height:44px}
+
 .modal-qty-btn{width:44px;min-width:44px;min-height:44px}
 /* Small portions and sauces use compact photo rows, with the same clear Add action. */
 #menu-body #sec-sides .card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -650,3 +649,38 @@ html[lang] .go-arrow.up{transform:rotate(-45deg)}
 
 /* ── Loader wordmark ── */
 .loader-burger b{margin-top:20px;font:400 30px/1 'Bebas Neue','Barlow Condensed',sans-serif;letter-spacing:.14em;color:var(--yellow);padding-inline-start:.14em}
+
+/* ── Category bar ──
+   One control on every screen: a "Categories" button that opens the full list, and the scrolling row.
+   The row fades at whichever edge still has more, so it is clear it moves sideways. */
+.menu-nav{position:sticky}
+.cat-bar{position:relative;display:flex;align-items:center;gap:8px}
+.cat-bar .menu-tabs{flex:1;min-width:0;scrollbar-width:none;padding-block:3px;--fade-left:#000;--fade-right:#000;-webkit-mask-image:linear-gradient(to right,var(--fade-left),#000 44px,#000 calc(100% - 44px),var(--fade-right));mask-image:linear-gradient(to right,var(--fade-left),#000 44px,#000 calc(100% - 44px),var(--fade-right))}
+.cat-bar .menu-tabs::-webkit-scrollbar{display:none}
+html[dir="ltr"] .cat-bar.can-start .menu-tabs,html[dir="rtl"] .cat-bar.can-end .menu-tabs{--fade-left:transparent}
+html[dir="ltr"] .cat-bar.can-end .menu-tabs,html[dir="rtl"] .cat-bar.can-start .menu-tabs{--fade-right:transparent}
+.cat-menu{flex:none}
+.cat-menu summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid #ffffff30;border-radius:30px;background:#1a1a16;color:#f5f0e5;font:800 12px 'Cairo',sans-serif;cursor:pointer;list-style:none;user-select:none;transition:background-color .2s,border-color .2s,color .2s}
+.cat-menu summary::-webkit-details-marker{display:none}
+.cat-menu summary svg,.cat-nudge svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cat-menu[open] summary{background:var(--yellow);border-color:var(--yellow);color:#080808}
+.cat-menu-panel{position:absolute;inset-inline:0;top:calc(100% + 10px);z-index:5;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px;padding:12px;max-height:min(62vh,430px);overflow-y:auto;overscroll-behavior:contain;background:#151512;border:1px solid #ffffff2b;border-radius:14px;box-shadow:0 24px 60px #000c}
+.cat-menu-panel button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:9px 13px;border:1px solid #ffffff1f;border-radius:10px;background:#1c1c18;color:#dcd6c8;font:700 13px/1.4 'Cairo',sans-serif;text-align:start;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s,scale .12s}
+.cat-menu-panel button.on{background:var(--yellow);border-color:var(--yellow);color:#080808}
+.cat-menu-panel button:active{scale:.97}
+.cat-nudge{display:none;flex:none;place-items:center;width:38px;height:38px;border:1px solid #ffffff30;border-radius:50%;background:#1a1a16;color:#f5f0e5;cursor:pointer;transition:opacity .2s,background-color .2s,border-color .2s,scale .12s}
+html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
+.cat-nudge:active{scale:.9}
+@media(hover:hover) and (pointer:fine){
+ .cat-nudge{display:grid}
+ .cat-bar:not(.can-start) .cat-nudge[data-step="-1"],.cat-bar:not(.can-end) .cat-nudge[data-step="1"]{opacity:.25;pointer-events:none}
+ .cat-menu:not([open]) summary:hover,.cat-nudge:hover,.cat-menu-panel button:not(.on):hover{background:#26251d;border-color:#807950}
+}
+@media(prefers-reduced-motion:no-preference){.cat-menu[open] .cat-menu-panel{animation:cat-menu-in .22s cubic-bezier(.2,.8,.2,1)}}
+@keyframes cat-menu-in{from{opacity:0;translate:0 -8px}}
+@media(max-width:600px){.cat-menu-panel{grid-template-columns:1fr 1fr}.cat-menu summary{padding-inline:12px}}
+/* The phone bar already has a call button; the floating one covered the card buttons. */
+@media(max-width:768px){.contact-fab{display:none}}
+
+/* Phone: the 25 side dishes are simple add-ons, so their rows stay short. */
+@media(max-width:600px){#menu-body #sec-sides .card-grid{gap:8px}#menu-body #sec-sides .icard{grid-template-columns:25% minmax(0,1fr)}#menu-body #sec-sides .icard-img{min-height:96px}#menu-body #sec-sides .icard-body{padding:9px 12px;gap:2px}#menu-body #sec-sides .icard-footer{padding-top:2px}}
