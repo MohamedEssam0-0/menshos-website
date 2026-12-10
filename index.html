@@ -2419,7 +2419,7 @@
         const baseSize = item => item.sizeOptions === 'medium' ? 'medium' : 'small';
         function modifierKey(value) {
             const text = String(value || '').trim();
-            return Object.keys(MODIFIER_LABELS).find(key => key === text || Object.values(MODIFIER_LABELS[key]).some(label => label.toLowerCase() === text.toLowerCase())) || LEGACY_KEYS.get(text.toLowerCase()) || text; // old label names
+            return Object.keys(MODIFIER_LABELS).find(key => key === text || Object.values(MODIFIER_LABELS[key]).some(label => label.toLowerCase() === text.toLowerCase())) || text; // old label names
         }
         function normalizeModifiers(mods = {}) {
             return {
@@ -2715,18 +2715,8 @@
             return item.price + sizeExtra + (entry.mods?.extras || []).reduce((sum, key) => sum + (extraRecord(key)?.price || 0), 0);
         }
 
-        // Baskets saved before 2026-12-10, and by the live site, hold display text with a price, e.g. 'Ranch رانش' or
-        // 'هالبينو / Jalapeño +10'. The English half finds the record's key (renamed rows keep their old names
-        // below); the price is then today's. Remove LEGACY_KEYS, and its use in modifierKey, one month after this version is live (sessionStorage ends with the tab).
-        const englishPart = text => String(text).replace(/\s*\+\d+\s*$/, '').split('/').pop().replace(/\p{Script=Arabic}+/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
-        const LEGACY_KEYS = new Map([
-            ...Object.keys(SAUCES).flatMap(key => [[SAUCES[key].en, key], [sauceName(key).en, key]]),
-            ...Object.entries({ ...EXTRAS, ...CHOICES }).map(([key, record]) => [record.en, key]),
-            ['Extra Rice', 'basmatiRice'], ['Extra Veggies', 'sauteedVeggies'], // live site: 'أرز إضافي / Extra Rice +25', 'خضار سوتيه إضافية / Extra Veggies +50'
-            ['Sautéed Veggies', 'veggies'] // live site side text: 'Basmati Rice + Sautéed Veggies'
-        ].map(([en, key]) => [en.toLowerCase(), key]));
-        const legacyKey = value => LEGACY_KEYS.get(englishPart(value)) || value;
-
+        // Saved values are record keys. Text saved before 2026-12-10 ('Ranch رانش', 'هالبينو / Jalapeño +10') matches no
+        // key, so the filters below drop it (a meal whose side can't be read is dropped whole); prices always come from the records.
         function restoreSavedCart(raw) {
             if (!raw) return [];
             try {
@@ -2737,9 +2727,7 @@
                     if (!item || !Number.isSafeInteger(entry.qty) || entry.qty < 1) return [];
                     const source = entry.mods && typeof entry.mods === 'object' ? entry.mods : {};
                     const strings = value => Array.isArray(value) ? value.filter(v => typeof v === 'string') : [];
-                    // Older baskets keep their sauces as one text: 'Ranch رانش, Texas تكساس'.
-                    const savedSauces = Array.isArray(source.sauces) ? strings(source.sauces) : typeof source.sauce === 'string' ? source.sauce.split(',') : [];
-                    const mods = normalizeModifiers({ ...source, sauces: savedSauces.map(legacyKey), removed: strings(source.removed), extras: strings(source.extras).map(legacyKey), note: typeof source.note === 'string' ? source.note : '' });
+                    const mods = normalizeModifiers({ ...source, sauces: strings(source.sauces), removed: strings(source.removed), extras: strings(source.extras), note: typeof source.note === 'string' ? source.note : '' });
                     mods.removed = mods.removed.filter(value => item.removables?.includes(value));
                     mods.extras = mods.extras.filter(key => item.extras?.includes(key));
                     const cheeseHalf = item.cheeseRow && CHEESE_LINE.find(key => mods.extras.includes(key));
