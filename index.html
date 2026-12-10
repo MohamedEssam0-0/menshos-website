@@ -2408,7 +2408,7 @@
             small: { ar: 'صغير', en: 'Small' }, medium: { ar: 'وسط', en: 'Medium' }, large: { ar: 'كبير', en: 'Large' },
             basmati: { ar: 'أرز بسمتي', en: 'Basmati Rice' }, white: { ar: 'أرز أبيض', en: 'White Rice' },
             'pasta-white': { ar: 'باستا وايت صوص', en: 'Pasta White Sauce' }, 'pasta-red': { ar: 'باستا ريد صوص', en: 'Pasta Red Sauce' },
-            fries: { ar: 'فرايز', en: 'Fries' }, veggies: { ar: 'خضار سوتيه', en: 'Sautéed Veggies' }, mashed: { ar: 'بطاطس بوريه', en: 'Mashed Potatoes' }
+            fries: { ar: 'فرايز', en: 'Fries' }, veggies: { ar: 'خضار سوتيه', en: 'Sautéed Vegetables' }, mashed: { ar: 'بطاطس بوريه', en: 'Mashed Potatoes' }
         };
         // Printed menu: every meal comes with two of MEAL_SIDES, or one pasta.
         const MEAL_SIDES = ['basmati', 'white', 'fries', 'veggies', 'mashed'];
@@ -2419,7 +2419,7 @@
         const baseSize = item => item.sizeOptions === 'medium' ? 'medium' : 'small';
         function modifierKey(value) {
             const text = String(value || '').trim();
-            return Object.keys(MODIFIER_LABELS).find(key => key === text || Object.values(MODIFIER_LABELS[key]).some(label => label.toLowerCase() === text.toLowerCase())) || text;
+            return Object.keys(MODIFIER_LABELS).find(key => key === text || Object.values(MODIFIER_LABELS[key]).some(label => label.toLowerCase() === text.toLowerCase())) || LEGACY_KEYS.get(text.toLowerCase()) || text; // old label names
         }
         function normalizeModifiers(mods = {}) {
             return {
@@ -2583,7 +2583,7 @@
             {
                 id: 'main', icon: '🍽️',
                 name: { ar: 'وجبات رئيسية', en: 'Main Meals' },
-                sub: { ar: 'كل وجبة معاها اتنين من: أرز بسمتي · أرز أبيض · فرايز · خضار سوتيه · بطاطس بوريه، أو باستا وايت أو ريد صوص', en: 'Every meal comes with two of: basmati rice · white rice · fries · sautéed veggies · mashed potatoes, or white or red sauce pasta' },
+                sub: { ar: 'كل وجبة معاها اتنين من: أرز بسمتي · أرز أبيض · فرايز · خضار سوتيه · بطاطس بوريه، أو باستا وايت أو ريد صوص', en: 'Every meal comes with two of: basmati rice · white rice · fries · sautéed vegetables · mashed potatoes, or white or red sauce pasta' },
                 items: [
                     { id: 'm1', name: { ar: 'وجبة جريلد تشيكن دايت', en: 'Grilled Chicken Diet Meal' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, extras: ['basmatiRice', 'sauteedVeggies'], tags: [] },
                     { id: 'm2', name: { ar: 'جريلد تشيكن مشروم', en: 'Grilled Chicken Mushroom' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, tags: [] },
@@ -2682,7 +2682,7 @@
             },
             {
                 id: 'soups', icon: '🥣',
-                name: { ar: 'شوربة وخضار سوتيه', en: 'Soups & Sautéed Veggies' },
+                name: { ar: 'شوربة وخضار سوتيه', en: 'Soups & Sautéed Vegetables' },
                 sub: { ar: '', en: '' },
                 items: [
                     { id: 'so1', name: { ar: 'شوربة كريمة فراخ', en: 'Cream of Chicken Soup' }, desc: { ar: '', en: '' }, price: 60, tags: [] },
@@ -2717,12 +2717,13 @@
 
         // Baskets saved before 2026-12-10, and by the live site, hold display text with a price, e.g. 'Ranch رانش' or
         // 'هالبينو / Jalapeño +10'. The English half finds the record's key (renamed rows keep their old names
-        // below); the price is then today's. Remove LEGACY_KEYS one month after this version is live (sessionStorage ends with the tab).
+        // below); the price is then today's. Remove LEGACY_KEYS, and its use in modifierKey, one month after this version is live (sessionStorage ends with the tab).
         const englishPart = text => String(text).replace(/\s*\+\d+\s*$/, '').split('/').pop().replace(/\p{Script=Arabic}+/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
         const LEGACY_KEYS = new Map([
             ...Object.keys(SAUCES).flatMap(key => [[SAUCES[key].en, key], [sauceName(key).en, key]]),
             ...Object.entries({ ...EXTRAS, ...CHOICES }).map(([key, record]) => [record.en, key]),
-            ['Extra Rice', 'basmatiRice'], ['Extra Veggies', 'sauteedVeggies'] // live site: 'أرز إضافي / Extra Rice +25', 'خضار سوتيه إضافية / Extra Veggies +50'
+            ['Extra Rice', 'basmatiRice'], ['Extra Veggies', 'sauteedVeggies'], // live site: 'أرز إضافي / Extra Rice +25', 'خضار سوتيه إضافية / Extra Veggies +50'
+            ['Sautéed Veggies', 'veggies'] // live site side text: 'Basmati Rice + Sautéed Veggies'
         ].map(([en, key]) => [en.toLowerCase(), key]));
         const legacyKey = value => LEGACY_KEYS.get(englishPart(value)) || value;
 
