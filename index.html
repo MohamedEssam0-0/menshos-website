@@ -2447,6 +2447,9 @@
             garlicMayo: { ar: 'جارلك مايو', en: 'Garlic Mayo', nameEn: 'Garlic Mayo', addOnId: 'gar', price: 15 },
             cheddar: { ar: 'شيدر', en: 'Cheddar', price: 15 } // its add-on is 'che' (cheddar sauce or American cheese)
         };
+        // The print lists "صوص شيدر أو أميريكان تشيز" as one add-on line with one price, so American cheese shares it.
+        const AMERICAN_CHEESE = { ar: 'أمريكان تشيز', en: 'American Cheese', price: SAUCES.cheddar.price };
+        const AMERICAN_CHEESE_LABEL = `${AMERICAN_CHEESE.ar} / ${AMERICAN_CHEESE.en}`;
         const sauceName = key => ({ ar: `صوص ${SAUCES[key].ar}`, en: SAUCES[key].nameEn || `${SAUCES[key].en} Sauce` });
         const sauceChoice = key => `${SAUCES[key].en} ${SAUCES[key].ar}`; // a picker value, e.g. 'Ranch رانش'
         const sauceLabel = key => `${sauceName(key).ar} / ${sauceName(key).en}`; // e.g. 'صوص شيدر / Cheddar Sauce'
@@ -2464,7 +2467,7 @@
                 name: { ar: 'فرايد تشيكن', en: 'Fried Chicken' },
                 sub: { ar: 'ساندوتشات فراخ كريسبي', en: 'Crispy chicken sandwiches' },
                 items: [
-                    { id: 'fc1', name: { ar: 'فرايد تشيكن ساندوتش', en: 'Fried Chicken Sandwich' }, desc: { ar: 'صدور فراخ كريسبي · خس · طماطم · بصل', en: 'Crispy chicken breast · lettuce · tomato · onion' }, price: 130, sauces: ONE_SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [...EXTRA_SAUCES, 'جبنة أمريكان / American Cheese +15', 'هالبينو / Jalapeño +15'], tags: ['bs'] },
+                    { id: 'fc1', name: { ar: 'فرايد تشيكن ساندوتش', en: 'Fried Chicken Sandwich' }, desc: { ar: 'صدور فراخ كريسبي · خس · طماطم · بصل', en: 'Crispy chicken breast · lettuce · tomato · onion' }, price: 130, sauces: ONE_SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [...EXTRA_SAUCES, `${AMERICAN_CHEESE_LABEL} +${AMERICAN_CHEESE.price}`, 'هالبينو / Jalapeño +15'], tags: ['bs'] },
                     { id: 'fc2', name: { ar: 'فرايد تشيكن تشيز ساندوتش', en: 'Fried Chicken Cheese Sandwich' }, desc: { ar: `صدور فراخ كريسبي · خس · طماطم · بصل · ${sauceName('cheddar').ar}`, en: `Crispy chicken breast · lettuce · tomato · onion · ${sauceName('cheddar').en.toLowerCase()}` }, price: 130, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', sauceLabel('cheddar')], extras: ['موتزاريلا / Mozzarella +20', 'هالبينو / Jalapeño +15'], tags: [] },
                 ]
             },
@@ -2503,7 +2506,7 @@
                 name: { ar: 'ساندوتشات', en: 'Sandwiches' },
                 sub: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' },
                 items: [
-                    { id: 's1', breadOptions: true, name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: 'صدور فراخ مشوية · أمريكان تشيز · خس · طماطم · مايونيز', en: 'Grilled chicken breast · American cheese · lettuce · tomato · mayo' }, price: 100, removables: ['أمريكان تشيز / American Cheese', 'خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: [...EXTRA_SAUCES, 'هالبينو / Jalapeño +15'], tags: [] },
+                    { id: 's1', breadOptions: true, name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: `صدور فراخ مشوية · ${AMERICAN_CHEESE.ar} · خس · طماطم · مايونيز`, en: `Grilled chicken breast · ${AMERICAN_CHEESE.en.replace('Cheese', 'cheese')} · lettuce · tomato · mayo` }, price: 100, removables: [AMERICAN_CHEESE_LABEL, 'خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: [...EXTRA_SAUCES, 'هالبينو / Jalapeño +15'], tags: [] },
                     { id: 's2', breadOptions: true, name: { ar: 'كفتة ساندوتش', en: 'Kofta Sandwich' }, desc: { ar: 'كفتة مشوية · طحينة · طماطم · بصل', en: 'Grilled kofta · tahini · tomato · onion' }, price: 100, removables: ['طحينة / Tahini', 'طماطم / Tomato', 'بصل / Onion'], extras: ['قطعة كفتة إضافية / Extra Kofta +35'], tags: [] },
                     { id: 's3', breadOptions: true, name: { ar: 'شيش طاووق ساندوتش', en: 'Shish Tawook Sandwich' }, desc: { ar: 'فراخ شيش · فلفل ألوان · بصل · صوص تكساس', en: 'Shish chicken · colored peppers · onion · Texas sauce' }, price: 100, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: [...EXTRA_SAUCES], tags: [] },
                     { id: 's4', breadOptions: true, name: { ar: 'كريسبي تشيكن ساندوتش', en: 'Crispy Chicken Sandwich' }, desc: { ar: 'فراخ كريسبي · خس · طماطم · صوص رانش', en: 'Crispy chicken · lettuce · tomato · ranch sauce' }, price: 100, removables: ['خس / Lettuce', 'طماطم / Tomato'], extras: ['هالبينو / Jalapeño +15', 'جبنة / Cheese +15'], tags: [] },
@@ -2599,8 +2602,8 @@
                     { id: 'mc1', name: { ar: 'ماك أند تشيز سادة', en: 'Plain Mac & Cheese' }, desc: { ar: `مكرونة إلبو · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 100, extras: ['تشيكن / Chicken +40', 'بيبروني / Pepperoni +20', 'موتزاريلا / Mozzarella +20'], tags: [] },
                     { id: 'mc2', name: { ar: 'ماك أند تشيز كريسبي تشيكن', en: 'Crispy Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ كريسبي · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · crispy chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, extras: ['بيبروني / Pepperoni +20', 'موتزاريلا / Mozzarella +20'], tags: ['bs'] },
                     { id: 'mc3', name: { ar: 'ماك أند تشيز جريلد تشيكن', en: 'Grilled Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ جريلد · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · grilled chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, extras: ['بيبروني / Pepperoni +20', 'موتزاريلا / Mozzarella +20'], tags: ['bs'] },
-                    { id: 'mc4', name: { ar: 'ماك أند تشيز بيبروني', en: 'Pepperoni Mac & Cheese' }, desc: { ar: 'مكرونة إلبو · بيبروني · وايت صوص · شيدر · موتزاريلا', en: 'Elbow pasta · pepperoni · white sauce · cheddar · mozzarella' }, price: 140, removables: ['بيبروني / Pepperoni'], extras: ['تشيكن / Chicken +40'], tags: [] },
-                    { id: 'mc5', name: { ar: 'ماك أند تشيز ميكس', en: 'Mix Mac & Cheese' }, desc: { ar: 'مكرونة إلبو · بيبروني · كريسبي تشيكن · وايت صوص · شيدر · موتزاريلا', en: 'Elbow pasta · pepperoni · crispy chicken · white sauce · cheddar · mozzarella' }, price: 170, removables: ['بيبروني / Pepperoni'], tags: ['bs', 'new'] },
+                    { id: 'mc4', name: { ar: 'ماك أند تشيز بيبروني', en: 'Pepperoni Mac & Cheese' }, desc: { ar: `مكرونة إلبو · بيبروني · وايت صوص · ${sauceName('cheddar').ar} · موتزاريلا`, en: `Elbow pasta · pepperoni · white sauce · ${sauceName('cheddar').en.toLowerCase()} · mozzarella` }, price: 140, removables: ['بيبروني / Pepperoni'], extras: ['تشيكن / Chicken +40'], tags: [] },
+                    { id: 'mc5', name: { ar: 'ماك أند تشيز ميكس', en: 'Mix Mac & Cheese' }, desc: { ar: `مكرونة إلبو · بيبروني · كريسبي تشيكن · وايت صوص · ${sauceName('cheddar').ar} · موتزاريلا`, en: `Elbow pasta · pepperoni · crispy chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()} · mozzarella` }, price: 170, removables: ['بيبروني / Pepperoni'], tags: ['bs', 'new'] },
                 ]
             },
             {
@@ -2615,7 +2618,7 @@
                     { id: 'pep', name: { ar: 'بيبروني', en: 'Pepperoni' }, desc: { ar: '', en: '' }, price: 20, tags: [] },
                     { id: 'moz', name: { ar: 'موتزاريلا', en: 'Mozzarella' }, desc: { ar: '', en: '' }, price: 20, tags: [] },
                     { id: 'jal', name: { ar: 'هالبينو', en: 'Jalapeño' }, desc: { ar: '', en: '' }, price: 15, tags: [] },
-                    { id: 'che', name: { ar: `${sauceName('cheddar').ar} أو أمريكان تشيز`, en: `${sauceName('cheddar').en} or American Cheese` }, desc: { ar: '', en: '' }, price: SAUCES.cheddar.price, sauces: [sauceLabel('cheddar'), 'أمريكان تشيز / American Cheese'], tags: [] },
+                    { id: 'che', name: { ar: `${sauceName('cheddar').ar} أو ${AMERICAN_CHEESE.ar}`, en: `${sauceName('cheddar').en} or ${AMERICAN_CHEESE.en}` }, desc: { ar: '', en: '' }, price: SAUCES.cheddar.price, sauces: [sauceLabel('cheddar'), AMERICAN_CHEESE_LABEL], tags: [] },
                     ...Object.keys(SAUCES).filter(key => SAUCES[key].addOnId).map(sauceAddOn),
                     { id: 'tah', name: { ar: 'طحينة', en: 'Tahini' }, desc: { ar: '', en: '' }, price: 15, tags: [] },
                     { id: 'may', name: { ar: 'مايونيز', en: 'Mayonnaise' }, desc: { ar: '', en: '' }, price: 10, tags: [] },
