@@ -410,7 +410,7 @@ summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px sol
 @media(hover:hover) and (pointer:fine){
  #menu-body .icard:hover{background:#191915;border-color:#ffffff38;transform:none}
  #menu-body .icard:hover .icard-img img{transform:scale(1.035)}
- .side-opt:not(.selected):hover,.sauce-opt:not(.sel):hover,.mod-opt:not(.selected):hover{background:#26251d;border-color:#807950}
+ .side-opt:not(.selected):hover,.sauce-opt:not(.sel):hover,.mod-opt:not(.selected):not([data-dip-index]):hover{background:#26251d;border-color:#807950}
  .icard-btn:active,.modal-add-btn:active,.wa-btn:active{transform:scale(.985)}
 }
 @media(max-width:1100px){
@@ -539,16 +539,16 @@ header .lang-btn{min-width:44px;min-height:44px}
 
 .modal-qty-btn{width:44px;min-width:44px;min-height:44px}
 /* Small portions and sauces use compact photo rows, with the same clear Add action. */
-#menu-body #sec-sides .card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-#menu-body #sec-sides .icard{grid-template-columns:30% minmax(0,1fr)}
-#menu-body #sec-sides .icard-img{min-height:145px}
-#menu-body #sec-sides .icard-body{padding:14px;gap:6px}
-#menu-body #sec-sides .icard-name{font-size:14px;line-height:1.55}
-html[lang="en"] #menu-body #sec-sides .icard-name{font-size:21px;line-height:1.15}
-#menu-body #sec-sides .icard-footer{padding-top:5px;gap:8px}
-#menu-body #sec-sides .icard-price{font-size:23px}
-#menu-body #sec-sides .icard-btn{padding-inline:10px;min-height:44px}
-@media(max-width:1100px){#menu-body #sec-sides .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard{grid-template-columns:30% minmax(0,1fr)}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-img{min-height:145px}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-body{padding:14px;gap:6px}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-name{font-size:14px;line-height:1.55}
+html[lang="en"] #menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-name{font-size:21px;line-height:1.15}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-footer{padding-top:5px;gap:8px}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-price{font-size:23px}
+#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-btn{padding-inline:10px;min-height:44px}
+@media(max-width:1100px){#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:768px){
  .appetite-story-copy{grid-column:1;grid-row:1}.appetite-story-photo{grid-column:1;grid-row:2}
  html[lang] .appetite-copy{padding-inline:0}
@@ -560,7 +560,7 @@ html[lang="en"] #menu-body #sec-sides .icard-name{font-size:21px;line-height:1.1
  header .lang-btn{min-width:44px;padding-inline:5px}
  .appetite-footer-intro{align-items:flex-start}
 }
-@media(max-width:600px){#menu-body #sec-sides .card-grid{grid-template-columns:1fr}#menu-body #sec-sides .icard{grid-template-columns:29% minmax(0,1fr)}#menu-body #sec-sides .icard-img{min-height:132px}}
+@media(max-width:600px){#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .card-grid{grid-template-columns:1fr}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard{grid-template-columns:29% minmax(0,1fr)}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-img{min-height:132px}}
 @media(max-width:360px){
  body>header,[dir="ltr"] body>header{padding-inline:4%;gap:5px}
  header .logo{font-size:29px}header .cart-btn{padding-inline:8px;min-width:44px}
@@ -685,7 +685,7 @@ html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
 @media(max-width:768px){.contact-fab{display:none}}
 
 /* Phone: the 25 side dishes are simple add-ons, so their rows stay short. */
-@media(max-width:600px){#menu-body #sec-sides .card-grid{gap:8px}#menu-body #sec-sides .icard{grid-template-columns:25% minmax(0,1fr)}#menu-body #sec-sides .icard-img{min-height:96px}#menu-body #sec-sides .icard-body{padding:9px 12px;gap:2px}#menu-body #sec-sides .icard-footer{padding-top:2px}}
+@media(max-width:600px){#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .card-grid{gap:8px}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard{grid-template-columns:25% minmax(0,1fr)}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-img{min-height:96px}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-body{padding:9px 12px;gap:2px}#menu-body :is(#sec-sides,#sec-fries,#sec-soups) .icard-footer{padding-top:2px}}
 
 /* Category heading: a real button, so a phone can open and close the category. */
 .cat-toggle{all:unset;cursor:pointer}
@@ -707,15 +707,15 @@ html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
 }
 /* Two per row needs about 150px of text width; narrower phones keep one card per row. Sides keep their short rows. */
 @media(min-width:340px) and (max-width:600px){
- #menu-body .cat-block:not(#sec-sides) .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- #menu-body .cat-block:not(#sec-sides) .icard{grid-template-columns:1fr;grid-template-rows:auto 1fr}
- #menu-body .cat-block:not(#sec-sides) .icard-img{min-height:0;height:auto;aspect-ratio:4/3}
- #menu-body .cat-block:not(#sec-sides) .icard-body{padding:10px;gap:5px}
- #menu-body .cat-block:not(#sec-sides) .icard-name{font-size:14px;line-height:1.5}
- html[lang="en"] #menu-body .cat-block:not(#sec-sides) .icard-name{font-size:18px}
- #menu-body .cat-block:not(#sec-sides) .icard-desc{font-size:12px;line-height:1.6}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-img{min-height:0;height:auto;aspect-ratio:4/3}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-body{padding:10px;gap:5px}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-name{font-size:14px;line-height:1.5}
+ html[lang="en"] #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-name{font-size:18px}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-desc{font-size:12px;line-height:1.6}
  /* The sauce choices are in the options window; four chips do not fit a half-width card. */
- #menu-body .cat-block:not(#sec-sides) .icard-sauce-row{display:none}
- #menu-body .cat-block:not(#sec-sides) .icard-footer{flex-direction:column;align-items:stretch;gap:6px}
- #menu-body .cat-block:not(#sec-sides) .icard-btn{width:100%;min-height:44px}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-sauce-row{display:none}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-footer{flex-direction:column;align-items:stretch;gap:6px}
+ #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-btn{width:100%;min-height:44px}
 }
