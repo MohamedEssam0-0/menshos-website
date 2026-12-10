@@ -381,6 +381,7 @@ summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px sol
 .side-opt.selected,.sauce-opt.sel{background:var(--yellow);border-color:var(--yellow);color:#080808}
 .side-opt.selected .side-opt-radio,.sauce-opt.sel .sauce-radio{background:#080808;border-color:#080808;box-shadow:inset 0 0 0 4px var(--yellow)}
 .mod-opt.selected{background:#ffd10013;border-color:#d6b30a}
+.mod-opt-pair{border:1px solid #ffffff28;border-radius:10px;background:#1a1a17;padding:12px}
 .mod-opt.selected .mod-opt-name{color:#ffe478}
 .sauce-opt-name,.mod-opt-name{font-size:13px;line-height:1.65}
 .mod-opt-price{font-size:21px}
