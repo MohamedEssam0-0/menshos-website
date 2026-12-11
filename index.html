@@ -3011,8 +3011,6 @@
             prepareCartControls();
             persistCheckoutDraft();
         }
-
-        function selectLocation(loc) { selectPickupPoint(loc === 'gate' ? 'restaurant' : 'restaurant'); }
         // ═══════════════════════ END SERVICE TYPE ═══════════════════════
 
         // ═══════════════════════ CUSTOMIZATION MODAL ═══════════════════════
@@ -3464,7 +3462,6 @@
             // Not wa.me: its redirect swaps every emoji for "\uFFFD" before WhatsApp ever sees the text (checked 2026-12-08).
             window.open('https://api.whatsapp.com/send/?phone=201147324430&text=' + encodeURIComponent(msg), '_blank');
         }
-        function openWA() { if (cart.length) sendOrder(); else window.open('https://wa.me/201147324430', '_blank'); }
 
         // ═══════════════════════ TOAST ═══════════════════════
         let toastT;
