@@ -720,3 +720,23 @@ html[dir="rtl"] .cat-nudge svg{transform:scaleX(-1)}
  #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-footer{flex-direction:column;align-items:stretch;gap:6px}
  #menu-body .cat-block:not(#sec-sides,#sec-fries,#sec-soups) .icard-btn{width:100%;min-height:44px}
 }
+
+/* FAQ: real questions visitors ask. The FAQPage JSON-LD in index.html repeats this exact text. */
+.appetite-faq{display:grid;grid-template-columns:37% 1fr;gap:7%;align-items:start;padding:70px 5%;border-top:1px solid var(--appetite-line);background:#0b0b0a}
+.appetite-faq-intro h2{font:900 clamp(35px,4.4vw,65px)/1.35 'Cairo',sans-serif;letter-spacing:-.025em}
+.appetite-faq-intro h2 span{color:var(--yellow)}
+[lang="en"] .appetite-faq-intro h2{font:900 clamp(46px,5vw,80px)/.95 'Barlow Condensed',sans-serif;letter-spacing:-.02em}
+.appetite-faq-item{border-bottom:1px solid var(--appetite-line)}
+.appetite-faq-item:first-child{border-top:1px solid var(--appetite-line)}
+.appetite-faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;padding:16px 0;color:#eeece4;font-size:16px;font-weight:800;line-height:1.7;cursor:pointer;list-style:none}
+.appetite-faq-item summary::-webkit-details-marker{display:none}
+.appetite-faq-item summary::after{content:"+";flex:none;font:400 26px/1 sans-serif;color:var(--yellow);transition:transform .18s}
+.appetite-faq-item[open] summary::after{transform:rotate(45deg)}
+.appetite-faq-item p{padding:0 0 22px;max-width:620px;font-size:14px;line-height:1.95;color:#b9b5aa}
+@media(max-width:768px){
+ .appetite-faq{grid-template-columns:1fr;gap:22px;padding:45px 5%}
+ .appetite-faq-intro h2{font-size:38px}
+ [lang="en"] .appetite-faq-intro h2{font-size:52px}
+ .appetite-faq-item summary{font-size:15px;min-height:58px}
+ .appetite-faq-item p{font-size:13px}
+}

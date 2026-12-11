@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MENSHOS Restaurant | مطعم منشوز — Dokki, Cairo الدقي</title>
+    <title>منشوز MENSHOS | مطعم في نادي الصيد، الدقي — Dokki, Cairo</title>
 
     <!-- SEO -->
-    <meta name="description" content="MENSHOS — مطعم الدقي، القاهرة. فرايد تشيكن كريسبي، برجر، وينجز، ماك اند تشيز، حواوشي وأكتر. Crispy chicken, burgers, wings & more at El Said Club, Dokki. Order via WhatsApp · 01147324430">
+    <meta name="description" content="منشوز MENSHOS — مطعم جوه نادي الصيد، الدقي. فرايد تشيكن، برجر، وينجز، ماك أند تشيز وحواوشي. Fried chicken &amp; burgers at El Said Club, Dokki. 01147324430">
     <meta name="keywords" content="MENSHOS, منشوز, مطعم منشوز, مطعم الدقي, فرايد تشيكن الدقي, فرايد تشيكن القاهرة, حواوشي, ماك اند تشيز, برجر, وينجز, ساندوتشات, نادي الصيد, الدقي, القاهرة, menshos restaurant, restaurant Dokki Cairo, fried chicken Cairo, fast food Cairo, crispy chicken Cairo, El Said Club food">
     <meta name="author" content="MENSHOS">
     <meta name="robots" content="index, follow">
@@ -55,7 +55,7 @@
       "@type": "Restaurant",
       "@id": "https://menshos.netlify.app/#restaurant",
       "name": "MENSHOS",
-      "alternateName": "منشوز",
+      "alternateName": ["منشوز", "مطعم منشوز", "Menshos", "Menchos", "مانشوز", "منشز", "مونشوز"],
       "description": "MENSHOS — Crispy fried chicken sandwiches, burgers, wings, chicken tenders, mac & cheese, hawawshi, pasta and more. Located at El Said Club (Shooting Club), Dokki, Cairo.",
       "url": "https://menshos.netlify.app/",
       "menu": "https://menshos.netlify.app/#menu-body",
@@ -79,7 +79,9 @@
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "14:00",
+        "closes": "01:00"
       },
       "image": [
         "https://menshos.netlify.app/images/renewal/lf1.webp",
@@ -94,62 +96,143 @@
     }
     </script>
 
-    <!-- FAQ structured data for Google People Also Ask -->
+    <!-- FAQ structured data: the same questions and answers as the visible #faq section (Arabic + English). -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://menshos.netlify.app/#faq",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Where is MENSHOS restaurant located?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS is located at El Said Club (Shooting Club / نادي الصيد), Dokki, Cairo, Egypt."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "أين يقع مطعم منشوز؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "مطعم منشوز موجود في نادي الصيد، الدقي، القاهرة."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I order from MENSHOS?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can order from MENSHOS by visiting menshos.netlify.app and sending your order via WhatsApp, or by calling 01147324430 or 01117467651."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does MENSHOS deliver?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS offers delivery. You must call us first to arrange the details: 01147324430 or 01117467651."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What food does MENSHOS serve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS serves crispy fried chicken sandwiches, burgers, chicken wings, chicken tenders, mac & cheese, hawawshi, pasta, loaded fries, and more."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ما رقم تليفون منشوز؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "رقم تليفون مطعم منشوز: 01147324430 أو 01117467651."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "منشوز فين؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is MENSHOS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MENSHOS is a fried chicken and burger spot inside El Said Club (Shooting Club) in Dokki, Cairo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "إيه اللي في منيو منشوز؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's on the MENSHOS menu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crispy fried chicken, wings, tenders, burgers, loaded fries, hawawshi, mac & cheese, pasta, quesadillas and fatteh. The full menu and prices are on this website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "عندكم ماك أند تشيز وحواوشي في الدقي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have mac & cheese and hawawshi in Dokki?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MENSHOS, inside El Said Club in Dokki, serves five kinds of mac & cheese (plain, crispy chicken, grilled chicken, pepperoni, and a pepperoni-and-crispy-chicken mix), plus medium and large baladi hawawshi and hawawshi meals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "مش عضو في نادي الصيد، ينفع آكل من منشوز؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I order from MENSHOS if I'm not a club member?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Order on the website, choose \"Pick up\", then \"Choose a gate\", and we bring your food out to the gate. To eat with us inside, buy a club entry ticket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "منشوز بيفتح إمتى؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "كل يوم من ٢ الضهر لحد ١ بالليل."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your opening hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every day, 2 pm to 1 am."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "أطلب إزاي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick your food, make it yours and add it to your basket. Choose pick-up or delivery, fill in your details, pay, and send the order on WhatsApp from your basket. To order by phone, call 01147324430 or 01117467651."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "بتوصّلوا؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you deliver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We deliver to your spot inside El Said Club, and outside the club only to the area around it for now. For delivery outside the club, call 01147324430 first to agree the details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "أدفع إزاي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Website orders are paid by Instapay or Telda. Transfer, take a screenshot, and send it with your WhatsApp order. We prepare your order after the cashier confirms payment."
+      }
     }
+  ]
+}
     </script>
     <script>
         history.scrollRestoration = 'manual';
@@ -2091,7 +2174,7 @@
         /* ══ END LTR OVERRIDES ══ */
     </style>
     <link rel="preload" as="image" href="images/hero-fries.webp?v=20261209k" fetchpriority="high">
-    <link rel="stylesheet" href="appetite.css?v=20261210b">
+    <link rel="stylesheet" href="appetite.css?v=20261211a">
     <script>
         // Language switch reloads the page: keep the loader up from the very first paint.
         if (sessionStorage.getItem('menshos_loader')) {
@@ -2173,7 +2256,7 @@
     <section class="appetite-hero" aria-labelledby="appetite-title">
         <div class="appetite-copy">
             <p class="appetite-location" data-ar="نادي الصيد · الدقي" data-en="El Said Club · Dokki">نادي الصيد · الدقي</p>
-            <h1 id="appetite-title" data-local-direction data-ar='<span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span>' data-en='<span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span>' lang="ar" dir="rtl"><span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span></h1>
+            <h1 id="appetite-title" data-local-direction data-ar='<span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span>' data-en='<span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span>' lang="ar" dir="rtl"><span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span></h1>
             <p class="appetite-description" data-ar="فرايد تشيكن، لودد فرايز،<br>برجر، وحواوشي بطعم منشوز." data-en="Crispy chicken, loaded fries,<br>burgers & hawawshi. The MENSHOS way.">فرايد تشيكن، لودد فرايز،<br>برجر، وحواوشي بطعم منشوز.</p>
             <div class="appetite-links">
                 <a href="#menu-start" class="appetite-menu-link"><span data-ar="شوف المنيو" data-en="Explore the menu">شوف المنيو</span><span class="go-arrow" aria-hidden="true"></span></a>
@@ -2274,6 +2357,24 @@
             <button type="button" class="appetite-guide-basket" onclick="openCart()"><span data-ar="افتح سلتي" data-en="OPEN MY BASKET">افتح سلتي</span><span class="go-arrow" aria-hidden="true"></span></button>
         </div>
     </section>
+
+    <!-- FAQ: the FAQPage JSON-LD in <head> repeats these exact questions and answers. Change both together. -->
+    <section class="appetite-faq" id="faq" aria-labelledby="faq-title">
+        <div class="appetite-faq-intro fi">
+            <p class="appetite-section-label" data-ar="أسئلة بتتسأل كتير" data-en="GOOD TO KNOW">أسئلة بتتسأل كتير</p>
+            <h2 id="faq-title" data-ar="عندك سؤال؟<br><span>دي الإجابة.</span>" data-en="GOT A QUESTION?<br><span>HERE'S THE ANSWER.</span>">عندك سؤال؟<br><span>دي الإجابة.</span></h2>
+        </div>
+        <div class="appetite-faq-list fi">
+            <details class="appetite-faq-item"><summary data-ar="منشوز فين؟" data-en="Where is MENSHOS?">منشوز فين؟</summary><p data-ar="منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة." data-en="MENSHOS is a fried chicken and burger spot inside El Said Club (Shooting Club) in Dokki, Cairo.">منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="إيه اللي في منيو منشوز؟" data-en="What&#x27;s on the MENSHOS menu?">إيه اللي في منيو منشوز؟</summary><p data-ar="فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع." data-en="Crispy fried chicken, wings, tenders, burgers, loaded fries, hawawshi, mac &amp; cheese, pasta, quesadillas and fatteh. The full menu and prices are on this website.">فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="عندكم ماك أند تشيز وحواوشي في الدقي؟" data-en="Do you have mac &amp; cheese and hawawshi in Dokki?">عندكم ماك أند تشيز وحواوشي في الدقي؟</summary><p data-ar="أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي." data-en="Yes. MENSHOS, inside El Said Club in Dokki, serves five kinds of mac &amp; cheese (plain, crispy chicken, grilled chicken, pepperoni, and a pepperoni-and-crispy-chicken mix), plus medium and large baladi hawawshi and hawawshi meals.">أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="مش عضو في نادي الصيد، ينفع آكل من منشوز؟" data-en="Can I order from MENSHOS if I&#x27;m not a club member?">مش عضو في نادي الصيد، ينفع آكل من منشوز؟</summary><p data-ar="أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي." data-en="Yes. Order on the website, choose &quot;Pick up&quot;, then &quot;Choose a gate&quot;, and we bring your food out to the gate. To eat with us inside, buy a club entry ticket.">أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="منشوز بيفتح إمتى؟" data-en="What are your opening hours?">منشوز بيفتح إمتى؟</summary><p data-ar="كل يوم من ٢ الضهر لحد ١ بالليل." data-en="Every day, 2 pm to 1 am.">كل يوم من ٢ الضهر لحد ١ بالليل.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="أطلب إزاي؟" data-en="How do I order?">أطلب إزاي؟</summary><p data-ar="اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651." data-en="Pick your food, make it yours and add it to your basket. Choose pick-up or delivery, fill in your details, pay, and send the order on WhatsApp from your basket. To order by phone, call 01147324430 or 01117467651.">اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="بتوصّلوا؟" data-en="Do you deliver?">بتوصّلوا؟</summary><p data-ar="أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل." data-en="Yes. We deliver to your spot inside El Said Club, and outside the club only to the area around it for now. For delivery outside the club, call 01147324430 first to agree the details.">أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="أدفع إزاي؟" data-en="How do I pay?">أدفع إزاي؟</summary><p data-ar="طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع." data-en="Website orders are paid by Instapay or Telda. Transfer, take a screenshot, and send it with your WhatsApp order. We prepare your order after the cashier confirms payment.">طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع.</p></details>
+        </div>
+    </section>
     </main>
 
     <!-- FOOTER -->
@@ -2283,7 +2384,7 @@
         <div class="appetite-footer-grid">
             <div class="appetite-footer-intro"><p data-local-direction data-ar="قرمشة. صوصات.<br><span>مليان.</span>" data-en="CRISPY. SAUCY.<br><span>LOADED.</span>">قرمشة. صوصات.<br><span>مليان.</span></p><p class="appetite-footer-address" data-ar="نادي الصيد · الدقي · القاهرة" data-en="El Said Club · Dokki · Cairo">نادي الصيد · الدقي · القاهرة</p></div>
             <div><h2 data-ar="على مزاجك" data-en="THE MENU">على مزاجك</h2><ul><li><a href="#sec-chicken" data-ar="فرايد تشيكن" data-en="Fried chicken">فرايد تشيكن</a></li><li><a href="#sec-burgers" data-ar="برجر" data-en="Burgers">برجر</a></li><li><a href="#sec-loaded" data-ar="لودد فرايز" data-en="Loaded fries">لودد فرايز</a></li><li><a href="#sec-wawshi" data-ar="حواوشي" data-en="Hawawshi">حواوشي</a></li><li><a href="#sec-mac" data-ar="ماك أند تشيز" data-en="Mac &amp; cheese">ماك أند تشيز</a></li></ul></div>
-            <div><h2 data-ar="تعالى نتقابل" data-en="FIND US">تعالى نتقابل</h2><ul><li><a href="#about" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</a></li><li><a href="#pickup" data-ar="الاستلام والتوصيل" data-en="Pickup &amp; delivery">الاستلام والتوصيل</a></li><li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer"><span data-ar="موقعنا على الخريطة" data-en="Find us on the map">موقعنا على الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="قولنا رأيك" data-en="Leave a review">قولنا رأيك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
+            <div><h2 data-ar="تعالى نتقابل" data-en="FIND US">تعالى نتقابل</h2><ul><li><a href="#about" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</a></li><li><a href="#pickup" data-ar="الاستلام والتوصيل" data-en="Pickup &amp; delivery">الاستلام والتوصيل</a></li><li><a href="#faq" data-ar="أسئلة بتتسأل كتير" data-en="Questions &amp; answers">أسئلة بتتسأل كتير</a></li><li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer"><span data-ar="موقعنا على الخريطة" data-en="Find us on the map">موقعنا على الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="قولنا رأيك" data-en="Leave a review">قولنا رأيك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
             <div><h2 data-ar="خلّينا على تواصل" data-en="SAY HELLO">خلّينا على تواصل</h2><ul class="appetite-footer-contact"><li><a href="tel:01147324430" dir="ltr">01147324430</a></li><li><a href="tel:01117467651" dir="ltr">01117467651</a></li><li><a href="https://www.instagram.com/menshoss?igsh=MWpibzdyajBzcW9mMg%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="إنستجرام" data-en="Instagram">إنستجرام</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.tiktok.com/@menshos_?_r=1&amp;_t=ZS-94f9nc9ZtNl" target="_blank" rel="noopener noreferrer"><span data-ar="تيك توك" data-en="TikTok">تيك توك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
         </div>
         <div class="appetite-footer-bottom"><span data-ar="© MENSHOS · منشوز. كل الحقوق محفوظة." data-en="© MENSHOS. All rights reserved.">© MENSHOS · منشوز. كل الحقوق محفوظة.</span></div>
