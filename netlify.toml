@@ -1,0 +1,6 @@
+# The site is plain files in this folder; there is nothing to build.
+# The command only checks that the static menu in index.html matches the menu data (scripts/prerender-menu.mjs).
+# If it is stale the deploy stops and the current live site stays up. Fix: run `node scripts/prerender-menu.mjs`.
+[build]
+  publish = "."
+  command = "node scripts/prerender-menu.mjs --check"
