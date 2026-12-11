@@ -1,0 +1,28 @@
+# MENSHOS
+
+> MENSHOS (منشوز) is a fast food restaurant inside El Said Club (Shooting Club) in Dokki, Giza, Egypt (Greater Cairo). Open every day from 2 pm to 1 am. Order on the website and send the order on WhatsApp, or order by phone.
+
+MENSHOS is its own restaurant in Egypt. It is not part of MENSHO, the Japanese ramen group.
+
+- Food: crispy fried chicken, wings, tenders, burgers, sandwiches, grilled meals, loaded fries, hawawshi, mac & cheese, pasta, quesadillas and fatteh. The full menu with prices is on the website.
+- Location: inside El Said Club (Shooting Club), Dokki, Giza, Egypt.
+- Opening hours: every day, 2 pm to 1 am (Egypt time).
+- How to order: pick your food on the website, add it to the basket, choose pick-up or delivery, fill in your details, pay, and send the order on WhatsApp from the basket. Phone orders: 01147324430 or 01117467651 (+20 114 732 4430, +20 111 746 7651).
+- Pick-up: at the restaurant, or at a club gate.
+- Not a club member: order on the website, choose "Pick up", then "Choose a gate", and the food is brought out to the gate. To eat inside, buy a club entry ticket.
+- Delivery: to your spot inside El Said Club. Outside the club, only to the area around it for now; call 01147324430 first to agree the details.
+- Payment: website orders are paid by Instapay or Telda. Transfer, take a screenshot, and send it with the WhatsApp order; the order is prepared after the cashier confirms payment. At the restaurant: cash or card.
+
+بالعربي: منشوز مطعم فاست فود جوه نادي الصيد في الدقي، الجيزة. مفتوح كل يوم من ٢ الضهر لحد ١ بالليل. اطلب من الموقع وابعت الطلب على واتساب، أو اتصل على 01147324430 أو 01117467651. طلبات الموقع بتتدفع بإنستاباي أو تيلدا، وفي المطعم تقدر تدفع كاش أو بالكارت.
+
+## Website
+
+- [MENSHOS website](https://menshos.netlify.app/): menu with prices, ordering, and answers to common questions (Arabic and English)
+- [Menu](https://menshos.netlify.app/#menu-start): all dishes and prices
+- [FAQ](https://menshos.netlify.app/#faq): location, hours, ordering, delivery and payment
+
+## Elsewhere
+
+- [Google Maps](https://www.google.com/maps?cid=279120483844291692): the MENSHOS listing, with location and reviews
+- [Instagram](https://www.instagram.com/menshoss): @menshoss
+- [TikTok](https://www.tiktok.com/@menshos_): @menshos_
