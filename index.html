@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MENSHOS Restaurant | مطعم منشوز — Dokki, Cairo الدقي</title>
+    <title>منشوز MENSHOS | مطعم في نادي الصيد، الدقي — Dokki, Cairo</title>
 
     <!-- SEO -->
-    <meta name="description" content="MENSHOS — مطعم الدقي، القاهرة. فرايد تشيكن كريسبي، برجر، وينجز، ماك اند تشيز، حواوشي وأكتر. Crispy chicken, burgers, wings & more at El Said Club, Dokki. Order via WhatsApp · 01147324430">
+    <meta name="description" content="منشوز MENSHOS — مطعم جوه نادي الصيد، الدقي. فرايد تشيكن، برجر، وينجز، ماك أند تشيز وحواوشي. Fried chicken &amp; burgers at El Said Club, Dokki. 01147324430">
     <meta name="keywords" content="MENSHOS, منشوز, مطعم منشوز, مطعم الدقي, فرايد تشيكن الدقي, فرايد تشيكن القاهرة, حواوشي, ماك اند تشيز, برجر, وينجز, ساندوتشات, نادي الصيد, الدقي, القاهرة, menshos restaurant, restaurant Dokki Cairo, fried chicken Cairo, fast food Cairo, crispy chicken Cairo, El Said Club food">
     <meta name="author" content="MENSHOS">
     <meta name="robots" content="index, follow">
@@ -55,7 +55,7 @@
       "@type": "Restaurant",
       "@id": "https://menshos.netlify.app/#restaurant",
       "name": "MENSHOS",
-      "alternateName": "منشوز",
+      "alternateName": ["منشوز", "مطعم منشوز", "Menshos", "Menchos", "مانشوز", "منشز", "مونشوز"],
       "description": "MENSHOS — Crispy fried chicken sandwiches, burgers, wings, chicken tenders, mac & cheese, hawawshi, pasta and more. Located at El Said Club (Shooting Club), Dokki, Cairo.",
       "url": "https://menshos.netlify.app/",
       "menu": "https://menshos.netlify.app/#menu-body",
@@ -79,7 +79,9 @@
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "14:00",
+        "closes": "01:00"
       },
       "image": [
         "https://menshos.netlify.app/images/renewal/lf1.webp",
@@ -94,62 +96,143 @@
     }
     </script>
 
-    <!-- FAQ structured data for Google People Also Ask -->
+    <!-- FAQ structured data: the same questions and answers as the visible #faq section (Arabic + English). -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://menshos.netlify.app/#faq",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Where is MENSHOS restaurant located?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS is located at El Said Club (Shooting Club / نادي الصيد), Dokki, Cairo, Egypt."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "أين يقع مطعم منشوز؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "مطعم منشوز موجود في نادي الصيد، الدقي، القاهرة."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I order from MENSHOS?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can order from MENSHOS by visiting menshos.netlify.app and sending your order via WhatsApp, or by calling 01147324430 or 01117467651."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does MENSHOS deliver?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS offers delivery. You must call us first to arrange the details: 01147324430 or 01117467651."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What food does MENSHOS serve?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "MENSHOS serves crispy fried chicken sandwiches, burgers, chicken wings, chicken tenders, mac & cheese, hawawshi, pasta, loaded fries, and more."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "ما رقم تليفون منشوز؟",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "رقم تليفون مطعم منشوز: 01147324430 أو 01117467651."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "منشوز فين؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is MENSHOS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MENSHOS is a fried chicken and burger spot inside El Said Club (Shooting Club) in Dokki, Cairo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "إيه اللي في منيو منشوز؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's on the MENSHOS menu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Crispy fried chicken, wings, tenders, burgers, loaded fries, hawawshi, mac & cheese, pasta, quesadillas and fatteh. The full menu and prices are on this website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "عندكم ماك أند تشيز وحواوشي في الدقي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have mac & cheese and hawawshi in Dokki?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MENSHOS, inside El Said Club in Dokki, serves five kinds of mac & cheese (plain, crispy chicken, grilled chicken, pepperoni, and a pepperoni-and-crispy-chicken mix), plus medium and large baladi hawawshi and hawawshi meals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "مش عضو في نادي الصيد، ينفع آكل من منشوز؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I order from MENSHOS if I'm not a club member?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Order on the website, choose \"Pick up\", then \"Choose a gate\", and we bring your food out to the gate. To eat with us inside, buy a club entry ticket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "منشوز بيفتح إمتى؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "كل يوم من ٢ الضهر لحد ١ بالليل."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are your opening hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every day, 2 pm to 1 am."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "أطلب إزاي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick your food, make it yours and add it to your basket. Choose pick-up or delivery, fill in your details, pay, and send the order on WhatsApp from your basket. To order by phone, call 01147324430 or 01117467651."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "بتوصّلوا؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you deliver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We deliver to your spot inside El Said Club, and outside the club only to the area around it for now. For delivery outside the club, call 01147324430 first to agree the details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "أدفع إزاي؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Website orders are paid by Instapay or Telda. Transfer, take a screenshot, and send it with your WhatsApp order. We prepare your order after the cashier confirms payment."
+      }
     }
+  ]
+}
     </script>
     <script>
         history.scrollRestoration = 'manual';
@@ -2091,7 +2174,7 @@
         /* ══ END LTR OVERRIDES ══ */
     </style>
     <link rel="preload" as="image" href="images/hero-fries.webp?v=20261209k" fetchpriority="high">
-    <link rel="stylesheet" href="appetite.css?v=20261210b">
+    <link rel="stylesheet" href="appetite.css?v=20261211a">
     <script>
         // Language switch reloads the page: keep the loader up from the very first paint.
         if (sessionStorage.getItem('menshos_loader')) {
@@ -2173,7 +2256,7 @@
     <section class="appetite-hero" aria-labelledby="appetite-title">
         <div class="appetite-copy">
             <p class="appetite-location" data-ar="نادي الصيد · الدقي" data-en="El Said Club · Dokki">نادي الصيد · الدقي</p>
-            <h1 id="appetite-title" data-local-direction data-ar='<span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span>' data-en='<span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span>' lang="ar" dir="rtl"><span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span></h1>
+            <h1 id="appetite-title" data-local-direction data-ar='<span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span>' data-en='<span>CRISPY.</span><span>SAUCY.</span><span class="appetite-yellow">LOADED.</span>' lang="ar" dir="rtl"><span>قرمشة.</span><span>صوصات.</span><span class="appetite-yellow">مليان.</span></h1>
             <p class="appetite-description" data-ar="فرايد تشيكن، لودد فرايز،<br>برجر، وحواوشي بطعم منشوز." data-en="Crispy chicken, loaded fries,<br>burgers & hawawshi. The MENSHOS way.">فرايد تشيكن، لودد فرايز،<br>برجر، وحواوشي بطعم منشوز.</p>
             <div class="appetite-links">
                 <a href="#menu-start" class="appetite-menu-link"><span data-ar="شوف المنيو" data-en="Explore the menu">شوف المنيو</span><span class="go-arrow" aria-hidden="true"></span></a>
@@ -2210,13 +2293,64 @@
           </div>
           <a href="#menu-start" class="appetite-text-link"><span data-ar="شوف المنيو كله" data-en="EXPLORE THE FULL MENU">شوف المنيو كله</span><span class="go-arrow" aria-hidden="true"></span></a>
         </div>
-        <div class="bs-grid" id="bs-grid"></div>
+        <div class="card-grid" id="bs-grid"><!-- prerender:bs-grid --><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fc1.webp" alt="فرايد تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فرايد تشيكن ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل</div>
+    
+    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-fc1" data-has-custom="true"
+        onclick="openCustomize('fc1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/lf1.webp" alt="لودد فرايز كريسبي تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">لودد فرايز كريسبي تشيكن</h3>
+    <div class="icard-desc">قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-pnote">📏 صغير 110 / كبير 150 ج.م</div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-lf1" data-has-custom="true"
+        onclick="openCustomize('lf1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw3.webp" alt="وجبة حواوشي بلدي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">وجبة حواوشي بلدي</h3>
+    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب</div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-hw3" data-has-custom="true"
+        onclick="openCustomize('hw3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><!-- /prerender:bs-grid --></div>
     </section>
 
     <div class="appetite-menu-section">
     <section class="appetite-menu-intro" aria-labelledby="full-menu-title">
         <div class="fi"><p class="appetite-section-label" data-ar="كل المزاجات هنا" data-en="SOMETHING FOR EVERY CRAVING">كل المزاجات هنا</p><h2 id="full-menu-title" data-ar="اختار. ظبّط. استمتع." data-en="PICK. CUSTOMIZE. ENJOY.">اختار. ظبّط. استمتع.</h2></div>
-        <p class="appetite-menu-summary fi" id="appetite-menu-summary"></p>
+        <p class="appetite-menu-summary fi" id="appetite-menu-summary"><!-- prerender:appetite-menu-summary -->16 أقسام · 80 صنف. اختار القسم وابدأ بأكلك المفضل.<!-- /prerender:appetite-menu-summary --></p>
     </section>
 
     <!-- MENU NAV -->
@@ -2224,16 +2358,1931 @@
         <div class="cat-bar" id="cat-bar">
             <details class="cat-menu" id="cat-menu">
                 <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-ar="الأقسام" data-en="Categories">الأقسام</span></summary>
-                <div class="cat-menu-panel" id="cat-menu-list"></div>
+                <div class="cat-menu-panel" id="cat-menu-list"><!-- prerender:cat-menu-list --><button type="button" data-cat="chicken">فرايد تشيكن<span class="appetite-tab-count">2</span></button><button type="button" data-cat="wings">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button type="button" data-cat="tenders">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="burgers">برجر<span class="appetite-tab-count">3</span></button><button type="button" data-cat="sandwiches">ساندوتشات<span class="appetite-tab-count">8</span></button><button type="button" data-cat="loaded">لودد فرايز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="wawshi">حواوشي<span class="appetite-tab-count">5</span></button><button type="button" data-cat="main">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button type="button" data-cat="fatta">فتة<span class="appetite-tab-count">3</span></button><button type="button" data-cat="quesadilla">كاساديا<span class="appetite-tab-count">2</span></button><button type="button" data-cat="pasta">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button type="button" data-cat="pasta-red">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button type="button" data-cat="mac">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button type="button" data-cat="sides">الإضافات<span class="appetite-tab-count">18</span></button><button type="button" data-cat="fries">بطاطس<span class="appetite-tab-count">4</span></button><button type="button" data-cat="soups">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><!-- /prerender:cat-menu-list --></div>
             </details>
             <button class="cat-nudge" type="button" data-step="-1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
-            <div class="menu-tabs" id="menu-tabs"></div>
+            <div class="menu-tabs" id="menu-tabs"><!-- prerender:menu-tabs --><button class="mtab" id="tab-chicken" onclick="jumpToSection('chicken')">فرايد تشيكن<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-wings" onclick="jumpToSection('wings')">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button class="mtab" id="tab-tenders" onclick="jumpToSection('tenders')">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-burgers" onclick="jumpToSection('burgers')">برجر<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-sandwiches" onclick="jumpToSection('sandwiches')">ساندوتشات<span class="appetite-tab-count">8</span></button><button class="mtab" id="tab-loaded" onclick="jumpToSection('loaded')">لودد فرايز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-wawshi" onclick="jumpToSection('wawshi')">حواوشي<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-main" onclick="jumpToSection('main')">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button class="mtab" id="tab-fatta" onclick="jumpToSection('fatta')">فتة<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-quesadilla" onclick="jumpToSection('quesadilla')">كاساديا<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-pasta" onclick="jumpToSection('pasta')">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-pasta-red" onclick="jumpToSection('pasta-red')">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-mac" onclick="jumpToSection('mac')">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-sides" onclick="jumpToSection('sides')">الإضافات<span class="appetite-tab-count">18</span></button><button class="mtab" id="tab-fries" onclick="jumpToSection('fries')">بطاطس<span class="appetite-tab-count">4</span></button><button class="mtab" id="tab-soups" onclick="jumpToSection('soups')">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><!-- /prerender:menu-tabs --></div>
             <button class="cat-nudge" type="button" data-step="1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
         </div>
     </div>
 
-    <!-- MENU CATEGORIES -->
-    <div id="menu-body"></div>
+    <!-- MENU CATEGORIES: the text between the prerender markers is written by scripts/prerender-menu.mjs (Arabic), so
+         crawlers can read the menu; the page JS re-renders it on load. -->
+    <div id="menu-body"><!-- prerender:menu-body --><div class="cat-block" id="sec-chicken">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">01</span>
+    <div>
+      <h2 class="cat-name">فرايد تشيكن</h2>
+      <div class="cat-sub">ساندوتشات فراخ كريسبي · 2 صنف</div>
+    </div>
+  </div>
+  <div class="card-grid" id="grid-chicken"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fc1.webp" alt="فرايد تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فرايد تشيكن ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fc1" data-has-custom="true"
+        onclick="openCustomize('fc1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fc2.webp" alt="فرايد تشيكن تشيز ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فرايد تشيكن تشيز ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل · صوص شيدر</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fc2" data-has-custom="true"
+        onclick="openCustomize('fc2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-wings">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">02</span>
+    <div>
+      <h2 class="cat-name">تشيكن ونجز</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-wings"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/w1.webp" alt="باربكيو فرايد تشيكن ونجز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍖</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">باربكيو فرايد تشيكن ونجز</h3>
+    <div class="icard-desc">6 قطع · اختار لحد 2 صوص مجاناً</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-w1" data-has-custom="true"
+        onclick="openCustomize('w1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/w2.webp" alt="بافلو فرايد تشيكن ونجز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍖</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">بافلو فرايد تشيكن ونجز</h3>
+    <div class="icard-desc">6 قطع · اختار لحد 2 صوص مجاناً</div>
+    <div class="icard-tags">
+      
+      <span class="itag itag-r">🌶️ حار</span>
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-w2" data-has-custom="true"
+        onclick="openCustomize('w2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/w3.webp" alt="ديناميت فرايد تشيكن ونجز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍖</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ديناميت فرايد تشيكن ونجز</h3>
+    <div class="icard-desc">6 قطع · اختار لحد 2 صوص مجاناً</div>
+    <div class="icard-tags">
+      
+      <span class="itag itag-r">🌶️ حار</span>
+      <span class="itag itag-g">🆕 جديد</span>
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-w3" data-has-custom="true"
+        onclick="openCustomize('w3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/w4.webp" alt="كريسبي تشيكن ونجز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍖</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كريسبي تشيكن ونجز</h3>
+    <div class="icard-desc">6 قطع · اختار لحد 2 صوص مجاناً</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-w4" data-has-custom="true"
+        onclick="openCustomize('w4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-tenders">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">03</span>
+    <div>
+      <h2 class="cat-name">تشيكن تندرز</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-tenders"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/t1.webp" alt="3 قطع تشيكن تندرز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">3 قطع تشيكن تندرز</h3>
+    <div class="icard-desc">مع فرايز</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-t1" data-has-custom="true"
+        onclick="openCustomize('t1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/t2.webp" alt="4 قطع تشيكن تندرز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">4 قطع تشيكن تندرز</h3>
+    <div class="icard-desc">مع فرايز</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-t2" data-has-custom="true"
+        onclick="openCustomize('t2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-burgers">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">04</span>
+    <div>
+      <h2 class="cat-name">برجر</h2>
+      <div class="cat-sub">برجر · 3 صنف</div>
+    </div>
+  </div>
+  <div class="card-grid" id="grid-burgers"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/b1.webp" alt="أولد سكول برجر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍔</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">أولد سكول برجر</h3>
+    <div class="icard-desc">برجر · خس · طماطم · بصل · كاتشب · مايونيز</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-b1" data-has-custom="true"
+        onclick="openCustomize('b1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/b2.webp" alt="تكساس برجر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍔</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">تكساس برجر</h3>
+    <div class="icard-desc">برجر · خس · طماطم · بصل · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-b2" data-has-custom="true"
+        onclick="openCustomize('b2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/b3.webp" alt="باربكيو برجر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍔</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">باربكيو برجر</h3>
+    <div class="icard-desc">برجر · مشروم · بصل مكرمل · خس · صوص باربكيو</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">160 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-b3" data-has-custom="true"
+        onclick="openCustomize('b3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-sandwiches">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">05</span>
+    <div>
+      <h2 class="cat-name">ساندوتشات</h2>
+      <div class="cat-sub">سوري أو فرنساوي · 8 صنف</div>
+    </div>
+  </div>
+  <div class="card-grid" id="grid-sandwiches"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s1.webp" alt="جريلد تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">جريلد تشيكن ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ مشوية · أمريكان تشيز · خس · طماطم · مايونيز</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s1" data-has-custom="true"
+        onclick="openCustomize('s1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s2.webp" alt="كفتة ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كفتة ساندوتش</h3>
+    <div class="icard-desc">كفتة مشوية · طحينة · طماطم · بصل</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s2" data-has-custom="true"
+        onclick="openCustomize('s2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s3.webp" alt="شيش طاووق ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شيش طاووق ساندوتش</h3>
+    <div class="icard-desc">فراخ شيش · فلفل ألوان · بصل · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s3" data-has-custom="true"
+        onclick="openCustomize('s3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s4.webp" alt="كريسبي تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كريسبي تشيكن ساندوتش</h3>
+    <div class="icard-desc">فراخ كريسبي · خس · طماطم · صوص رانش</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s4" data-has-custom="true"
+        onclick="openCustomize('s4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s5.webp" alt="تشيكن فاهيتا ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">تشيكن فاهيتا ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ · بصل · فلفل ألوان · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s5" data-has-custom="true"
+        onclick="openCustomize('s5')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s8.webp" alt="فاهيتا لحم ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فاهيتا لحم ساندوتش</h3>
+    <div class="icard-desc">لحم جريلد متبل · بصل · فلفل ألوان · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">120 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s8" data-has-custom="true"
+        onclick="openCustomize('s8')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s6.webp" alt="تشيكن بانيه ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">تشيكن بانيه ساندوتش</h3>
+    <div class="icard-desc">صدور فراخ بانيه · خس · طماطم · مايونيز</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s6" data-has-custom="true"
+        onclick="openCustomize('s6')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/s7.webp" alt="هوت دوج مكسيكان" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥪</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">هوت دوج مكسيكان</h3>
+    <div class="icard-desc">هوت دوج · فلفل ألوان · بصل · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">85 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-s7" data-has-custom="true"
+        onclick="openCustomize('s7')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-loaded">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">06</span>
+    <div>
+      <h2 class="cat-name">لودد فرايز</h2>
+      <div class="cat-sub">صغير / كبير · 2 صنف</div>
+    </div>
+  </div>
+  <div class="card-grid" id="grid-loaded"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/lf1.webp" alt="لودد فرايز كريسبي تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">لودد فرايز كريسبي تشيكن</h3>
+    <div class="icard-desc">قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 صغير 110 / كبير 150 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-lf1" data-has-custom="true"
+        onclick="openCustomize('lf1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/lf2.webp" alt="لودد فرايز برجر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">لودد فرايز برجر</h3>
+    <div class="icard-desc">برجر · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 صغير 110 / كبير 150 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-lf2" data-has-custom="true"
+        onclick="openCustomize('lf2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-wawshi">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">07</span>
+    <div>
+      <h2 class="cat-name">حواوشي</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-wawshi"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw1.webp" alt="رغيف حواوشي بلدي وسط" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">رغيف حواوشي بلدي وسط</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-hw1" data-has-custom="false"
+        onclick="addToCart('hw1',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw2.webp" alt="رغيف حواوشي بلدي كبير" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">رغيف حواوشي بلدي كبير</h3>
+    <div class="icard-desc">طحينة · طرشي</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">90 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-hw2" data-has-custom="true"
+        onclick="openCustomize('hw2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw3.webp" alt="وجبة حواوشي بلدي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">وجبة حواوشي بلدي</h3>
+    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">110 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-hw3" data-has-custom="true"
+        onclick="openCustomize('hw3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw4.webp" alt="وجبة حواوشي منشوز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">وجبة حواوشي منشوز</h3>
+    <div class="icard-desc">رغيف حواوشي + رغيف وسط · فرايز · طحينة · طرشي · كاتشب</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-hw4" data-has-custom="true"
+        onclick="openCustomize('hw4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/hw5.webp" alt="وجبة حواوشي دبل" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫓</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">وجبة حواوشي دبل</h3>
+    <div class="icard-desc">2 رغيف كبير · فرايز كبير · 2 طحينة · كاتشب · 2 طرشي</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">200 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-hw5" data-has-custom="true"
+        onclick="openCustomize('hw5')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-main">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">08</span>
+    <div>
+      <h2 class="cat-name">وجبات رئيسية</h2>
+      <div class="cat-sub">كل وجبة معاها اتنين من: أرز بسمتي · أرز أبيض · فرايز · خضار سوتيه · بطاطس بوريه، أو باستا وايت أو ريد صوص · 10 صنف</div>
+    </div>
+  </div>
+  <div class="card-grid" id="grid-main"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m1.webp" alt="وجبة جريلد تشيكن دايت" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">وجبة جريلد تشيكن دايت</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 وسط 160 / كبير 200 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">160 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m1" data-has-custom="true"
+        onclick="openCustomize('m1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m2.webp" alt="جريلد تشيكن مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">جريلد تشيكن مشروم</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 وسط 160 / كبير 200 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">160 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m2" data-has-custom="true"
+        onclick="openCustomize('m2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m3.webp" alt="جريلد تشيكن ليمون صوص" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">جريلد تشيكن ليمون صوص</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 وسط 160 / كبير 200 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">160 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m3" data-has-custom="true"
+        onclick="openCustomize('m3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m4.webp" alt="تشيكن بانيه وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">تشيكن بانيه وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    <div class="icard-pnote">📏 وسط 160 / كبير 200 ج.م</div>
+    <div class="icard-footer">
+      <div class="icard-price">160 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m4" data-has-custom="true"
+        onclick="openCustomize('m4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m5.webp" alt="كريسبي تشيكن وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كريسبي تشيكن وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">200 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m5" data-has-custom="true"
+        onclick="openCustomize('m5')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m6.webp" alt="فاهيتا فراخ وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فاهيتا فراخ وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">200 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m6" data-has-custom="true"
+        onclick="openCustomize('m6')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m7.webp" alt="شيش طاووق وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شيش طاووق وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">200 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m7" data-has-custom="true"
+        onclick="openCustomize('m7')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m8.webp" alt="كفتة مشوية وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كفتة مشوية وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">210 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m8" data-has-custom="true"
+        onclick="openCustomize('m8')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m10.webp" alt="فاهيتا لحم وجبة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فاهيتا لحم وجبة</h3>
+    <div class="icard-desc">اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">230 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m10" data-has-custom="true"
+        onclick="openCustomize('m10')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/m9.webp" alt="ميكس جريل" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍽️</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ميكس جريل</h3>
+    <div class="icard-desc">صدور جريلد تشيكن + كفتة مشوية + شيش طاووق · اتنين سايد من اختيارك أو باستا</div>
+    <div class="icard-tags">
+      
+      
+      <span class="itag itag-g">🆕 جديد</span>
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">240 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-m9" data-has-custom="true"
+        onclick="openCustomize('m9')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-fatta">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">09</span>
+    <div>
+      <h2 class="cat-name">فتة</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-fatta"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/ft1.webp" alt="فتة فراخ جريلد" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍚</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فتة فراخ جريلد</h3>
+    <div class="icard-desc">صدور فراخ مشوية بالتوابل اللبنانية · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص رانش</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ft1" data-has-custom="true"
+        onclick="openCustomize('ft1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/ft2.webp" alt="فتة فراخ كريسبي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍚</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فتة فراخ كريسبي</h3>
+    <div class="icard-desc">فراخ كريسبي · أرز بسمتي · عيش فتة · صوص رانش</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ft2" data-has-custom="true"
+        onclick="openCustomize('ft2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/ft3.webp" alt="فتة لحم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍚</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فتة لحم</h3>
+    <div class="icard-desc">لحم جريلد متبل · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص تكساس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">180 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ft3" data-has-custom="true"
+        onclick="openCustomize('ft3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-quesadilla">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">10</span>
+    <div>
+      <h2 class="cat-name">كاساديا</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-quesadilla"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/q1.webp" alt="كاساديا فراخ" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫔</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كاساديا فراخ</h3>
+    <div class="icard-desc">صدور فراخ · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-q1" data-has-custom="true"
+        onclick="openCustomize('q1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/q2.webp" alt="كاساديا لحم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🫔</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كاساديا لحم</h3>
+    <div class="icard-desc">لحم جريلد متبل · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">170 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-q2" data-has-custom="true"
+        onclick="openCustomize('q2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-pasta">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">11</span>
+    <div>
+      <h2 class="cat-name">باستا وايت صوص</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-pasta"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa1.webp" alt="باستا وايت صوص سادة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">باستا وايت صوص سادة</h3>
+    <div class="icard-desc">مكرونة بنّا · وايت صوص</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">80 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa1" data-has-custom="true"
+        onclick="openCustomize('pa1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa2.webp" alt="الفريدو تشيكن باستا" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">الفريدو تشيكن باستا</h3>
+    <div class="icard-desc">مكرونة بنّا · صدور فراخ · مشروم · وايت صوص</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa2" data-has-custom="true"
+        onclick="openCustomize('pa2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa3.webp" alt="كريسبي تشيكن باستا" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كريسبي تشيكن باستا</h3>
+    <div class="icard-desc">مكرونة بنّا · فراخ كريسبي · وايت صوص بالتوابل المكسيكية</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa3" data-has-custom="true"
+        onclick="openCustomize('pa3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa4.webp" alt="نجريسكو جريلد تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">نجريسكو جريلد تشيكن</h3>
+    <div class="icard-desc">مكرونة بنّا · فراخ جريلد · وايت صوص · موتزاريلا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa4" data-has-custom="true"
+        onclick="openCustomize('pa4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa5.webp" alt="نجريسكو كريسبي تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">نجريسكو كريسبي تشيكن</h3>
+    <div class="icard-desc">مكرونة بنّا · فراخ كريسبي · وايت صوص · موتزاريلا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa5" data-has-custom="true"
+        onclick="openCustomize('pa5')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-pasta-red">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">12</span>
+    <div>
+      <h2 class="cat-name">باستا ريد صوص</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-pasta-red"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa6.webp" alt="أرابياتا" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">أرابياتا</h3>
+    <div class="icard-desc">مكرونة بنّا · فلفل ألوان · زيتون · ريد صوص</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">80 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa6" data-has-custom="true"
+        onclick="openCustomize('pa6')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pa7.webp" alt="بولونيز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍝</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">بولونيز</h3>
+    <div class="icard-desc">سباجيتي · لحمة مفرومة · ريد صوص</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pa7" data-has-custom="false"
+        onclick="addToCart('pa7',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-mac">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">13</span>
+    <div>
+      <h2 class="cat-name">ماك أند تشيز</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-mac"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/mc1.webp" alt="ماك أند تشيز سادة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧀</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ماك أند تشيز سادة</h3>
+    <div class="icard-desc">مكرونة إلبو · وايت صوص · صوص شيدر</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">100 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-mc1" data-has-custom="true"
+        onclick="openCustomize('mc1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/mc2.webp" alt="ماك أند تشيز كريسبي تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧀</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ماك أند تشيز كريسبي تشيكن</h3>
+    <div class="icard-desc">مكرونة إلبو · فراخ كريسبي · وايت صوص · صوص شيدر</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-mc2" data-has-custom="true"
+        onclick="openCustomize('mc2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/mc3.webp" alt="ماك أند تشيز جريلد تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧀</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ماك أند تشيز جريلد تشيكن</h3>
+    <div class="icard-desc">مكرونة إلبو · فراخ جريلد · وايت صوص · صوص شيدر</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-mc3" data-has-custom="true"
+        onclick="openCustomize('mc3')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/mc4.webp" alt="ماك أند تشيز بيبروني" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧀</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ماك أند تشيز بيبروني</h3>
+    <div class="icard-desc">مكرونة إلبو · بيبروني · وايت صوص · صوص شيدر · موتزاريلا</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-mc4" data-has-custom="true"
+        onclick="openCustomize('mc4')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/mc5.webp" alt="ماك أند تشيز ميكس" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧀</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ماك أند تشيز ميكس</h3>
+    <div class="icard-desc">مكرونة إلبو · بيبروني · كريسبي تشيكن · وايت صوص · صوص شيدر · موتزاريلا</div>
+    <div class="icard-tags">
+      <span class="itag itag-y">الأكثر طلباً</span>
+      
+      <span class="itag itag-g">🆕 جديد</span>
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">170 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-mc5" data-has-custom="true"
+        onclick="openCustomize('mc5')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-sides">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">14</span>
+    <div>
+      <h2 class="cat-name">الإضافات</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-sides"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/chi.webp" alt="تشيكن" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">تشيكن</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">تشيكن جريلد</span><span class="spill">تشيكن كريسبي</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">40 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-chi" data-has-custom="true"
+        onclick="openCustomize('chi')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/meat.webp" alt="لحم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">لحم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">60 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-meat" data-has-custom="false"
+        onclick="addToCart('meat',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/rz1.webp" alt="أرز بسمتي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">أرز بسمتي</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-rz1" data-has-custom="false"
+        onclick="addToCart('rz1',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/msh.webp" alt="مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">مشروم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">25 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-msh" data-has-custom="false"
+        onclick="addToCart('msh',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/pep.webp" alt="بيبروني" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">بيبروني</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">20 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-pep" data-has-custom="false"
+        onclick="addToCart('pep',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/moz.webp" alt="موتزاريلا" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">موتزاريلا</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">20 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-moz" data-has-custom="false"
+        onclick="addToCart('moz',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/jal.webp" alt="هالبينو" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">هالبينو</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-jal" data-has-custom="false"
+        onclick="addToCart('jal',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/che.webp" alt="صوص شيدر أو أمريكان تشيز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص شيدر أو أمريكان تشيز</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">صوص شيدر</span><span class="spill">أمريكان تشيز</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-che" data-has-custom="true"
+        onclick="openCustomize('che')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/ran.webp" alt="صوص رانش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص رانش</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ran" data-has-custom="false"
+        onclick="addToCart('ran',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/tex.webp" alt="صوص تكساس" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص تكساس</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-tex" data-has-custom="false"
+        onclick="addToCart('tex',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/bbq.webp" alt="صوص باربكيو" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص باربكيو</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-bbq" data-has-custom="false"
+        onclick="addToCart('bbq',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/swt.webp" alt="صوص سويت شيلي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص سويت شيلي</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-swt" data-has-custom="false"
+        onclick="addToCart('swt',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/buf.webp" alt="صوص بافلو" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص بافلو</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-buf" data-has-custom="false"
+        onclick="addToCart('buf',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/gar.webp" alt="صوص جارلك مايو" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص جارلك مايو</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-gar" data-has-custom="false"
+        onclick="addToCart('gar',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/tah.webp" alt="طحينة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">طحينة</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-tah" data-has-custom="false"
+        onclick="addToCart('tah',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/may.webp" alt="مايونيز" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">مايونيز</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">10 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-may" data-has-custom="false"
+        onclick="addToCart('may',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/ket.webp" alt="كاتشب" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">كاتشب</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">10 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ket" data-has-custom="false"
+        onclick="addToCart('ket',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/trk.webp" alt="طرشي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">طرشي</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">5 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-trk" data-has-custom="false"
+        onclick="addToCart('trk',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-fries">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">15</span>
+    <div>
+      <h2 class="cat-name">بطاطس</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-fries"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr1.webp" alt="ساندوتش بطاطس تكساس / رانش / باربكيو" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ساندوتش بطاطس تكساس / رانش / باربكيو</h3>
+    <div class="icard-desc">سوري أو فرنساوي</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    <div class="icard-sauce-row"><span class="spill">صوص تكساس</span><span class="spill">صوص رانش</span><span class="spill">صوص باربكيو</span></div>
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr1" data-has-custom="true"
+        onclick="openCustomize('fr1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr2.webp" alt="ساندوتش بطاطس صوص شيدر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ساندوتش بطاطس صوص شيدر</h3>
+    <div class="icard-desc">سوري أو فرنساوي</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr2" data-has-custom="true"
+        onclick="openCustomize('fr2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr3.webp" alt="علبة بطاطس صغيرة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">علبة بطاطس صغيرة</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">30 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr3" data-has-custom="false"
+        onclick="addToCart('fr3',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr4.webp" alt="علبة بطاطس كبيرة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">علبة بطاطس كبيرة</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">40 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr4" data-has-custom="false"
+        onclick="addToCart('fr4',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-soups">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">16</span>
+    <div>
+      <h2 class="cat-name">شوربة وخضار سوتيه</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-soups"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so1.webp" alt="شوربة كريمة فراخ" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شوربة كريمة فراخ</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">60 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so1" data-has-custom="false"
+        onclick="addToCart('so1',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so2.webp" alt="شوربة كريمة مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شوربة كريمة مشروم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">60 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so2" data-has-custom="false"
+        onclick="addToCart('so2',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so3.webp" alt="خضار سوتيه" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">خضار سوتيه</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so3" data-has-custom="false"
+        onclick="addToCart('so3',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so4.webp" alt="خضار سوتيه مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">خضار سوتيه مشروم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">70 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so4" data-has-custom="false"
+        onclick="addToCart('so4',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so5.webp" alt="بطاطس بوريه" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">بطاطس بوريه</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so5" data-has-custom="false"
+        onclick="addToCart('so5',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><!-- /prerender:menu-body --></div>
+    <script>
+        // Which categories start open: the first one, and the one named in the address (#sec-…). Runs here for the
+        // static menu, and again after renderMenu(). Phones only show open categories (appetite.css).
+        function applyInitialCategoryState() {
+            document.querySelectorAll('#menu-body .cat-block').forEach((block, index) => {
+                block.classList.toggle('is-open', index === 0 || '#' + block.id === location.hash);
+            });
+        }
+        applyInitialCategoryState();
+    </script>
     <button type="button" class="cat-all" id="cat-all" data-ar="افتح كل الأقسام" data-en="Open all categories">افتح كل الأقسام</button>
     </div>
 
@@ -2274,6 +4323,24 @@
             <button type="button" class="appetite-guide-basket" onclick="openCart()"><span data-ar="افتح سلتي" data-en="OPEN MY BASKET">افتح سلتي</span><span class="go-arrow" aria-hidden="true"></span></button>
         </div>
     </section>
+
+    <!-- FAQ: the FAQPage JSON-LD in <head> repeats these exact questions and answers. Change both together. -->
+    <section class="appetite-faq" id="faq" aria-labelledby="faq-title">
+        <div class="appetite-faq-intro fi">
+            <p class="appetite-section-label" data-ar="أسئلة بتتسأل كتير" data-en="GOOD TO KNOW">أسئلة بتتسأل كتير</p>
+            <h2 id="faq-title" data-ar="عندك سؤال؟<br><span>دي الإجابة.</span>" data-en="GOT A QUESTION?<br><span>HERE'S THE ANSWER.</span>">عندك سؤال؟<br><span>دي الإجابة.</span></h2>
+        </div>
+        <div class="appetite-faq-list fi">
+            <details class="appetite-faq-item"><summary data-ar="منشوز فين؟" data-en="Where is MENSHOS?">منشوز فين؟</summary><p data-ar="منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة." data-en="MENSHOS is a fried chicken and burger spot inside El Said Club (Shooting Club) in Dokki, Cairo.">منشوز مطعم فرايد تشيكن وبرجر جوه نادي الصيد في الدقي، القاهرة.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="إيه اللي في منيو منشوز؟" data-en="What&#x27;s on the MENSHOS menu?">إيه اللي في منيو منشوز؟</summary><p data-ar="فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع." data-en="Crispy fried chicken, wings, tenders, burgers, loaded fries, hawawshi, mac &amp; cheese, pasta, quesadillas and fatteh. The full menu and prices are on this website.">فرايد تشيكن كريسبي، وينجز، تندرز، برجر، لودد فرايز، حواوشي، ماك أند تشيز، باستا، كاساديا وفتة. والمنيو كامل بالأسعار هنا على الموقع.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="عندكم ماك أند تشيز وحواوشي في الدقي؟" data-en="Do you have mac &amp; cheese and hawawshi in Dokki?">عندكم ماك أند تشيز وحواوشي في الدقي؟</summary><p data-ar="أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي." data-en="Yes. MENSHOS, inside El Said Club in Dokki, serves five kinds of mac &amp; cheese (plain, crispy chicken, grilled chicken, pepperoni, and a pepperoni-and-crispy-chicken mix), plus medium and large baladi hawawshi and hawawshi meals.">أيوه. في منشوز جوه نادي الصيد بالدقي عندنا ٥ أنواع ماك أند تشيز (سادة، كريسبي تشيكن، جريلد تشيكن، بيبروني وميكس)، وحواوشي بلدي وسط وكبير ووجبات حواوشي.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="مش عضو في نادي الصيد، ينفع آكل من منشوز؟" data-en="Can I order from MENSHOS if I&#x27;m not a club member?">مش عضو في نادي الصيد، ينفع آكل من منشوز؟</summary><p data-ar="أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي." data-en="Yes. Order on the website, choose &quot;Pick up&quot;, then &quot;Choose a gate&quot;, and we bring your food out to the gate. To eat with us inside, buy a club entry ticket.">أيوه. اطلب من الموقع، واختار «استلام» وبعدها «حدد البوابة»، وإحنا نطلّعلك الأكل على البوابة. ولو حابب تاكل عندنا جوه، اشتري تذكرة دخول للنادي.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="منشوز بيفتح إمتى؟" data-en="What are your opening hours?">منشوز بيفتح إمتى؟</summary><p data-ar="كل يوم من ٢ الضهر لحد ١ بالليل." data-en="Every day, 2 pm to 1 am.">كل يوم من ٢ الضهر لحد ١ بالليل.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="أطلب إزاي؟" data-en="How do I order?">أطلب إزاي؟</summary><p data-ar="اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651." data-en="Pick your food, make it yours and add it to your basket. Choose pick-up or delivery, fill in your details, pay, and send the order on WhatsApp from your basket. To order by phone, call 01147324430 or 01117467651.">اختار أكلك وظبّطه على ذوقك وضيفه للسلة. اختار الاستلام أو التوصيل، كمّل بياناتك وادفع، وابعت الطلب على واتساب من السلة. وللطلب بالتليفون، اتصل على 01147324430 أو 01117467651.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="بتوصّلوا؟" data-en="Do you deliver?">بتوصّلوا؟</summary><p data-ar="أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل." data-en="Yes. We deliver to your spot inside El Said Club, and outside the club only to the area around it for now. For delivery outside the club, call 01147324430 first to agree the details.">أيوه. بنوصّل لحد مكانك جوه نادي الصيد، وبرا النادي حوالينه بس دلوقتي. للتوصيل برا النادي، اتصل الأول على 01147324430 عشان نتفق على التفاصيل.</p></details>
+            <details class="appetite-faq-item"><summary data-ar="أدفع إزاي؟" data-en="How do I pay?">أدفع إزاي؟</summary><p data-ar="طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع." data-en="Website orders are paid by Instapay or Telda. Transfer, take a screenshot, and send it with your WhatsApp order. We prepare your order after the cashier confirms payment.">طلبات الموقع بتتدفع بإنستاباي أو تيلدا. حوّل، خد صورة للتحويل، وابعتها مع طلبك على واتساب. بنجهّز طلبك بعد ما الكاشير يأكد الدفع.</p></details>
+        </div>
+    </section>
     </main>
 
     <!-- FOOTER -->
@@ -2283,7 +4350,7 @@
         <div class="appetite-footer-grid">
             <div class="appetite-footer-intro"><p data-local-direction data-ar="قرمشة. صوصات.<br><span>مليان.</span>" data-en="CRISPY. SAUCY.<br><span>LOADED.</span>">قرمشة. صوصات.<br><span>مليان.</span></p><p class="appetite-footer-address" data-ar="نادي الصيد · الدقي · القاهرة" data-en="El Said Club · Dokki · Cairo">نادي الصيد · الدقي · القاهرة</p></div>
             <div><h2 data-ar="على مزاجك" data-en="THE MENU">على مزاجك</h2><ul><li><a href="#sec-chicken" data-ar="فرايد تشيكن" data-en="Fried chicken">فرايد تشيكن</a></li><li><a href="#sec-burgers" data-ar="برجر" data-en="Burgers">برجر</a></li><li><a href="#sec-loaded" data-ar="لودد فرايز" data-en="Loaded fries">لودد فرايز</a></li><li><a href="#sec-wawshi" data-ar="حواوشي" data-en="Hawawshi">حواوشي</a></li><li><a href="#sec-mac" data-ar="ماك أند تشيز" data-en="Mac &amp; cheese">ماك أند تشيز</a></li></ul></div>
-            <div><h2 data-ar="تعالى نتقابل" data-en="FIND US">تعالى نتقابل</h2><ul><li><a href="#about" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</a></li><li><a href="#pickup" data-ar="الاستلام والتوصيل" data-en="Pickup &amp; delivery">الاستلام والتوصيل</a></li><li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer"><span data-ar="موقعنا على الخريطة" data-en="Find us on the map">موقعنا على الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="قولنا رأيك" data-en="Leave a review">قولنا رأيك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
+            <div><h2 data-ar="تعالى نتقابل" data-en="FIND US">تعالى نتقابل</h2><ul><li><a href="#about" data-ar="عن منشوز" data-en="About MENSHOS">عن منشوز</a></li><li><a href="#pickup" data-ar="الاستلام والتوصيل" data-en="Pickup &amp; delivery">الاستلام والتوصيل</a></li><li><a href="#faq" data-ar="أسئلة بتتسأل كتير" data-en="Questions &amp; answers">أسئلة بتتسأل كتير</a></li><li><a href="https://maps.app.goo.gl/j122k7spFEcd5P3Z8" target="_blank" rel="noopener noreferrer"><span data-ar="موقعنا على الخريطة" data-en="Find us on the map">موقعنا على الخريطة</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.google.com/maps/place/MENSHOS/@30.0445687,31.2027068,17z/data=!4m8!3m7!1s0x1458419aaee2d865:0x3dfa299e912fc6c!8m2!3d30.0445687!4d31.2027068!9m1!1b1!16s%2Fg%2F11n9r_2wwk?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="قولنا رأيك" data-en="Leave a review">قولنا رأيك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
             <div><h2 data-ar="خلّينا على تواصل" data-en="SAY HELLO">خلّينا على تواصل</h2><ul class="appetite-footer-contact"><li><a href="tel:01147324430" dir="ltr">01147324430</a></li><li><a href="tel:01117467651" dir="ltr">01117467651</a></li><li><a href="https://www.instagram.com/menshoss?igsh=MWpibzdyajBzcW9mMg%3D%3D" target="_blank" rel="noopener noreferrer"><span data-ar="إنستجرام" data-en="Instagram">إنستجرام</span><span class="go-arrow" aria-hidden="true"></span></a></li><li><a href="https://www.tiktok.com/@menshos_?_r=1&amp;_t=ZS-94f9nc9ZtNl" target="_blank" rel="noopener noreferrer"><span data-ar="تيك توك" data-en="TikTok">تيك توك</span><span class="go-arrow" aria-hidden="true"></span></a></li></ul></div>
         </div>
         <div class="appetite-footer-bottom"><span data-ar="© MENSHOS · منشوز. كل الحقوق محفوظة." data-en="© MENSHOS. All rights reserved.">© MENSHOS · منشوز. كل الحقوق محفوظة.</span></div>
@@ -2504,6 +4571,9 @@
         const CHEESE_LINE_NAME = { ar: `${sauceName('cheddar').ar} أو ${AMERICAN_CHEESE.ar}`, en: `${sauceName('cheddar').en} or ${AMERICAN_CHEESE.en}` };
         const FRIES_SANDWICH_SAUCES = ['texas', 'ranch', 'bbq'];
 
+        // Changed MENU, SAUCES, EXTRAS, BS_IDS, getFoodImage or the renderBS/renderMenu templates? Run
+        // `node scripts/prerender-menu.mjs` to refresh the static menu in this file. Netlify runs it with --check and
+        // stops the deploy if the static menu is stale.
         const MENU = [
             {
                 id: 'chicken', icon: '🍗',
@@ -3474,6 +5544,7 @@
             return RENEWED_FOOD_IDS.has(id) ? `images/renewal/${id}.webp` : `images/${id}.jpg`;
         }
 
+        // The static copy of what these two render lives in this file; see scripts/prerender-menu.mjs.
         function renderBS() {
             const bsItems = [];
             for (const cat of MENU) for (const it of cat.items) if (BS_IDS.includes(it.id)) bsItems.push(it);
@@ -3909,9 +5980,7 @@
             block.classList.toggle('is-open', open);
             syncCategoryToggles();
         }
-        document.querySelectorAll('#menu-body .cat-block').forEach((block, index) => {
-            block.classList.toggle('is-open', index === 0 || '#' + block.id === location.hash);
-        });
+        applyInitialCategoryState();
         syncCategoryToggles();
         phoneMenu.addEventListener('change', syncCategoryToggles);
         document.getElementById('menu-body').addEventListener('click', event => {
