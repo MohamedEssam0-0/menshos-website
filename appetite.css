@@ -32,8 +32,12 @@ header .cart-btn:hover{background:#ffe04a}
    left below the dish centre), so the photo stays on top but never covers the text. */
 .appetite-stage{--food-base-width:41%;--food-depth-width:14%;--stage-height:380px;--food-centre-size:calc(var(--food-base-width) + var(--food-depth-width));height:var(--stage-height);margin-bottom:max(0px,calc(var(--food-centre-size) * .47 - var(--stage-height) * .45 + 14px));position:relative;isolation:isolate;touch-action:pan-y;user-select:none}
 .appetite-food{position:absolute;left:var(--orbit-x,50%);top:var(--orbit-y,55%);width:calc(var(--food-base-width) + var(--food-depth-width) * var(--depth,1));padding:0;border:0;background:transparent;transform:translate(-50%,-50%) rotate(var(--angle,-5deg));z-index:var(--layer,3);border-radius:26%;cursor:pointer;touch-action:pan-y;filter:brightness(var(--brightness,1)) drop-shadow(0 26px 18px #0009)}
-.appetite-food[data-slot="right"]{--orbit-x:83%;--orbit-y:37%;--depth:-.5;--angle:15deg;--layer:50;--brightness:.75}
-.appetite-food[data-slot="left"]{--orbit-x:17%;--orbit-y:37%;--depth:-.5;--angle:-11deg;--layer:50;--brightness:.75}
+/* First-paint positions, exactly where renderOrbit() (appetite-carousel.js) puts them, so nothing moves when it runs.
+   Slot names are the English sides; Arabic turns the orbit the other way, so the two side dishes swap places. */
+.appetite-food[data-slot="right"]{--orbit-x:82.9956%;--orbit-y:37%;--depth:-.5;--angle:15.4904deg;--layer:50;--brightness:.75}
+.appetite-food[data-slot="left"]{--orbit-x:17.0044%;--orbit-y:37%;--depth:-.5;--angle:-10.4904deg;--layer:50;--brightness:.75}
+html[dir="rtl"] .appetite-food[data-slot="right"]{--orbit-x:17.0044%;--angle:-10.4904deg}
+html[dir="rtl"] .appetite-food[data-slot="left"]{--orbit-x:82.9956%;--angle:15.4904deg}
 .appetite-food img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;pointer-events:none;transition:transform .28s ease}
 .appetite-food:active img{transform:scale(.97)}
 .appetite-stage.is-dragging .appetite-food{cursor:grabbing}
