@@ -1,0 +1,49 @@
+name: Deploy Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: menshos-pages-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out release
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Check menu and stage public files
+        shell: bash
+        run: |
+          node scripts/prerender-menu.mjs --check
+          mkdir -p "$RUNNER_TEMP/menshos-public"
+          # Keep this list to files that the public website serves.
+          git archive HEAD index.html appetite.css appetite-carousel.js apple-touch-icon.png favicon.png google03c9d4465be0d62a.html llms.txt robots.txt sitemap.xml images |
+            tar -x -C "$RUNNER_TEMP/menshos-public"
+
+      - name: Install Wrangler
+        run: npm install --prefix "$RUNNER_TEMP/menshos-wrangler" --ignore-scripts --no-audit --no-fund wrangler@4.173.1
+
+      - name: Publish latest main to Cloudflare
+        env:
+          CLOUDFLARE_ACCOUNT_ID: 2622da447d0f0ae7d4fd1ee30e8ebfef
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        shell: bash
+        run: |
+          latest_main="$(git ls-remote origin refs/heads/main | cut -f1)"
+          test -n "$latest_main"
+          if [[ "$latest_main" != "$GITHUB_SHA" ]]; then
+            echo "::notice::A newer main commit is available. This run did not deploy."
+            exit 0
+          fi
+          "$RUNNER_TEMP/menshos-wrangler/node_modules/.bin/wrangler" pages deploy "$RUNNER_TEMP/menshos-public" --project-name=menshos --branch=main --commit-hash="$GITHUB_SHA" --commit-message="Publish $GITHUB_SHA"
