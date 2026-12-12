@@ -17,9 +17,9 @@ MENSHOS is its own restaurant in Egypt. It is not part of MENSHO, the Japanese r
 
 ## Website
 
-- [MENSHOS website](https://menshos.netlify.app/): menu with prices, ordering, and answers to common questions (Arabic and English)
-- [Menu](https://menshos.netlify.app/#menu-start): all dishes and prices
-- [FAQ](https://menshos.netlify.app/#faq): location, hours, ordering, delivery and payment
+- [MENSHOS website](https://menshos.pages.dev/): menu with prices, ordering, and answers to common questions (Arabic and English)
+- [Menu](https://menshos.pages.dev/#menu-start): all dishes and prices
+- [FAQ](https://menshos.pages.dev/#faq): location, hours, ordering, delivery and payment
 
 ## Elsewhere
 
