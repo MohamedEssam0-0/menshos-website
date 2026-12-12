@@ -4,3 +4,16 @@
 [build]
   publish = "."
   command = "node scripts/prerender-menu.mjs --check"
+
+# Keep the original Search Console ownership file available during the move.
+[[redirects]]
+  from = "/google03c9d4465be0d62a.html"
+  to = "/google03c9d4465be0d62a.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://menshos.netlify.app/*"
+  to = "https://menshos.pages.dev/:splat"
+  status = 301
+  force = true
