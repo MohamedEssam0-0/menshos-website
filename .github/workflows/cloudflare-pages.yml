@@ -27,7 +27,7 @@ jobs:
           node scripts/prerender-menu.mjs --check
           mkdir -p "$RUNNER_TEMP/menshos-public"
           # Keep this list to files that the public website serves.
-          git archive HEAD index.html appetite.css appetite-carousel.js apple-touch-icon.png favicon.png google03c9d4465be0d62a.html llms.txt robots.txt sitemap.xml images |
+          git archive HEAD index.html appetite.css appetite-carousel.js apple-touch-icon.png favicon.png google03c9d4465be0d62a.html cfe867bef61e942e7c1e14bdf2af69e2.txt llms.txt robots.txt sitemap.xml images |
             tar -x -C "$RUNNER_TEMP/menshos-public"
 
       - name: Install Wrangler

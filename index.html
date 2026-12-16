@@ -1657,19 +1657,9 @@
             font-size: .72rem;
         }
 
-        /* The printed "this or that" cheese line: one row, two pick-one choices. */
-        .mod-opt-pair {
-            display: grid;
-            gap: .5rem;
-            padding: .6rem .9rem;
-            background: var(--card);
-            border: 1px solid var(--border);
-        }
-
-        .mod-opt-pair-head {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+        .mod-addons-note {
+            color: var(--gray);
+            font-size: .8rem;
         }
 
         /* sauce radio */
@@ -2312,19 +2302,19 @@
         </div>
         <div class="card-grid" id="bs-grid"><!-- prerender:bs-grid --><div class="icard fi">
   <div class="icard-img">
-    <img src="images/renewal/fc1.webp" alt="فرايد تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+    <img src="images/renewal/mc2.webp" alt="ماك أند تشيز كريسبي تشيكن" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍗</div>
+    <div class="icard-fallback" style="display:none">🧀</div>
   </div>
   <div class="icard-body">
-    <h3 class="icard-name">فرايد تشيكن ساندوتش</h3>
-    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل</div>
+    <h3 class="icard-name">ماك أند تشيز كريسبي تشيكن</h3>
+    <div class="icard-desc">مكرونة إلبو · فراخ كريسبي · وايت صوص · صوص شيدر</div>
     
-    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
     <div class="icard-footer">
-      <div class="icard-price">130 <small>ج.م</small></div>
-      <button class="icard-btn" id="bs-btn-fc1" data-has-custom="true"
-        onclick="openCustomize('fc1')">تخصيص + إضافة</button>
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-mc2" data-has-custom="false"
+        onclick="addToCart('mc2',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -2335,7 +2325,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">لودد فرايز كريسبي تشيكن</h3>
-    <div class="icard-desc">قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-desc">فرايز · قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
     <div class="icard-pnote">📏 صغير 110 / كبير 150 ج.م</div>
     
     <div class="icard-footer">
@@ -2346,13 +2336,47 @@
   </div>
 </div><div class="icard fi">
   <div class="icard-img">
+    <img src="images/renewal/ft2.webp" alt="فتة فراخ كريسبي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍚</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فتة فراخ كريسبي</h3>
+    <div class="icard-desc">فراخ كريسبي · أرز بسمتي · عيش فتة · صوص رانش</div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">140 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-ft2" data-has-custom="true"
+        onclick="openCustomize('ft2')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fc1.webp" alt="فرايد تشيكن ساندوتش" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍗</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فرايد تشيكن ساندوتش</h3>
+    <div class="icard-desc">مع فرايز · صدور فراخ كريسبي · خس · طماطم · بصل · صوص من اختيارك</div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">130 <small>ج.م</small></div>
+      <button class="icard-btn" id="bs-btn-fc1" data-has-custom="true"
+        onclick="openCustomize('fc1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
     <img src="images/renewal/hw3.webp" alt="وجبة حواوشي بلدي" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">🫓</div>
   </div>
   <div class="icard-body">
     <h3 class="icard-name">وجبة حواوشي بلدي</h3>
-    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب</div>
+    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة أو صوص من اختيارك · طرشي · كاتشب</div>
     
     
     <div class="icard-footer">
@@ -2375,10 +2399,10 @@
         <div class="cat-bar" id="cat-bar">
             <details class="cat-menu" id="cat-menu">
                 <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span data-ar="الأقسام" data-en="Categories">الأقسام</span></summary>
-                <div class="cat-menu-panel" id="cat-menu-list"><!-- prerender:cat-menu-list --><button type="button" data-cat="chicken">فرايد تشيكن<span class="appetite-tab-count">2</span></button><button type="button" data-cat="wings">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button type="button" data-cat="tenders">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="burgers">برجر<span class="appetite-tab-count">3</span></button><button type="button" data-cat="sandwiches">ساندوتشات<span class="appetite-tab-count">8</span></button><button type="button" data-cat="loaded">لودد فرايز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="wawshi">حواوشي<span class="appetite-tab-count">5</span></button><button type="button" data-cat="main">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button type="button" data-cat="fatta">فتة<span class="appetite-tab-count">3</span></button><button type="button" data-cat="quesadilla">كاساديا<span class="appetite-tab-count">2</span></button><button type="button" data-cat="pasta">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button type="button" data-cat="pasta-red">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button type="button" data-cat="mac">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button type="button" data-cat="sides">الإضافات<span class="appetite-tab-count">18</span></button><button type="button" data-cat="fries">بطاطس<span class="appetite-tab-count">4</span></button><button type="button" data-cat="soups">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><!-- /prerender:cat-menu-list --></div>
+                <div class="cat-menu-panel" id="cat-menu-list"><!-- prerender:cat-menu-list --><button type="button" data-cat="chicken">فرايد تشيكن<span class="appetite-tab-count">1</span></button><button type="button" data-cat="wings">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button type="button" data-cat="tenders">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="burgers">برجر<span class="appetite-tab-count">3</span></button><button type="button" data-cat="sandwiches">ساندوتشات<span class="appetite-tab-count">8</span></button><button type="button" data-cat="loaded">لودد فرايز<span class="appetite-tab-count">2</span></button><button type="button" data-cat="wawshi">حواوشي<span class="appetite-tab-count">5</span></button><button type="button" data-cat="main">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button type="button" data-cat="fatta">فتة<span class="appetite-tab-count">3</span></button><button type="button" data-cat="quesadilla">كاساديا<span class="appetite-tab-count">2</span></button><button type="button" data-cat="pasta">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button type="button" data-cat="pasta-red">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button type="button" data-cat="mac">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button type="button" data-cat="fries">بطاطس<span class="appetite-tab-count">3</span></button><button type="button" data-cat="soups">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><button type="button" data-cat="sides">الإضافات<span class="appetite-tab-count">20</span></button><!-- /prerender:cat-menu-list --></div>
             </details>
             <button class="cat-nudge" type="button" data-step="-1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button>
-            <div class="menu-tabs" id="menu-tabs"><!-- prerender:menu-tabs --><button class="mtab" id="tab-chicken" onclick="jumpToSection('chicken')">فرايد تشيكن<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-wings" onclick="jumpToSection('wings')">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button class="mtab" id="tab-tenders" onclick="jumpToSection('tenders')">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-burgers" onclick="jumpToSection('burgers')">برجر<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-sandwiches" onclick="jumpToSection('sandwiches')">ساندوتشات<span class="appetite-tab-count">8</span></button><button class="mtab" id="tab-loaded" onclick="jumpToSection('loaded')">لودد فرايز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-wawshi" onclick="jumpToSection('wawshi')">حواوشي<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-main" onclick="jumpToSection('main')">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button class="mtab" id="tab-fatta" onclick="jumpToSection('fatta')">فتة<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-quesadilla" onclick="jumpToSection('quesadilla')">كاساديا<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-pasta" onclick="jumpToSection('pasta')">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-pasta-red" onclick="jumpToSection('pasta-red')">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-mac" onclick="jumpToSection('mac')">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-sides" onclick="jumpToSection('sides')">الإضافات<span class="appetite-tab-count">18</span></button><button class="mtab" id="tab-fries" onclick="jumpToSection('fries')">بطاطس<span class="appetite-tab-count">4</span></button><button class="mtab" id="tab-soups" onclick="jumpToSection('soups')">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><!-- /prerender:menu-tabs --></div>
+            <div class="menu-tabs" id="menu-tabs"><!-- prerender:menu-tabs --><button class="mtab" id="tab-chicken" onclick="jumpToSection('chicken')">فرايد تشيكن<span class="appetite-tab-count">1</span></button><button class="mtab" id="tab-wings" onclick="jumpToSection('wings')">تشيكن ونجز<span class="appetite-tab-count">4</span></button><button class="mtab" id="tab-tenders" onclick="jumpToSection('tenders')">تشيكن تندرز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-burgers" onclick="jumpToSection('burgers')">برجر<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-sandwiches" onclick="jumpToSection('sandwiches')">ساندوتشات<span class="appetite-tab-count">8</span></button><button class="mtab" id="tab-loaded" onclick="jumpToSection('loaded')">لودد فرايز<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-wawshi" onclick="jumpToSection('wawshi')">حواوشي<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-main" onclick="jumpToSection('main')">وجبات رئيسية<span class="appetite-tab-count">10</span></button><button class="mtab" id="tab-fatta" onclick="jumpToSection('fatta')">فتة<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-quesadilla" onclick="jumpToSection('quesadilla')">كاساديا<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-pasta" onclick="jumpToSection('pasta')">باستا وايت صوص<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-pasta-red" onclick="jumpToSection('pasta-red')">باستا ريد صوص<span class="appetite-tab-count">2</span></button><button class="mtab" id="tab-mac" onclick="jumpToSection('mac')">ماك أند تشيز<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-fries" onclick="jumpToSection('fries')">بطاطس<span class="appetite-tab-count">3</span></button><button class="mtab" id="tab-soups" onclick="jumpToSection('soups')">شوربة وخضار سوتيه<span class="appetite-tab-count">5</span></button><button class="mtab" id="tab-sides" onclick="jumpToSection('sides')">الإضافات<span class="appetite-tab-count">20</span></button><!-- /prerender:menu-tabs --></div>
             <button class="cat-nudge" type="button" data-step="1" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button>
         </div>
     </div>
@@ -2390,7 +2414,7 @@
     <span class="appetite-category-number" aria-hidden="true">01</span>
     <div>
       <h2 class="cat-name">فرايد تشيكن</h2>
-      <div class="cat-sub">ساندوتشات فراخ كريسبي · 2 صنف</div>
+      <div class="cat-sub">ساندوتشات فراخ كريسبي · 1 صنف</div>
     </div>
   </div>
   <div class="card-grid" id="grid-chicken"><div class="icard fi">
@@ -2401,40 +2425,18 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">فرايد تشيكن ساندوتش</h3>
-    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل</div>
+    <div class="icard-desc">مع فرايز · صدور فراخ كريسبي · خس · طماطم · بصل · صوص من اختيارك</div>
     <div class="icard-tags">
       <span class="itag itag-y">الأكثر طلباً</span>
       
       
     </div>
-    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
     
     <div class="icard-footer">
       <div class="icard-price">130 <small>ج.م</small></div>
       <button class="icard-btn" id="btn-fc1" data-has-custom="true"
         onclick="openCustomize('fc1')">تخصيص + إضافة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/fc2.webp" alt="فرايد تشيكن تشيز ساندوتش" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍗</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">فرايد تشيكن تشيز ساندوتش</h3>
-    <div class="icard-desc">صدور فراخ كريسبي · خس · طماطم · بصل · صوص شيدر</div>
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">130 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-fc2" data-has-custom="true"
-        onclick="openCustomize('fc2')">تخصيص + إضافة</button>
     </div>
   </div>
 </div></div>
@@ -2551,13 +2553,13 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">3 قطع تشيكن تندرز</h3>
-    <div class="icard-desc">مع فرايز</div>
+    <div class="icard-desc">مع فرايز · صوص من اختيارك</div>
     <div class="icard-tags">
       
       
       
     </div>
-    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
     
     <div class="icard-footer">
       <div class="icard-price">100 <small>ج.م</small></div>
@@ -2573,13 +2575,13 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">4 قطع تشيكن تندرز</h3>
-    <div class="icard-desc">مع فرايز</div>
+    <div class="icard-desc">مع فرايز · صوص من اختيارك</div>
     <div class="icard-tags">
       
       
       
     </div>
-    <div class="icard-sauce-row"><span class="spill">صوص رانش</span><span class="spill">صوص تكساس</span><span class="spill">صوص باربكيو</span><span class="spill">صوص بافلو</span><span class="spill">صوص شيدر</span></div>
+    
     
     <div class="icard-footer">
       <div class="icard-price">130 <small>ج.م</small></div>
@@ -2679,7 +2681,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">جريلد تشيكن ساندوتش</h3>
-    <div class="icard-desc">صدور فراخ مشوية · أمريكان تشيز · خس · طماطم · مايونيز</div>
+    <div class="icard-desc">صدور فراخ مشوية · خس · طماطم · مايونيز</div>
     <div class="icard-tags">
       
       
@@ -2864,7 +2866,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">لودد فرايز كريسبي تشيكن</h3>
-    <div class="icard-desc">قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-desc">فرايز · قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك</div>
     <div class="icard-tags">
       <span class="itag itag-y">الأكثر طلباً</span>
       
@@ -2886,7 +2888,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">لودد فرايز برجر</h3>
-    <div class="icard-desc">برجر · خس · طماطم · بصل · 3 صوصات اختيارك</div>
+    <div class="icard-desc">فرايز · برجر · خس · طماطم · بصل · 3 صوصات اختيارك</div>
     <div class="icard-tags">
       
       
@@ -2939,7 +2941,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">رغيف حواوشي بلدي كبير</h3>
-    <div class="icard-desc">طحينة · طرشي</div>
+    <div class="icard-desc">طحينة أو صوص من اختيارك · طرشي</div>
     <div class="icard-tags">
       
       
@@ -2961,7 +2963,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">وجبة حواوشي بلدي</h3>
-    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب</div>
+    <div class="icard-desc">رغيف حواوشي · فرايز · طحينة أو صوص من اختيارك · طرشي · كاتشب</div>
     <div class="icard-tags">
       <span class="itag itag-y">الأكثر طلباً</span>
       
@@ -2983,7 +2985,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">وجبة حواوشي منشوز</h3>
-    <div class="icard-desc">رغيف حواوشي + رغيف وسط · فرايز · طحينة · طرشي · كاتشب</div>
+    <div class="icard-desc">رغيف حواوشي + رغيف وسط · فرايز · طحينة أو صوص من اختيارك · طرشي · كاتشب</div>
     <div class="icard-tags">
       <span class="itag itag-y">الأكثر طلباً</span>
       
@@ -3005,7 +3007,7 @@
   </div>
   <div class="icard-body">
     <h3 class="icard-name">وجبة حواوشي دبل</h3>
-    <div class="icard-desc">2 رغيف كبير · فرايز كبير · 2 طحينة · كاتشب · 2 طرشي</div>
+    <div class="icard-desc">2 رغيف كبير · فرايز كبير · 2 طحينة أو صوص من اختيارك · كاتشب · 2 طرشي</div>
     <div class="icard-tags">
       
       
@@ -3403,8 +3405,8 @@
     
     <div class="icard-footer">
       <div class="icard-price">80 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-pa1" data-has-custom="true"
-        onclick="openCustomize('pa1')">تخصيص + إضافة</button>
+      <button class="icard-btn" id="btn-pa1" data-has-custom="false"
+        onclick="addToCart('pa1',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3447,8 +3449,8 @@
     
     <div class="icard-footer">
       <div class="icard-price">130 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-pa3" data-has-custom="true"
-        onclick="openCustomize('pa3')">تخصيص + إضافة</button>
+      <button class="icard-btn" id="btn-pa3" data-has-custom="false"
+        onclick="addToCart('pa3',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3575,8 +3577,8 @@
     
     <div class="icard-footer">
       <div class="icard-price">100 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-mc1" data-has-custom="true"
-        onclick="openCustomize('mc1')">تخصيص + إضافة</button>
+      <button class="icard-btn" id="btn-mc1" data-has-custom="false"
+        onclick="addToCart('mc1',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3597,8 +3599,8 @@
     
     <div class="icard-footer">
       <div class="icard-price">140 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-mc2" data-has-custom="true"
-        onclick="openCustomize('mc2')">تخصيص + إضافة</button>
+      <button class="icard-btn" id="btn-mc2" data-has-custom="false"
+        onclick="addToCart('mc2',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3619,8 +3621,8 @@
     
     <div class="icard-footer">
       <div class="icard-price">140 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-mc3" data-has-custom="true"
-        onclick="openCustomize('mc3')">تخصيص + إضافة</button>
+      <button class="icard-btn" id="btn-mc3" data-has-custom="false"
+        onclick="addToCart('mc3',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3668,9 +3670,203 @@
     </div>
   </div>
 </div></div>
-</div><div class="cat-block" id="sec-sides">
+</div><div class="cat-block" id="sec-fries">
   <div class="cat-hdr fi">
     <span class="appetite-category-number" aria-hidden="true">14</span>
+    <div>
+      <h2 class="cat-name">بطاطس</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-fries"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr1.webp" alt="ساندوتش بطاطس" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">ساندوتش بطاطس</h3>
+    <div class="icard-desc">بطاطس · صوص من اختيارك · عيش سوري أو فرنساوي</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr1" data-has-custom="true"
+        onclick="openCustomize('fr1')">تخصيص + إضافة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr3.webp" alt="علبة بطاطس صغيرة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">علبة بطاطس صغيرة</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">30 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr3" data-has-custom="false"
+        onclick="addToCart('fr3',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr4.webp" alt="علبة بطاطس كبيرة" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🍟</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">علبة بطاطس كبيرة</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">40 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-fr4" data-has-custom="false"
+        onclick="addToCart('fr4',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-soups">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">15</span>
+    <div>
+      <h2 class="cat-name">شوربة وخضار سوتيه</h2>
+      
+    </div>
+  </div>
+  <div class="card-grid" id="grid-soups"><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so1.webp" alt="شوربة كريمة فراخ" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شوربة كريمة فراخ</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">60 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so1" data-has-custom="false"
+        onclick="addToCart('so1',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so2.webp" alt="شوربة كريمة مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">شوربة كريمة مشروم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">60 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so2" data-has-custom="false"
+        onclick="addToCart('so2',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so3.webp" alt="خضار سوتيه" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">خضار سوتيه</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so3" data-has-custom="false"
+        onclick="addToCart('so3',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so4.webp" alt="خضار سوتيه مشروم" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">خضار سوتيه مشروم</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">70 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so4" data-has-custom="false"
+        onclick="addToCart('so4',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/so5.webp" alt="بطاطس بوريه" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🥣</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">بطاطس بوريه</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">50 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-so5" data-has-custom="false"
+        onclick="addToCart('so5',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div></div>
+</div><div class="cat-block" id="sec-sides">
+  <div class="cat-hdr fi">
+    <span class="appetite-category-number" aria-hidden="true">16</span>
     <div>
       <h2 class="cat-name">الإضافات</h2>
       
@@ -3832,24 +4028,46 @@
   </div>
 </div><div class="icard fi">
   <div class="icard-img">
-    <img src="images/renewal/che.webp" alt="صوص شيدر أو أمريكان تشيز" loading="lazy" decoding="async" width="800" height="600"
+    <img src="images/renewal/ame.webp" alt="أمريكان تشيز" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">🧂</div>
   </div>
   <div class="icard-body">
-    <h3 class="icard-name">صوص شيدر أو أمريكان تشيز</h3>
+    <h3 class="icard-name">أمريكان تشيز</h3>
     
     <div class="icard-tags">
       
       
       
     </div>
-    <div class="icard-sauce-row"><span class="spill">صوص شيدر</span><span class="spill">أمريكان تشيز</span></div>
+    
     
     <div class="icard-footer">
-      <div class="icard-price">15 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-che" data-has-custom="true"
-        onclick="openCustomize('che')">تخصيص + إضافة</button>
+      <div class="icard-price">20 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-ame" data-has-custom="false"
+        onclick="addToCart('ame',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/fr3.webp" alt="فرايز مع البرجر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">فرايز مع البرجر</h3>
+    <div class="icard-desc">للبرجر بس</div>
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">20 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-bfr" data-has-custom="false"
+        onclick="addToCart('bfr',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -3920,28 +4138,6 @@
   </div>
 </div><div class="icard fi">
   <div class="icard-img">
-    <img src="images/renewal/swt.webp" alt="صوص سويت شيلي" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🧂</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">صوص سويت شيلي</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">15 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-swt" data-has-custom="false"
-        onclick="addToCart('swt',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
     <img src="images/renewal/buf.webp" alt="صوص بافلو" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">🧂</div>
@@ -3964,6 +4160,28 @@
   </div>
 </div><div class="icard fi">
   <div class="icard-img">
+    <img src="images/renewal/swt.webp" alt="صوص سويت شيلي" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص سويت شيلي</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-swt" data-has-custom="false"
+        onclick="addToCart('swt',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
     <img src="images/renewal/gar.webp" alt="صوص جارلك مايو" loading="lazy" decoding="async" width="800" height="600"
       onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="icard-fallback" style="display:none">🧂</div>
@@ -3982,6 +4200,28 @@
       <div class="icard-price">15 <small>ج.م</small></div>
       <button class="icard-btn" id="btn-gar" data-has-custom="false"
         onclick="addToCart('gar',{},1)">أضف للسلة</button>
+    </div>
+  </div>
+</div><div class="icard fi">
+  <div class="icard-img">
+    <img src="images/renewal/che.webp" alt="صوص شيدر" loading="lazy" decoding="async" width="800" height="600"
+      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="icard-fallback" style="display:none">🧂</div>
+  </div>
+  <div class="icard-body">
+    <h3 class="icard-name">صوص شيدر</h3>
+    
+    <div class="icard-tags">
+      
+      
+      
+    </div>
+    
+    
+    <div class="icard-footer">
+      <div class="icard-price">15 <small>ج.م</small></div>
+      <button class="icard-btn" id="btn-che" data-has-custom="false"
+        onclick="addToCart('che',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div><div class="icard fi">
@@ -4070,222 +4310,6 @@
       <div class="icard-price">5 <small>ج.م</small></div>
       <button class="icard-btn" id="btn-trk" data-has-custom="false"
         onclick="addToCart('trk',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div></div>
-</div><div class="cat-block" id="sec-fries">
-  <div class="cat-hdr fi">
-    <span class="appetite-category-number" aria-hidden="true">15</span>
-    <div>
-      <h2 class="cat-name">بطاطس</h2>
-      
-    </div>
-  </div>
-  <div class="card-grid" id="grid-fries"><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/fr1.webp" alt="ساندوتش بطاطس تكساس / رانش / باربكيو" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍟</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">ساندوتش بطاطس تكساس / رانش / باربكيو</h3>
-    <div class="icard-desc">سوري أو فرنساوي</div>
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    <div class="icard-sauce-row"><span class="spill">صوص تكساس</span><span class="spill">صوص رانش</span><span class="spill">صوص باربكيو</span></div>
-    
-    <div class="icard-footer">
-      <div class="icard-price">50 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-fr1" data-has-custom="true"
-        onclick="openCustomize('fr1')">تخصيص + إضافة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/fr2.webp" alt="ساندوتش بطاطس صوص شيدر" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍟</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">ساندوتش بطاطس صوص شيدر</h3>
-    <div class="icard-desc">سوري أو فرنساوي</div>
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">50 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-fr2" data-has-custom="true"
-        onclick="openCustomize('fr2')">تخصيص + إضافة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/fr3.webp" alt="علبة بطاطس صغيرة" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍟</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">علبة بطاطس صغيرة</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">30 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-fr3" data-has-custom="false"
-        onclick="addToCart('fr3',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/fr4.webp" alt="علبة بطاطس كبيرة" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🍟</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">علبة بطاطس كبيرة</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">40 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-fr4" data-has-custom="false"
-        onclick="addToCart('fr4',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div></div>
-</div><div class="cat-block" id="sec-soups">
-  <div class="cat-hdr fi">
-    <span class="appetite-category-number" aria-hidden="true">16</span>
-    <div>
-      <h2 class="cat-name">شوربة وخضار سوتيه</h2>
-      
-    </div>
-  </div>
-  <div class="card-grid" id="grid-soups"><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/so1.webp" alt="شوربة كريمة فراخ" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🥣</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">شوربة كريمة فراخ</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">60 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-so1" data-has-custom="false"
-        onclick="addToCart('so1',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/so2.webp" alt="شوربة كريمة مشروم" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🥣</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">شوربة كريمة مشروم</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">60 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-so2" data-has-custom="false"
-        onclick="addToCart('so2',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/so3.webp" alt="خضار سوتيه" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🥣</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">خضار سوتيه</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">50 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-so3" data-has-custom="false"
-        onclick="addToCart('so3',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/so4.webp" alt="خضار سوتيه مشروم" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🥣</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">خضار سوتيه مشروم</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">70 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-so4" data-has-custom="false"
-        onclick="addToCart('so4',{},1)">أضف للسلة</button>
-    </div>
-  </div>
-</div><div class="icard fi">
-  <div class="icard-img">
-    <img src="images/renewal/so5.webp" alt="بطاطس بوريه" loading="lazy" decoding="async" width="800" height="600"
-      onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-    <div class="icard-fallback" style="display:none">🥣</div>
-  </div>
-  <div class="icard-body">
-    <h3 class="icard-name">بطاطس بوريه</h3>
-    
-    <div class="icard-tags">
-      
-      
-      
-    </div>
-    
-    
-    <div class="icard-footer">
-      <div class="icard-price">50 <small>ج.م</small></div>
-      <button class="icard-btn" id="btn-so5" data-has-custom="false"
-        onclick="addToCart('so5',{},1)">أضف للسلة</button>
     </div>
   </div>
 </div></div>
@@ -4511,7 +4535,7 @@
                 size: modifierKey(mods.size),
                 // No de-duplication: a wing sauce may be picked twice. Sorting makes equal choices merge.
                 sauces: [...(mods.sauces || [])].sort(),
-                removed: [...new Set(mods.removed || [])].sort(), extras: [...new Set(mods.extras || [])].sort(),
+                removed: [...new Set(mods.removed || [])].sort(),
                 side: String(mods.side || '').split(' + ').map(modifierKey).filter(Boolean).join(' + '),
                 note: String(mods.note || '')
             };
@@ -4521,6 +4545,7 @@
             persistCheckoutDraft();
             sessionStorage.setItem('menshos_lang', l);
             sessionStorage.setItem('menshos_cart', JSON.stringify(cart));
+            sessionStorage.setItem('menshos_cart_version', CART_VERSION);
             sessionStorage.setItem('menshos_payment', selectedPayment);
             sessionStorage.setItem('menshos_service', selectedService);
             sessionStorage.setItem('menshos_loader', '1');
@@ -4531,64 +4556,55 @@
 
         // ═══════════════════════ MENU DATA ═══════════════════════
         // ── Sauces: one record per sauce (names + price). Every dish points to these keys, so a sauce's
-        // name or price is changed here only. Prices are the printed add-ons list. Owner 2026-12-10: every
-        // sauce, cheddar included, is a free choice where a dish offers one; it costs its price only as an extra.
+        // name or price is changed here only. Owner 2026-12-14: 7 sauces, in this order. A dish that offers a
+        // sauce gives one free; more sauce is bought from the add-ons section (the add-on is the sauce's price).
         // Dishes and baskets hold only keys; names and prices are read from these records every time.
         const SAUCES = {
             ranch: { ar: 'رانش', en: 'Ranch', addOnId: 'ran', price: 15 },
             texas: { ar: 'تكساس', en: 'Texas', addOnId: 'tex', price: 15 },
             bbq: { ar: 'باربكيو', en: 'BBQ', addOnId: 'bbq', price: 15 },
-            sweetChilli: { ar: 'سويت شيلي', en: 'Sweet Chilli', addOnId: 'swt', price: 15 },
             buffalo: { ar: 'بافلو', en: 'Buffalo', addOnId: 'buf', price: 15 },
+            sweetChilli: { ar: 'سويت شيلي', en: 'Sweet Chilli', addOnId: 'swt', price: 15 },
             garlicMayo: { ar: 'جارلك مايو', en: 'Garlic Mayo', addOnId: 'gar', price: 15 },
-            cheddar: { ar: 'شيدر', en: 'Cheddar', price: 15 } // its add-on is 'che' (cheddar sauce or American cheese)
+            cheddar: { ar: 'شيدر', en: 'Cheddar', addOnId: 'che', price: 15 }
         };
-        // The print lists "صوص شيدر أو أميريكان تشيز" as one add-on line with one price, so American cheese shares it.
-        const AMERICAN_CHEESE = { ar: 'أمريكان تشيز', en: 'American Cheese', price: SAUCES.cheddar.price };
-        const AMERICAN_CHEESE_LABEL = `${AMERICAN_CHEESE.ar} / ${AMERICAN_CHEESE.en}`; // removables are still text
         // Owner 2026-12-10: every sauce is shown with the word "sauce", like the print ("صوص رانش").
         const sauceName = key => ({ ar: `صوص ${SAUCES[key].ar}`, en: `${SAUCES[key].en} Sauce` });
-        const sauceLabel = key => `${sauceName(key).ar} / ${sauceName(key).en}`; // e.g. 'صوص شيدر / Cheddar Sauce'
-        // Paid extras. A sauce key here means one more portion of that sauce, at the sauce's own price.
-        const EXTRAS = {
-            ...Object.fromEntries(Object.keys(SAUCES).map(key => [key, { ar: `صوص ${SAUCES[key].ar} إضافي`, en: `Extra ${SAUCES[key].en} Sauce`, price: SAUCES[key].price }])),
-            americanCheese: AMERICAN_CHEESE,
+        // Owner 2026-12-14: a dish with a free sauce choice says so in its ingredients.
+        const SAUCE_OF_CHOICE = { ar: 'صوص من اختيارك', en: 'sauce of your choice' };
+        // Add-on records that menu items read (name + price). Owner 2026-12-14: American cheese is its own add-on
+        // at 20, not a sauce. Dishes offer no paid extras; extras are bought from the add-ons section.
+        const ADD_ONS = {
+            americanCheese: { ar: 'أمريكان تشيز', en: 'American Cheese', price: 20 },
             jalapeno: { ar: 'هالبينو', en: 'Jalapeño', price: 15 },
             mozzarella: { ar: 'موتزاريلا', en: 'Mozzarella', price: 20 },
             chicken: { ar: 'تشيكن', en: 'Chicken', price: 40 },
             mushroom: { ar: 'مشروم', en: 'Mushroom', price: 25 },
             pepperoni: { ar: 'بيبروني', en: 'Pepperoni', price: 20 },
-            extraPiece: { ar: 'قطعة إضافية', en: 'Extra Piece', price: 25 },
-            extraPatty: { ar: 'باتي إضافية', en: 'Extra Patty', price: 35 },
-            extraKofta: { ar: 'قطعة كفتة إضافية', en: 'Extra Kofta', price: 35 },
-            extraFries: { ar: 'بطاطس إضافية', en: 'Extra Fries', price: 25 },
-            basmatiRice: { ar: 'أرز بسمتي', en: 'Basmati Rice', price: 50 }, // the print's only rice add-on; add-on rz1 reads it too
+            basmatiRice: { ar: 'أرز بسمتي', en: 'Basmati Rice', price: 50 }, // the print's only rice add-on
             sauteedVeggies: { ar: 'خضار سوتيه', en: 'Sautéed Vegetables', price: 50 } // the print's "خضار سوتيه 50"; menu item so3 reads it too
         };
-        // Free one-of choices that are not sauces (add-ons that come in two kinds).
+        // Free one-of choices that are not sauces: a dish's own tahini / mayo, and an add-on that comes in two kinds.
         const CHOICES = {
-            americanCheese: AMERICAN_CHEESE,
+            // Owner 2026-12-14: a dish's own tahini / mayo / ketchup & mayo can be swapped for one sauce; no extra free one.
+            tahini: { ar: 'طحينة', en: 'Tahini' },
+            mayo: { ar: 'مايونيز', en: 'Mayo' },
+            ketchupMayo: { ar: 'كاتشب ومايونيز', en: 'Ketchup & Mayo' },
             grilledChicken: { ar: 'تشيكن جريلد', en: 'Grilled Chicken' },
             crispyChicken: { ar: 'تشيكن كريسبي', en: 'Crispy Chicken' }
         };
         // Saved baskets can hold any key, even 'constructor', so only a table's own keys count.
         const ownRecord = (table, key) => Object.prototype.hasOwnProperty.call(table, key) ? table[key] : undefined;
         const choiceRecord = key => ownRecord(SAUCES, key) ? sauceName(key) : ownRecord(CHOICES, key);
-        const extraRecord = key => ownRecord(EXTRAS, key);
+        // The choice a dish starts with: its own sauce (Texas burger: Texas), else the first in its list.
+        const defaultChoice = item => item.defaultSauce || item.sauces[0];
         const addOn = (id, record) => ({ id, name: { ar: record.ar, en: record.en }, desc: { ar: '', en: '' }, price: record.price, tags: [] });
         const sauceAddOn = key => addOn(SAUCES[key].addOnId, { ...sauceName(key), price: SAUCES[key].price });
-        const SAUCE_CHOICES = Object.keys(SAUCES); // wings (up to DIP_LIMIT portions) and loaded fries (up to 3)
+        const SAUCE_CHOICES = Object.keys(SAUCES); // one free sauce (sandwiches, burgers, tenders, fatteh), wings (up to DIP_LIMIT), loaded fries (up to 3)
         const DIP_LIMIT = 2;
-        const ONE_SAUCE_CHOICES = ['ranch', 'texas', 'bbq', 'buffalo', 'cheddar']; // fried chicken sandwich, tenders
-        const EXTRA_SAUCES = ['texas', 'buffalo', 'bbq', 'ranch', 'cheddar'];
-        // The printed add-on "صوص شيدر أو أميريكان تشيز" is one line with two halves. Owner 2026-12-10: a dish's
-        // plain "cheese" extra is that line: a dish with cheeseRow shows it as one row, pick one. (fc1 keeps its two
-        // separate extras, extra cheddar sauce and American cheese, as before.)
-        const CHEESE_LINE = ['cheddar', 'americanCheese'];
-        const CHEESE_LINE_NAME = { ar: `${sauceName('cheddar').ar} أو ${AMERICAN_CHEESE.ar}`, en: `${sauceName('cheddar').en} or ${AMERICAN_CHEESE.en}` };
-        const FRIES_SANDWICH_SAUCES = ['texas', 'ranch', 'bbq'];
+        const FRIES_SANDWICH_SAUCES = ['texas', 'ranch', 'bbq', 'buffalo', 'sweetChilli', 'garlicMayo', 'cheddar']; // owner's order for this sandwich
 
-        // Changed MENU, SAUCES, EXTRAS, BS_IDS, getFoodImage or the renderBS/renderMenu templates? Run
+        // Changed MENU, SAUCES, ADD_ONS, BS_IDS, getFoodImage or the renderBS/renderMenu templates? Run
         // `node scripts/prerender-menu.mjs` to refresh the static menu in this file. Netlify runs it with --check and
         // stops the deploy if the static menu is stale.
         const MENU = [
@@ -4597,8 +4613,7 @@
                 name: { ar: 'فرايد تشيكن', en: 'Fried Chicken' },
                 sub: { ar: 'ساندوتشات فراخ كريسبي', en: 'Crispy chicken sandwiches' },
                 items: [
-                    { id: 'fc1', name: { ar: 'فرايد تشيكن ساندوتش', en: 'Fried Chicken Sandwich' }, desc: { ar: 'صدور فراخ كريسبي · خس · طماطم · بصل', en: 'Crispy chicken breast · lettuce · tomato · onion' }, price: 130, sauces: ONE_SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [...EXTRA_SAUCES, 'americanCheese', 'jalapeno'], tags: ['bs'] },
-                    { id: 'fc2', name: { ar: 'فرايد تشيكن تشيز ساندوتش', en: 'Fried Chicken Cheese Sandwich' }, desc: { ar: `صدور فراخ كريسبي · خس · طماطم · بصل · ${sauceName('cheddar').ar}`, en: `Crispy chicken breast · lettuce · tomato · onion · ${sauceName('cheddar').en.toLowerCase()}` }, price: 130, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', sauceLabel('cheddar')], extras: ['mozzarella', 'jalapeno'], tags: [] },
+                    { id: 'fc1', name: { ar: 'فرايد تشيكن ساندوتش', en: 'Fried Chicken Sandwich' }, desc: { ar: `مع فرايز · صدور فراخ كريسبي · خس · طماطم · بصل · ${SAUCE_OF_CHOICE.ar}`, en: `With fries · crispy chicken breast · lettuce · tomato · onion · ${SAUCE_OF_CHOICE.en}` }, price: 130, sauces: SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], tags: ['bs'] },
                 ]
             },
             {
@@ -4606,10 +4621,10 @@
                 name: { ar: 'تشيكن ونجز', en: 'Chicken Wings' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'w1', name: { ar: 'باربكيو فرايد تشيكن ونجز', en: 'BBQ Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, extras: [...EXTRA_SAUCES], tags: [] },
-                    { id: 'w2', name: { ar: 'بافلو فرايد تشيكن ونجز', en: 'Buffalo Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, extras: [...EXTRA_SAUCES], tags: ['spicy'] },
-                    { id: 'w3', name: { ar: 'ديناميت فرايد تشيكن ونجز', en: 'Dynamite Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, extras: [...EXTRA_SAUCES], tags: ['spicy', 'new'] },
-                    { id: 'w4', name: { ar: 'كريسبي تشيكن ونجز', en: 'Crispy Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, extras: [...EXTRA_SAUCES], tags: [] },
+                    { id: 'w1', name: { ar: 'باربكيو فرايد تشيكن ونجز', en: 'BBQ Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, tags: [] },
+                    { id: 'w2', name: { ar: 'بافلو فرايد تشيكن ونجز', en: 'Buffalo Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, tags: ['spicy'] },
+                    { id: 'w3', name: { ar: 'ديناميت فرايد تشيكن ونجز', en: 'Dynamite Fried Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, tags: ['spicy', 'new'] },
+                    { id: 'w4', name: { ar: 'كريسبي تشيكن ونجز', en: 'Crispy Chicken Wings' }, desc: { ar: '6 قطع · اختار لحد 2 صوص مجاناً', en: '6 pieces · up to 2 free sauces' }, price: 110, dipSauces: SAUCE_CHOICES, tags: [] },
                 ]
             },
             {
@@ -4617,8 +4632,8 @@
                 name: { ar: 'تشيكن تندرز', en: 'Chicken Tenders' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 't1', name: { ar: '3 قطع تشيكن تندرز', en: '3-Piece Chicken Tenders' }, desc: { ar: 'مع فرايز', en: 'With fries' }, price: 100, sauces: ONE_SAUCE_CHOICES, extras: ['extraPiece'], tags: [] },
-                    { id: 't2', name: { ar: '4 قطع تشيكن تندرز', en: '4-Piece Chicken Tenders' }, desc: { ar: 'مع فرايز', en: 'With fries' }, price: 130, sauces: ONE_SAUCE_CHOICES, extras: ['extraPiece'], tags: [] },
+                    { id: 't1', name: { ar: '3 قطع تشيكن تندرز', en: '3-Piece Chicken Tenders' }, desc: { ar: `مع فرايز · ${SAUCE_OF_CHOICE.ar}`, en: `With fries · ${SAUCE_OF_CHOICE.en}` }, price: 100, sauces: SAUCE_CHOICES, tags: [] },
+                    { id: 't2', name: { ar: '4 قطع تشيكن تندرز', en: '4-Piece Chicken Tenders' }, desc: { ar: `مع فرايز · ${SAUCE_OF_CHOICE.ar}`, en: `With fries · ${SAUCE_OF_CHOICE.en}` }, price: 130, sauces: SAUCE_CHOICES, tags: [] },
                 ]
             },
             {
@@ -4626,9 +4641,9 @@
                 name: { ar: 'برجر', en: 'Burgers' },
                 sub: { ar: 'برجر', en: '' },
                 items: [
-                    { id: 'b1', name: { ar: 'أولد سكول برجر', en: 'Old School Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · كاتشب · مايونيز', en: 'Burger patty · lettuce · tomato · onion · ketchup · mayo' }, price: 130, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion', 'كاتشب / Ketchup', 'مايونيز / Mayo'], cheeseRow: true, extras: ['extraPatty', ...CHEESE_LINE, 'jalapeno'], tags: [] },
-                    { id: 'b2', name: { ar: 'تكساس برجر', en: 'Texas Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · صوص تكساس', en: 'Burger patty · lettuce · tomato · onion · Texas sauce' }, price: 130, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], cheeseRow: true, extras: ['extraPatty', ...CHEESE_LINE], tags: [] },
-                    { id: 'b3', name: { ar: 'باربكيو برجر', en: 'BBQ Burger' }, desc: { ar: 'برجر · مشروم · بصل مكرمل · خس · صوص باربكيو', en: 'Burger patty · mushroom · caramelized onion · lettuce · BBQ sauce' }, price: 160, removables: ['مشروم / Mushroom', 'بصل مكرمل / Caramelized Onion', 'خس / Lettuce'], cheeseRow: true, extras: ['extraPatty', ...CHEESE_LINE], tags: [] },
+                    { id: 'b1', name: { ar: 'أولد سكول برجر', en: 'Old School Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · كاتشب · مايونيز', en: 'Burger patty · lettuce · tomato · onion · ketchup · mayo' }, price: 130, sauces: [...SAUCE_CHOICES, 'ketchupMayo'], defaultSauce: 'ketchupMayo', removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], tags: [] },
+                    { id: 'b2', name: { ar: 'تكساس برجر', en: 'Texas Burger' }, desc: { ar: 'برجر · خس · طماطم · بصل · صوص تكساس', en: 'Burger patty · lettuce · tomato · onion · Texas sauce' }, price: 130, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], tags: [] },
+                    { id: 'b3', name: { ar: 'باربكيو برجر', en: 'BBQ Burger' }, desc: { ar: 'برجر · مشروم · بصل مكرمل · خس · صوص باربكيو', en: 'Burger patty · mushroom · caramelized onion · lettuce · BBQ sauce' }, price: 160, sauces: SAUCE_CHOICES, defaultSauce: 'bbq', removables: ['مشروم / Mushroom', 'بصل مكرمل / Caramelized Onion', 'خس / Lettuce'], tags: [] },
                 ]
             },
             {
@@ -4636,14 +4651,14 @@
                 name: { ar: 'ساندوتشات', en: 'Sandwiches' },
                 sub: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' },
                 items: [
-                    { id: 's1', breadOptions: true, name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: `صدور فراخ مشوية · ${AMERICAN_CHEESE.ar} · خس · طماطم · مايونيز`, en: `Grilled chicken breast · ${AMERICAN_CHEESE.en.replace('Cheese', 'cheese')} · lettuce · tomato · mayo` }, price: 100, removables: [AMERICAN_CHEESE_LABEL, 'خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], extras: [...EXTRA_SAUCES, 'jalapeno'], tags: [] },
-                    { id: 's2', breadOptions: true, name: { ar: 'كفتة ساندوتش', en: 'Kofta Sandwich' }, desc: { ar: 'كفتة مشوية · طحينة · طماطم · بصل', en: 'Grilled kofta · tahini · tomato · onion' }, price: 100, removables: ['طحينة / Tahini', 'طماطم / Tomato', 'بصل / Onion'], extras: ['extraKofta'], tags: [] },
-                    { id: 's3', breadOptions: true, name: { ar: 'شيش طاووق ساندوتش', en: 'Shish Tawook Sandwich' }, desc: { ar: 'فراخ شيش · فلفل ألوان · بصل · صوص تكساس', en: 'Shish chicken · colored peppers · onion · Texas sauce' }, price: 100, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: [...EXTRA_SAUCES], tags: [] },
-                    { id: 's4', breadOptions: true, name: { ar: 'كريسبي تشيكن ساندوتش', en: 'Crispy Chicken Sandwich' }, desc: { ar: 'فراخ كريسبي · خس · طماطم · صوص رانش', en: 'Crispy chicken · lettuce · tomato · ranch sauce' }, price: 100, removables: ['خس / Lettuce', 'طماطم / Tomato'], cheeseRow: true, extras: ['jalapeno', ...CHEESE_LINE], tags: [] },
-                    { id: 's5', breadOptions: true, name: { ar: 'تشيكن فاهيتا ساندوتش', en: 'Chicken Fajita Sandwich' }, desc: { ar: 'صدور فراخ · بصل · فلفل ألوان · صوص تكساس', en: 'Chicken breast · onion · colored peppers · Texas sauce' }, price: 100, removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], extras: [...EXTRA_SAUCES], tags: [] },
-                    { id: 's8', breadOptions: true, name: { ar: 'فاهيتا لحم ساندوتش', en: 'Beef Fajita Sandwich' }, desc: { ar: 'لحم جريلد متبل · بصل · فلفل ألوان · صوص تكساس', en: 'Seasoned grilled beef · onion · colored peppers · Texas sauce' }, price: 120, removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], extras: [...EXTRA_SAUCES], tags: [] },
-                    { id: 's6', breadOptions: true, name: { ar: 'تشيكن بانيه ساندوتش', en: 'Chicken Pane Sandwich' }, desc: { ar: 'صدور فراخ بانيه · خس · طماطم · مايونيز', en: 'Pane chicken breast · lettuce · tomato · mayo' }, price: 100, removables: ['خس / Lettuce', 'طماطم / Tomato', 'مايونيز / Mayo'], cheeseRow: true, extras: [...CHEESE_LINE], tags: [] },
-                    { id: 's7', breadOptions: true, name: { ar: 'هوت دوج مكسيكان', en: 'Mexican Hot Dog' }, desc: { ar: 'هوت دوج · فلفل ألوان · بصل · صوص تكساس', en: 'Hot dog · colored peppers · onion · Texas sauce' }, price: 85, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], cheeseRow: true, extras: [...CHEESE_LINE], tags: [] },
+                    { id: 's1', breadOptions: true, name: { ar: 'جريلد تشيكن ساندوتش', en: 'Grilled Chicken Sandwich' }, desc: { ar: 'صدور فراخ مشوية · خس · طماطم · مايونيز', en: 'Grilled chicken breast · lettuce · tomato · mayo' }, price: 100, sauces: [...SAUCE_CHOICES, 'mayo'], defaultSauce: 'mayo', removables: ['خس / Lettuce', 'طماطم / Tomato'], tags: [] },
+                    { id: 's2', breadOptions: true, name: { ar: 'كفتة ساندوتش', en: 'Kofta Sandwich' }, desc: { ar: 'كفتة مشوية · طحينة · طماطم · بصل', en: 'Grilled kofta · tahini · tomato · onion' }, price: 100, sauces: [...SAUCE_CHOICES, 'tahini'], defaultSauce: 'tahini', removables: ['طماطم / Tomato', 'بصل / Onion'], tags: [] },
+                    { id: 's3', breadOptions: true, name: { ar: 'شيش طاووق ساندوتش', en: 'Shish Tawook Sandwich' }, desc: { ar: 'فراخ شيش · فلفل ألوان · بصل · صوص تكساس', en: 'Shish chicken · colored peppers · onion · Texas sauce' }, price: 100, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], tags: [] },
+                    { id: 's4', breadOptions: true, name: { ar: 'كريسبي تشيكن ساندوتش', en: 'Crispy Chicken Sandwich' }, desc: { ar: 'فراخ كريسبي · خس · طماطم · صوص رانش', en: 'Crispy chicken · lettuce · tomato · ranch sauce' }, price: 100, sauces: SAUCE_CHOICES, defaultSauce: 'ranch', removables: ['خس / Lettuce', 'طماطم / Tomato'], tags: [] },
+                    { id: 's5', breadOptions: true, name: { ar: 'تشيكن فاهيتا ساندوتش', en: 'Chicken Fajita Sandwich' }, desc: { ar: 'صدور فراخ · بصل · فلفل ألوان · صوص تكساس', en: 'Chicken breast · onion · colored peppers · Texas sauce' }, price: 100, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], tags: [] },
+                    { id: 's8', breadOptions: true, name: { ar: 'فاهيتا لحم ساندوتش', en: 'Beef Fajita Sandwich' }, desc: { ar: 'لحم جريلد متبل · بصل · فلفل ألوان · صوص تكساس', en: 'Seasoned grilled beef · onion · colored peppers · Texas sauce' }, price: 120, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['بصل / Onion', 'فلفل ألوان / Peppers'], tags: [] },
+                    { id: 's6', breadOptions: true, name: { ar: 'تشيكن بانيه ساندوتش', en: 'Chicken Pane Sandwich' }, desc: { ar: 'صدور فراخ بانيه · خس · طماطم · مايونيز', en: 'Pane chicken breast · lettuce · tomato · mayo' }, price: 100, sauces: [...SAUCE_CHOICES, 'mayo'], defaultSauce: 'mayo', removables: ['خس / Lettuce', 'طماطم / Tomato'], tags: [] },
+                    { id: 's7', breadOptions: true, name: { ar: 'هوت دوج مكسيكان', en: 'Mexican Hot Dog' }, desc: { ar: 'هوت دوج · فلفل ألوان · بصل · صوص تكساس', en: 'Hot dog · colored peppers · onion · Texas sauce' }, price: 85, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], tags: [] },
                 ]
             },
             {
@@ -4651,8 +4666,8 @@
                 name: { ar: 'لودد فرايز', en: 'Loaded Fries' },
                 sub: { ar: 'صغير / كبير', en: 'Small / Large' },
                 items: [
-                    { id: 'lf1', name: { ar: 'لودد فرايز كريسبي تشيكن', en: 'Crispy Chicken Loaded Fries' }, desc: { ar: 'قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Crispy chicken pieces · lettuce · tomato · onion · choose 3 sauces' }, price: 110, priceNote: { ar: 'صغير 110 / كبير 150 ج.م', en: 'Small 110 / Large 150 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: ['bs'] },
-                    { id: 'lf2', name: { ar: 'لودد فرايز برجر', en: 'Burger Loaded Fries' }, desc: { ar: 'برجر · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Burger · lettuce · tomato · onion · choose 3 sauces' }, price: 110, priceNote: { ar: 'صغير 110 / كبير 150 ج.م', en: 'Small 110 / Large 150 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], extras: [], tags: [] },
+                    { id: 'lf1', name: { ar: 'لودد فرايز كريسبي تشيكن', en: 'Crispy Chicken Loaded Fries' }, desc: { ar: 'فرايز · قطع فراخ كريسبي · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Fries · crispy chicken pieces · lettuce · tomato · onion · choose 3 sauces' }, price: 110, priceNote: { ar: 'صغير 110 / كبير 150 ج.م', en: 'Small 110 / Large 150 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], tags: ['bs'] },
+                    { id: 'lf2', name: { ar: 'لودد فرايز برجر', en: 'Burger Loaded Fries' }, desc: { ar: 'فرايز · برجر · خس · طماطم · بصل · 3 صوصات اختيارك', en: 'Fries · burger · lettuce · tomato · onion · choose 3 sauces' }, price: 110, priceNote: { ar: 'صغير 110 / كبير 150 ج.م', en: 'Small 110 / Large 150 EGP' }, sizeOptions: true, multiSauceOptions: true, freeSauces: SAUCE_CHOICES, removables: ['خس / Lettuce', 'طماطم / Tomato', 'بصل / Onion'], tags: [] },
                 ]
             },
             {
@@ -4661,10 +4676,10 @@
                 sub: { ar: '', en: 'Egyptian-style meat bread' },
                 items: [
                     { id: 'hw1', name: { ar: 'رغيف حواوشي بلدي وسط', en: 'Medium Hawawshi Bread' }, desc: { ar: '', en: '' }, price: 50, tags: [] },
-                    { id: 'hw2', name: { ar: 'رغيف حواوشي بلدي كبير', en: 'Large Hawawshi Bread' }, desc: { ar: 'طحينة · طرشي', en: 'Tahini · pickles' }, price: 90, removables: ['طحينة / Tahini', 'طرشي / Pickles'], tags: [] },
-                    { id: 'hw3', name: { ar: 'وجبة حواوشي بلدي', en: 'Hawawshi Baladi Meal' }, desc: { ar: 'رغيف حواوشي · فرايز · طحينة · طرشي · كاتشب', en: 'Hawawshi bread · fries · tahini · pickles · ketchup' }, price: 110, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], extras: ['extraFries'], tags: ['bs'] },
-                    { id: 'hw4', name: { ar: 'وجبة حواوشي منشوز', en: 'MENSHOS Hawawshi Meal' }, desc: { ar: 'رغيف حواوشي + رغيف وسط · فرايز · طحينة · طرشي · كاتشب', en: 'Large + medium hawawshi bread · fries · tahini · pickles · ketchup' }, price: 140, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], extras: ['extraFries'], tags: ['bs'] },
-                    { id: 'hw5', name: { ar: 'وجبة حواوشي دبل', en: 'Double Hawawshi Meal' }, desc: { ar: '2 رغيف كبير · فرايز كبير · 2 طحينة · كاتشب · 2 طرشي', en: '2 large breads · large fries · 2 tahini · ketchup · 2 pickles' }, price: 200, removables: ['طحينة / Tahini', 'طرشي / Pickles', 'كاتشب / Ketchup'], tags: [] },
+                    { id: 'hw2', name: { ar: 'رغيف حواوشي بلدي كبير', en: 'Large Hawawshi Bread' }, desc: { ar: 'طحينة أو صوص من اختيارك · طرشي', en: 'Tahini or sauce of your choice · pickles' }, price: 90, sauces: [...SAUCE_CHOICES, 'tahini'], defaultSauce: 'tahini', removables: ['طرشي / Pickles'], tags: [] },
+                    { id: 'hw3', name: { ar: 'وجبة حواوشي بلدي', en: 'Hawawshi Baladi Meal' }, desc: { ar: 'رغيف حواوشي · فرايز · طحينة أو صوص من اختيارك · طرشي · كاتشب', en: 'Hawawshi bread · fries · tahini or sauce of your choice · pickles · ketchup' }, price: 110, sauces: [...SAUCE_CHOICES, 'tahini'], defaultSauce: 'tahini', removables: ['طرشي / Pickles', 'كاتشب / Ketchup'], tags: ['bs'] },
+                    { id: 'hw4', name: { ar: 'وجبة حواوشي منشوز', en: 'MENSHOS Hawawshi Meal' }, desc: { ar: 'رغيف حواوشي + رغيف وسط · فرايز · طحينة أو صوص من اختيارك · طرشي · كاتشب', en: 'Large + medium hawawshi bread · fries · tahini or sauce of your choice · pickles · ketchup' }, price: 140, sauces: [...SAUCE_CHOICES, 'tahini'], defaultSauce: 'tahini', removables: ['طرشي / Pickles', 'كاتشب / Ketchup'], tags: ['bs'] },
+                    { id: 'hw5', name: { ar: 'وجبة حواوشي دبل', en: 'Double Hawawshi Meal' }, desc: { ar: '2 رغيف كبير · فرايز كبير · 2 طحينة أو صوص من اختيارك · كاتشب · 2 طرشي', en: '2 large breads · large fries · 2 tahini or sauce of your choice · ketchup · 2 pickles' }, price: 200, sauces: [...SAUCE_CHOICES, 'tahini'], defaultSauce: 'tahini', removables: ['طرشي / Pickles', 'كاتشب / Ketchup'], tags: [] },
                 ]
             },
             {
@@ -4672,7 +4687,7 @@
                 name: { ar: 'وجبات رئيسية', en: 'Main Meals' },
                 sub: { ar: 'كل وجبة معاها اتنين من: أرز بسمتي · أرز أبيض · فرايز · خضار سوتيه · بطاطس بوريه، أو باستا وايت أو ريد صوص', en: 'Every meal comes with two of: basmati rice · white rice · fries · sautéed vegetables · mashed potatoes, or white or red sauce pasta' },
                 items: [
-                    { id: 'm1', name: { ar: 'وجبة جريلد تشيكن دايت', en: 'Grilled Chicken Diet Meal' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, extras: ['basmatiRice', 'sauteedVeggies'], tags: [] },
+                    { id: 'm1', name: { ar: 'وجبة جريلد تشيكن دايت', en: 'Grilled Chicken Diet Meal' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, tags: [] },
                     { id: 'm2', name: { ar: 'جريلد تشيكن مشروم', en: 'Grilled Chicken Mushroom' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, tags: [] },
                     { id: 'm3', name: { ar: 'جريلد تشيكن ليمون صوص', en: 'Grilled Chicken Lemon Sauce' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, tags: [] },
                     { id: 'm4', name: { ar: 'تشيكن بانيه وجبة', en: 'Chicken Pane Meal' }, desc: { ar: 'اتنين سايد من اختيارك أو باستا', en: 'Two sides of your choice, or pasta' }, price: 160, priceNote: { ar: 'وسط 160 / كبير 200 ج.م', en: 'Medium 160 / Large 200 EGP' }, sizeOptions: 'medium', sideOptions: true, tags: [] },
@@ -4689,9 +4704,9 @@
                 name: { ar: 'فتة', en: 'Fatteh' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'ft1', name: { ar: 'فتة فراخ جريلد', en: 'Grilled Chicken Fatteh' }, desc: { ar: 'صدور فراخ مشوية بالتوابل اللبنانية · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص رانش', en: 'Lebanese-spiced grilled chicken · basmati rice · colored peppers · onion · pita chips · ranch sauce' }, price: 140, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['basmatiRice'], tags: ['bs'] },
-                    { id: 'ft2', name: { ar: 'فتة فراخ كريسبي', en: 'Crispy Chicken Fatteh' }, desc: { ar: 'فراخ كريسبي · أرز بسمتي · عيش فتة · صوص رانش', en: 'Crispy chicken · basmati rice · pita chips · ranch sauce' }, price: 140, extras: ['basmatiRice'], tags: ['bs'] },
-                    { id: 'ft3', name: { ar: 'فتة لحم', en: 'Beef Fatteh' }, desc: { ar: 'لحم جريلد متبل · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص تكساس', en: 'Seasoned grilled beef · basmati rice · colored peppers · onion · pita chips · Texas sauce' }, price: 180, removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], extras: ['basmatiRice'], tags: [] },
+                    { id: 'ft1', name: { ar: 'فتة فراخ جريلد', en: 'Grilled Chicken Fatteh' }, desc: { ar: 'صدور فراخ مشوية بالتوابل اللبنانية · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص رانش', en: 'Lebanese-spiced grilled chicken · basmati rice · colored peppers · onion · pita chips · ranch sauce' }, price: 140, sauces: SAUCE_CHOICES, defaultSauce: 'ranch', removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], tags: ['bs'] },
+                    { id: 'ft2', name: { ar: 'فتة فراخ كريسبي', en: 'Crispy Chicken Fatteh' }, desc: { ar: 'فراخ كريسبي · أرز بسمتي · عيش فتة · صوص رانش', en: 'Crispy chicken · basmati rice · pita chips · ranch sauce' }, price: 140, sauces: SAUCE_CHOICES, defaultSauce: 'ranch', tags: ['bs'] },
+                    { id: 'ft3', name: { ar: 'فتة لحم', en: 'Beef Fatteh' }, desc: { ar: 'لحم جريلد متبل · أرز بسمتي · فلفل ألوان · بصل · عيش فتة · صوص تكساس', en: 'Seasoned grilled beef · basmati rice · colored peppers · onion · pita chips · Texas sauce' }, price: 180, sauces: SAUCE_CHOICES, defaultSauce: 'texas', removables: ['فلفل ألوان / Peppers', 'بصل / Onion'], tags: [] },
                 ]
             },
             {
@@ -4699,8 +4714,8 @@
                 name: { ar: 'كاساديا', en: 'Quesadilla' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'q1', name: { ar: 'كاساديا فراخ', en: 'Chicken Quesadilla' }, desc: { ar: 'صدور فراخ · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا', en: 'Chicken breast · red & yellow cheddar · mozzarella · colored peppers · onion · tortilla bread' }, price: 140, removables: ['فلفل ألوان / Peppers', 'بصل / Onion', 'موتزاريلا / Mozzarella'], cheeseRow: true, extras: [...CHEESE_LINE], tags: ['bs'] },
-                    { id: 'q2', name: { ar: 'كاساديا لحم', en: 'Beef Quesadilla' }, desc: { ar: 'لحم جريلد متبل · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا', en: 'Seasoned grilled beef · red & yellow cheddar · mozzarella · colored peppers · onion · tortilla bread' }, price: 170, removables: ['فلفل ألوان / Peppers', 'بصل / Onion', 'موتزاريلا / Mozzarella'], cheeseRow: true, extras: [...CHEESE_LINE], tags: [] },
+                    { id: 'q1', name: { ar: 'كاساديا فراخ', en: 'Chicken Quesadilla' }, desc: { ar: 'صدور فراخ · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا', en: 'Chicken breast · red & yellow cheddar · mozzarella · colored peppers · onion · tortilla bread' }, price: 140, removables: ['فلفل ألوان / Peppers', 'بصل / Onion', 'موتزاريلا / Mozzarella'], tags: ['bs'] },
+                    { id: 'q2', name: { ar: 'كاساديا لحم', en: 'Beef Quesadilla' }, desc: { ar: 'لحم جريلد متبل · جبن شيدر أحمر وأصفر · موتزاريلا · فلفل ألوان · بصل · عيش تورتيلا', en: 'Seasoned grilled beef · red & yellow cheddar · mozzarella · colored peppers · onion · tortilla bread' }, price: 170, removables: ['فلفل ألوان / Peppers', 'بصل / Onion', 'موتزاريلا / Mozzarella'], tags: [] },
                 ]
             },
             {
@@ -4708,9 +4723,9 @@
                 name: { ar: 'باستا وايت صوص', en: 'White Sauce Pasta' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'pa1', name: { ar: 'باستا وايت صوص سادة', en: 'Plain White Sauce Pasta' }, desc: { ar: 'مكرونة بنّا · وايت صوص', en: 'Penne pasta · white sauce' }, price: 80, extras: ['chicken', 'mushroom', 'pepperoni'], tags: [] },
-                    { id: 'pa2', name: { ar: 'الفريدو تشيكن باستا', en: 'Alfredo Chicken Pasta' }, desc: { ar: 'مكرونة بنّا · صدور فراخ · مشروم · وايت صوص', en: 'Penne pasta · chicken breast · mushroom · white sauce' }, price: 140, removables: ['مشروم / Mushroom'], extras: ['mozzarella'], tags: [] },
-                    { id: 'pa3', name: { ar: 'كريسبي تشيكن باستا', en: 'Crispy Chicken Pasta' }, desc: { ar: 'مكرونة بنّا · فراخ كريسبي · وايت صوص بالتوابل المكسيكية', en: 'Penne pasta · crispy chicken · white sauce with Mexican spice' }, price: 130, extras: ['mozzarella'], tags: [] },
+                    { id: 'pa1', name: { ar: 'باستا وايت صوص سادة', en: 'Plain White Sauce Pasta' }, desc: { ar: 'مكرونة بنّا · وايت صوص', en: 'Penne pasta · white sauce' }, price: 80, tags: [] },
+                    { id: 'pa2', name: { ar: 'الفريدو تشيكن باستا', en: 'Alfredo Chicken Pasta' }, desc: { ar: 'مكرونة بنّا · صدور فراخ · مشروم · وايت صوص', en: 'Penne pasta · chicken breast · mushroom · white sauce' }, price: 140, removables: ['مشروم / Mushroom'], tags: [] },
+                    { id: 'pa3', name: { ar: 'كريسبي تشيكن باستا', en: 'Crispy Chicken Pasta' }, desc: { ar: 'مكرونة بنّا · فراخ كريسبي · وايت صوص بالتوابل المكسيكية', en: 'Penne pasta · crispy chicken · white sauce with Mexican spice' }, price: 130, tags: [] },
                     { id: 'pa4', name: { ar: 'نجريسكو جريلد تشيكن', en: 'Negresco Grilled Chicken' }, desc: { ar: 'مكرونة بنّا · فراخ جريلد · وايت صوص · موتزاريلا', en: 'Penne pasta · grilled chicken · white sauce · mozzarella' }, price: 140, removables: ['موتزاريلا / Mozzarella'], tags: [] },
                     { id: 'pa5', name: { ar: 'نجريسكو كريسبي تشيكن', en: 'Negresco Crispy Chicken' }, desc: { ar: 'مكرونة بنّا · فراخ كريسبي · وايت صوص · موتزاريلا', en: 'Penne pasta · crispy chicken · white sauce · mozzarella' }, price: 140, removables: ['موتزاريلا / Mozzarella'], tags: [] },
                 ]
@@ -4720,7 +4735,7 @@
                 name: { ar: 'باستا ريد صوص', en: 'Red Sauce Pasta' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'pa6', name: { ar: 'أرابياتا', en: 'Arrabbiata' }, desc: { ar: 'مكرونة بنّا · فلفل ألوان · زيتون · ريد صوص', en: 'Penne pasta · colored peppers · olives · red sauce' }, price: 80, removables: ['زيتون / Olives', 'فلفل ألوان / Peppers'], extras: ['chicken'], tags: [] },
+                    { id: 'pa6', name: { ar: 'أرابياتا', en: 'Arrabbiata' }, desc: { ar: 'مكرونة بنّا · فلفل ألوان · زيتون · ريد صوص', en: 'Penne pasta · colored peppers · olives · red sauce' }, price: 80, removables: ['زيتون / Olives', 'فلفل ألوان / Peppers'], tags: [] },
                     { id: 'pa7', name: { ar: 'بولونيز', en: 'Bolognese' }, desc: { ar: 'سباجيتي · لحمة مفرومة · ريد صوص', en: 'Spaghetti · minced meat · red sauce' }, price: 140, tags: [] },
                 ]
             },
@@ -4729,31 +4744,11 @@
                 name: { ar: 'ماك أند تشيز', en: 'Mac & Cheese' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'mc1', name: { ar: 'ماك أند تشيز سادة', en: 'Plain Mac & Cheese' }, desc: { ar: `مكرونة إلبو · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 100, extras: ['chicken', 'pepperoni', 'mozzarella'], tags: [] },
-                    { id: 'mc2', name: { ar: 'ماك أند تشيز كريسبي تشيكن', en: 'Crispy Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ كريسبي · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · crispy chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, extras: ['pepperoni', 'mozzarella'], tags: ['bs'] },
-                    { id: 'mc3', name: { ar: 'ماك أند تشيز جريلد تشيكن', en: 'Grilled Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ جريلد · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · grilled chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, extras: ['pepperoni', 'mozzarella'], tags: ['bs'] },
-                    { id: 'mc4', name: { ar: 'ماك أند تشيز بيبروني', en: 'Pepperoni Mac & Cheese' }, desc: { ar: `مكرونة إلبو · بيبروني · وايت صوص · ${sauceName('cheddar').ar} · موتزاريلا`, en: `Elbow pasta · pepperoni · white sauce · ${sauceName('cheddar').en.toLowerCase()} · mozzarella` }, price: 140, removables: ['بيبروني / Pepperoni'], extras: ['chicken'], tags: [] },
+                    { id: 'mc1', name: { ar: 'ماك أند تشيز سادة', en: 'Plain Mac & Cheese' }, desc: { ar: `مكرونة إلبو · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 100, tags: [] },
+                    { id: 'mc2', name: { ar: 'ماك أند تشيز كريسبي تشيكن', en: 'Crispy Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ كريسبي · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · crispy chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, tags: ['bs'] },
+                    { id: 'mc3', name: { ar: 'ماك أند تشيز جريلد تشيكن', en: 'Grilled Chicken Mac & Cheese' }, desc: { ar: `مكرونة إلبو · فراخ جريلد · وايت صوص · ${sauceName('cheddar').ar}`, en: `Elbow pasta · grilled chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()}` }, price: 140, tags: ['bs'] },
+                    { id: 'mc4', name: { ar: 'ماك أند تشيز بيبروني', en: 'Pepperoni Mac & Cheese' }, desc: { ar: `مكرونة إلبو · بيبروني · وايت صوص · ${sauceName('cheddar').ar} · موتزاريلا`, en: `Elbow pasta · pepperoni · white sauce · ${sauceName('cheddar').en.toLowerCase()} · mozzarella` }, price: 140, removables: ['بيبروني / Pepperoni'], tags: [] },
                     { id: 'mc5', name: { ar: 'ماك أند تشيز ميكس', en: 'Mix Mac & Cheese' }, desc: { ar: `مكرونة إلبو · بيبروني · كريسبي تشيكن · وايت صوص · ${sauceName('cheddar').ar} · موتزاريلا`, en: `Elbow pasta · pepperoni · crispy chicken · white sauce · ${sauceName('cheddar').en.toLowerCase()} · mozzarella` }, price: 170, removables: ['بيبروني / Pepperoni'], tags: ['bs', 'new'] },
-                ]
-            },
-            {
-                id: 'sides', icon: '🧂',
-                name: { ar: 'الإضافات', en: 'Add-ons' },
-                sub: { ar: '', en: '' },
-                items: [
-                    { ...addOn('chi', EXTRAS.chicken), sauces: ['grilledChicken', 'crispyChicken'] },
-                    { id: 'meat', name: { ar: 'لحم', en: 'Beef' }, desc: { ar: '', en: '' }, price: 60, tags: [] },
-                    addOn('rz1', EXTRAS.basmatiRice),
-                    addOn('msh', EXTRAS.mushroom),
-                    addOn('pep', EXTRAS.pepperoni),
-                    addOn('moz', EXTRAS.mozzarella),
-                    addOn('jal', EXTRAS.jalapeno),
-                    { id: 'che', name: CHEESE_LINE_NAME, desc: { ar: '', en: '' }, price: SAUCES.cheddar.price, sauces: CHEESE_LINE, tags: [] },
-                    ...Object.keys(SAUCES).filter(key => SAUCES[key].addOnId).map(sauceAddOn),
-                    { id: 'tah', name: { ar: 'طحينة', en: 'Tahini' }, desc: { ar: '', en: '' }, price: 15, tags: [] },
-                    { id: 'may', name: { ar: 'مايونيز', en: 'Mayonnaise' }, desc: { ar: '', en: '' }, price: 10, tags: [] },
-                    { id: 'ket', name: { ar: 'كاتشب', en: 'Ketchup' }, desc: { ar: '', en: '' }, price: 10, tags: [] },
-                    { id: 'trk', name: { ar: 'طرشي', en: 'Pickles' }, desc: { ar: '', en: '' }, price: 5, tags: [] },
                 ]
             },
             {
@@ -4761,8 +4756,7 @@
                 name: { ar: 'بطاطس', en: 'Fries' },
                 sub: { ar: '', en: '' },
                 items: [
-                    { id: 'fr1', breadOptions: true, name: { ar: `ساندوتش بطاطس ${FRIES_SANDWICH_SAUCES.map(key => SAUCES[key].ar).join(' / ')}`, en: `Fries Sandwich ${FRIES_SANDWICH_SAUCES.map(key => SAUCES[key].en).join(' / ')}` }, desc: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' }, price: 50, sauces: FRIES_SANDWICH_SAUCES, tags: [] },
-                    { id: 'fr2', breadOptions: true, name: { ar: `ساندوتش بطاطس ${sauceName('cheddar').ar}`, en: `Fries Sandwich ${sauceName('cheddar').en}` }, desc: { ar: 'سوري أو فرنساوي', en: 'Syrian or French bread' }, price: 50, tags: [] },
+                    { id: 'fr1', breadOptions: true, name: { ar: 'ساندوتش بطاطس', en: 'Fries Sandwich' }, desc: { ar: `بطاطس · ${SAUCE_OF_CHOICE.ar} · عيش سوري أو فرنساوي`, en: `Fries · ${SAUCE_OF_CHOICE.en} · Syrian or French bread` }, price: 50, sauces: FRIES_SANDWICH_SAUCES, tags: [] },
                     { id: 'fr3', name: { ar: 'علبة بطاطس صغيرة', en: 'Small Fries Box' }, desc: { ar: '', en: '' }, price: 30, tags: [] },
                     { id: 'fr4', name: { ar: 'علبة بطاطس كبيرة', en: 'Large Fries Box' }, desc: { ar: '', en: '' }, price: 40, tags: [] },
                 ]
@@ -4774,20 +4768,44 @@
                 items: [
                     { id: 'so1', name: { ar: 'شوربة كريمة فراخ', en: 'Cream of Chicken Soup' }, desc: { ar: '', en: '' }, price: 60, tags: [] },
                     { id: 'so2', name: { ar: 'شوربة كريمة مشروم', en: 'Cream of Mushroom Soup' }, desc: { ar: '', en: '' }, price: 60, tags: [] },
-                    addOn('so3', EXTRAS.sauteedVeggies),
+                    addOn('so3', ADD_ONS.sauteedVeggies),
                     { id: 'so4', name: { ar: 'خضار سوتيه مشروم', en: 'Sautéed Vegetables with Mushroom' }, desc: { ar: '', en: '' }, price: 70, tags: [] },
                     { id: 'so5', name: { ar: 'بطاطس بوريه', en: 'Mashed Potatoes' }, desc: { ar: '', en: '' }, price: 50, tags: [] },
                 ]
             },
+            {
+                id: 'sides', icon: '🧂',
+                name: { ar: 'الإضافات', en: 'Add-ons' },
+                sub: { ar: '', en: '' },
+                items: [
+                    { ...addOn('chi', ADD_ONS.chicken), sauces: ['grilledChicken', 'crispyChicken'] },
+                    { id: 'meat', name: { ar: 'لحم', en: 'Beef' }, desc: { ar: '', en: '' }, price: 60, tags: [] },
+                    addOn('rz1', ADD_ONS.basmatiRice),
+                    addOn('msh', ADD_ONS.mushroom),
+                    addOn('pep', ADD_ONS.pepperoni),
+                    addOn('moz', ADD_ONS.mozzarella),
+                    addOn('jal', ADD_ONS.jalapeno),
+                    addOn('ame', ADD_ONS.americanCheese),
+                    // Owner 2026-12-16: burgers come without fries; fries with a burger are 20 (burgers only).
+                    { id: 'bfr', name: { ar: 'فرايز مع البرجر', en: 'Fries with a Burger' }, desc: { ar: 'للبرجر بس', en: 'Burgers only' }, price: 20, tags: [] },
+                    ...Object.keys(SAUCES).filter(key => SAUCES[key].addOnId).map(sauceAddOn),
+                    { id: 'tah', name: { ar: 'طحينة', en: 'Tahini' }, desc: { ar: '', en: '' }, price: 15, tags: [] },
+                    { id: 'may', name: { ar: 'مايونيز', en: 'Mayonnaise' }, desc: { ar: '', en: '' }, price: 10, tags: [] },
+                    { id: 'ket', name: { ar: 'كاتشب', en: 'Ketchup' }, desc: { ar: '', en: '' }, price: 10, tags: [] },
+                    { id: 'trk', name: { ar: 'طرشي', en: 'Pickles' }, desc: { ar: '', en: '' }, price: 5, tags: [] },
+                ]
+            },
         ];
 
-        const BS_IDS = ['fc1', 'lf1', 'hw3', 'hw4', 'ft1', 'ft2', 'q1', 'mc2', 'mc3', 'mc5'];
+        // Owner 2026-12-16: the "Start with these" cards, in this order (Mac & Cheese and Loaded Fries are what MENSHOS is known for).
+        const BS_IDS = ['mc2', 'lf1', 'ft2', 'fc1', 'hw3'];
 
         // ═══════════════════════ CART ═══════════════════════
         let cart = [];
 
         function saveCart() {
             sessionStorage.setItem('menshos_cart', JSON.stringify(cart));
+            sessionStorage.setItem('menshos_cart_version', CART_VERSION);
         }
 
         function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
@@ -4799,26 +4817,48 @@
             const item = getItem(entry.id);
             if (!item) return 0;
             const sizeExtra = item.sizeOptions && entry.mods?.size === 'large' ? LARGE_SIZE_EXTRA : 0;
-            return item.price + sizeExtra + (entry.mods?.extras || []).reduce((sum, key) => sum + (extraRecord(key)?.price || 0), 0);
+            return item.price + sizeExtra;
         }
 
         // Saved values are record keys. Text saved before 2026-12-10 ('Ranch رانش', 'هالبينو / Jalapeño +10') matches no
         // key, so the filters below drop it (a meal whose side can't be read is dropped whole); prices always come from the records.
-        function restoreSavedCart(raw) {
+        // Basket format 2 (2026-12-14): dishes have no paid extras, American cheese is add-on 'ame', the cheddar
+        // fries sandwich is fr1 with cheddar sauce. An older basket is moved over; a line that would change what the
+        // customer chose (paid extras, a cheese sandwich without cheddar, a kofta without tahini, a dish without its mayo or ketchup) is dropped, and they are told.
+        // Basket format 3 (2026-12-16): the cheese sandwich fc2 is gone, so it becomes fc1 with its sauce (cheddar if none);
+        // a hawawshi whose tahini was taken off is dropped (tahini can now only be swapped for a sauce).
+        const CART_VERSION = '3';
+        function migrateOldBasket(entries) {
+            let dropped = 0;
+            const kept = entries.flatMap(entry => {
+                if (!entry || typeof entry !== 'object') return [];
+                const mods = entry.mods && typeof entry.mods === 'object' ? entry.mods : {};
+                const removed = Array.isArray(mods.removed) ? mods.removed : [];
+                if ((Array.isArray(mods.extras) && mods.extras.length) || (entry.id === 'fc2' && removed.some(value => String(value).includes('Cheddar'))) || (entry.id === 's2' && removed.some(value => String(value).includes('Tahini'))) || (['b1', 's1', 's6'].includes(entry.id) && removed.some(value => /Mayo|Ketchup/.test(String(value)))) || (['hw2', 'hw3', 'hw4', 'hw5'].includes(entry.id) && removed.some(value => String(value).includes('Tahini')))) { dropped++; return []; }
+                if (entry.id === 'fc2') return [{ ...entry, id: 'fc1', mods: { ...mods, extras: [], sauces: Array.isArray(mods.sauces) && mods.sauces.length ? mods.sauces : ['cheddar'] } }];
+                if (entry.id === 'fr2') return [{ ...entry, id: 'fr1', mods: { ...mods, sauces: ['cheddar'] } }];
+                if (entry.id === 'che' && Array.isArray(mods.sauces) && mods.sauces.includes('americanCheese')) return [{ ...entry, id: 'ame', mods: { ...mods, sauces: [] } }];
+                return [{ ...entry, mods: { ...mods, extras: [] } }];
+            });
+            return { kept, dropped };
+        }
+        function restoreSavedCart(raw, version) {
             if (!raw) return [];
             try {
-                const entries = JSON.parse(raw);
+                let entries = JSON.parse(raw);
                 if (!Array.isArray(entries)) return [];
+                if (version !== CART_VERSION) {
+                    const { kept, dropped } = migrateOldBasket(entries);
+                    entries = kept;
+                    if (dropped) setTimeout(() => showToast(lang === 'ar' ? 'المنيو اتغير: شيلنا من السلة صنف فيه اختيارات مش موجودة دلوقتي. ضيفه تاني من فضلك.' : 'The menu changed. We removed an item with choices that are no longer available. Please add it again.'), 800);
+                }
                 return entries.flatMap(entry => {
                     const item = getItem(entry?.id);
                     if (!item || !Number.isSafeInteger(entry.qty) || entry.qty < 1) return [];
                     const source = entry.mods && typeof entry.mods === 'object' ? entry.mods : {};
                     const strings = value => Array.isArray(value) ? value.filter(v => typeof v === 'string') : [];
-                    const mods = normalizeModifiers({ ...source, sauces: strings(source.sauces), removed: strings(source.removed), extras: strings(source.extras), note: typeof source.note === 'string' ? source.note : '' });
+                    const mods = normalizeModifiers({ ...source, sauces: strings(source.sauces), removed: strings(source.removed), note: typeof source.note === 'string' ? source.note : '' });
                     mods.removed = mods.removed.filter(value => item.removables?.includes(value));
-                    mods.extras = mods.extras.filter(key => item.extras?.includes(key));
-                    const cheeseHalf = item.cheeseRow && CHEESE_LINE.find(key => mods.extras.includes(key));
-                    if (cheeseHalf) mods.extras = mods.extras.filter(key => key === cheeseHalf || !CHEESE_LINE.includes(key)); // pick one, like the window
                     // Baskets saved before 2026-12-09: main meals had no size (= medium), the diet meal came with basmati + veggies.
                     mods.size = item.sizeOptions ? (mods.size || (item.sizeOptions === 'medium' ? 'medium' : '')) : '';
                     mods.bread = item.breadOptions && ['syrian', 'french'].includes(mods.bread) ? mods.bread : '';
@@ -4837,7 +4877,7 @@
                         const dips = mods.sauces.filter(key => item.dipSauces.includes(key));
                         if (dips.length > DIP_LIMIT) return [];
                         mods.sauces = dips;
-                    } else mods.sauces = item.sauces ? [mods.sauces.find(key => item.sauces.includes(key)) || item.sauces[0]] : [];
+                    } else mods.sauces = item.sauces ? [mods.sauces.find(key => item.sauces.includes(key)) || defaultChoice(item)] : [];
                     return [{ id: item.id, qty: entry.qty, mods }];
                 });
             } catch (error) {
@@ -4932,6 +4972,13 @@
                 setCheckoutStatus(lang === 'ar' ? `اضغط «عدّل اختياراتك» وحدد العيش لـ ${name}.` : `Use “Edit choices” to choose bread for ${name}.`);
                 return;
             }
+            // Fries with a burger (bfr, 20) are sold with burgers only: one per burger in the basket.
+            const qtyOf = test => cart.reduce((sum, entry) => test(entry.id) ? sum + entry.qty : sum, 0);
+            const burgerIds = MENU.find(category => category.id === 'burgers').items.map(item => item.id);
+            if (qtyOf(id => id === 'bfr') > qtyOf(id => burgerIds.includes(id))) {
+                setCheckoutStatus(lang === 'ar' ? 'فرايز مع البرجر بتتطلب مع البرجر بس: واحدة لكل برجر.' : 'Fries with a Burger come with burgers only: one per burger.');
+                return;
+            }
             if (selectedPayment !== 'instapay') { setCheckoutStatus(lang === 'ar' ? 'اختار طريقة الدفع.' : 'Choose a payment method.'); return; }
             if (!['pickup', 'inside', 'outside'].includes(selectedService)) { setCheckoutStatus(lang === 'ar' ? 'اختار الاستلام أو التوصيل.' : 'Choose pickup or delivery.'); return; }
             if (selectedService === 'pickup') {
@@ -4980,7 +5027,6 @@
             mods = normalizeModifiers(mods);
             const parts = [];
             const separator = lang === 'ar' ? '، ' : ', ';
-            const describeExtra = key => `${extraRecord(key)[lang]} (+${formatMoney(extraRecord(key).price)})`;
             if (mods.bread) parts.push((lang === 'ar' ? 'العيش: ' : 'Bread: ') + (MODIFIER_LABELS[mods.bread]?.[lang] || mods.bread));
             if (mods.size) parts.push((lang === 'ar' ? 'الحجم: ' : 'Size: ') + (MODIFIER_LABELS[mods.size]?.[lang] || mods.size));
             if (mods.side) parts.push((lang === 'ar' ? 'السايد: ' : 'Side: ') + mods.side.split(' + ').map(key => MODIFIER_LABELS[key]?.[lang] || key).join(' + '));
@@ -4992,7 +5038,6 @@
                 parts.push((lang === 'ar' ? 'الصوص: ' : 'Sauce: ') + counted.join(separator));
             }
             if (mods.removed.length) parts.push((lang === 'ar' ? 'بدون: ' : 'No: ') + mods.removed.map(formatChoiceLabel).join(separator));
-            if (mods.extras.length) parts.push((lang === 'ar' ? 'إضافات: ' : 'Extras: ') + mods.extras.map(describeExtra).join(separator));
             if (mods.note) parts.push((lang === 'ar' ? 'ملاحظة: ' : 'Note: ') + mods.note);
             return parts.join(joiner);
         }
@@ -5107,7 +5152,6 @@
         let selectedSauces = new Set();
         let selectedDips = []; // wing dips: a list, because the same sauce may be picked twice
         let selectedRemoved = new Set();
-        let selectedExtras = new Set();
         let customComment = '';
         let selectedBase = '';
         let selectedSideDish = '';
@@ -5125,11 +5169,10 @@
             modalReturnFocus = document.activeElement;
             currentItemId = id;
             modalQty = existing?.qty || 1;
-            selectedSauce = item.sauces ? (saved.sauces[0] || item.sauces[0]) : '';
+            selectedSauce = item.sauces ? (saved.sauces[0] || defaultChoice(item)) : '';
             selectedSauces = new Set(item.multiSauceOptions ? saved.sauces : []);
             selectedDips = item.dipSauces ? saved.sauces.filter(key => item.dipSauces.includes(key)).slice(0, DIP_LIMIT) : [];
             selectedRemoved = new Set(saved.removed);
-            selectedExtras = new Set(saved.extras);
             customComment = saved.note;
             const sides = saved.side.split(' + ');
             selectedBase = item.sideOptions ? sides[0] : '';
@@ -5214,9 +5257,9 @@
                 });
                 html += `</div></div>`;
             } else if (item.sauces && item.sauces.length) {
-                const sauceTitle = ['chi', 'che'].includes(currentItemId)
-                    ? (lang === 'ar' ? 'اختار النوع (مطلوب)' : 'Choose Type (Required)')
-                    : (lang === 'ar' ? 'اختار الصوص' : 'Choose Your Sauce');
+                const sauceTitle = ownRecord(SAUCES, item.sauces[0])
+                    ? `<span>${lang === 'ar' ? 'اختار الصوص' : 'Choose Your Sauce'}</span><span class="choice-badge">${lang === 'ar' ? 'مجاناً' : 'Free'}</span>`
+                    : (lang === 'ar' ? 'اختار النوع (مطلوب)' : 'Choose Type (Required)');
                 html += `<div class="mod-section">
       <div class="mod-section-title">${sauceTitle}</div>
       <div class="sauce-opts-grid">`;
@@ -5245,30 +5288,8 @@
                 html += `</div></details>`;
             }
 
-            if (item.extras && item.extras.length) {
-                html += `<div class="mod-section">
-      <div class="mod-section-title"><span>${lang === 'ar' ? 'زوّد المزاج' : 'Make it extra'}</span><span class="choice-optional">${lang === 'ar' ? 'اختياري' : 'Optional'}</span></div>
-      <div class="mod-opts">`;
-                item.extras.forEach(e => {
-                    if (item.cheeseRow && e === CHEESE_LINE[1]) return; // shown inside the cheese row
-                    if (item.cheeseRow && e === CHEESE_LINE[0]) {
-                        html += `<div class="mod-opt-pair" role="group" aria-label="${esc(CHEESE_LINE_NAME[lang])}">
-        <div class="mod-opt-pair-head"><div class="mod-opt-name">${esc(CHEESE_LINE_NAME[lang])}</div><div class="mod-opt-price">+${formatMoney(extraRecord(e).price)}</div></div>
-        <div class="sauce-opts-grid">${CHEESE_LINE.map(key => `<div class="sauce-opt" data-choice-kind="extra" data-choice-value="${esc(key)}" onclick="toggleExtra('${key}')"><div class="sauce-radio"></div><div class="sauce-opt-name">${esc(choiceRecord(key)[lang])}</div></div>`).join('')}</div>
-      </div>`;
-                        return;
-                    }
-                    const p = extraRecord(e).price;
-                    html += `<div class="mod-opt" data-choice-kind="extra" data-choice-value="${esc(e)}" onclick="toggleExtra('${e}')">
-        <div class="mod-opt-left">
-          <div class="mod-opt-check"></div>
-          <div class="mod-opt-name">${esc(extraRecord(e)[lang])}</div>
-        </div>
-        <div class="mod-opt-price${p ? '' : ' free'}">${p ? '+' + formatMoney(p) : (lang === 'ar' ? 'مجاناً' : 'Free')}</div>
-      </div>`;
-                });
-                html += `</div></div>`;
-            }
+            // Owner 2026-12-14: dishes offer no paid extras here; they are bought as add-ons.
+            if (!MENU.find(category => category.id === 'sides').items.some(addOnItem => addOnItem.id === id)) html += `<p class="mod-section mod-addons-note">${lang === 'ar' ? 'للإضافات، اختار من قسم «الإضافات» في المنيو.' : 'For extras, choose from the Add-ons section of the menu.'}</p>`;
 
             html += `<details class="mod-section mod-accordion">
             <summary class="mod-section-title"><span>${lang === 'ar' ? 'أي ملاحظات؟' : 'Any special requests?'}</span><span class="choice-optional">${lang === 'ar' ? 'اختياري' : 'Optional'}</span></summary>
@@ -5299,7 +5320,7 @@
             document.querySelectorAll('#modal-body [data-choice-kind]').forEach(control => {
                 const value = control.dataset.choiceValue;
                 const kind = control.dataset.choiceKind;
-                const selected = kind === 'sauce' ? selectedSauces.has(value) : kind === 'remove' ? selectedRemoved.has(value) : kind === 'extra' ? selectedExtras.has(value) : selectedSauce === value;
+                const selected = kind === 'sauce' ? selectedSauces.has(value) : kind === 'remove' ? selectedRemoved.has(value) : selectedSauce === value;
                 control.classList.toggle(control.classList.contains('sauce-opt') ? 'sel' : 'selected', selected); // pills mark with 'sel', rows with 'selected'
             });
             ['small', 'medium', 'large'].forEach(size => document.getElementById('size-' + size)?.classList.toggle('selected', selectedSize === size));
@@ -5402,16 +5423,6 @@
             else selectedRemoved.delete(item);
         }
 
-        function toggleExtra(key) {
-            if (selectedExtras.has(key)) selectedExtras.delete(key);
-            else {
-                selectedExtras.add(key);
-                // The printed cheese line is this OR that, so picking one half drops the other.
-                if (getItem(currentItemId)?.cheeseRow && CHEESE_LINE.includes(key)) CHEESE_LINE.forEach(other => other !== key && selectedExtras.delete(other));
-            }
-            updateModalTotal(); // re-marks every option from the state
-        }
-
         function changeModalQty(d) {
             modalQty = Math.max(1, modalQty + d);
             document.getElementById('modal-qty-num').textContent = modalQty;
@@ -5421,7 +5432,7 @@
 
         function updateModalTotal() {
             if (!getItem(currentItemId)) return;
-            const t = unitPrice({ id: currentItemId, mods: { size: selectedSize, extras: [...selectedExtras] } }) * modalQty;
+            const t = unitPrice({ id: currentItemId, mods: { size: selectedSize } }) * modalQty;
             document.getElementById('modal-total').textContent = formatMoney(t);
             prepareCustomizeControls();
         }
@@ -5450,7 +5461,6 @@
                 size: selectedSize,
                 sauces: item.multiSauceOptions ? [...selectedSauces] : item.dipSauces ? selectedDips : [selectedSauce].filter(Boolean),
                 removed: [...selectedRemoved],
-                extras: [...selectedExtras],
                 side: [selectedBase, selectedSideDish].filter(Boolean).join(' + '),
                 note: document.getElementById('custom-comment') ? document.getElementById('custom-comment').value.trim() : ''
             });
@@ -5557,23 +5567,24 @@
         // ═══════════════════════ RENDER ═══════════════════════
         // Add an ID only after its replacement image has been delivered and checked.
         const RENEWED_FOOD_IDS = new Set(MENU.flatMap(category => category.items.map(item => item.id)));
+        const FOOD_IMAGE_ALIASES = { bfr: 'fr3' }; // fries with a burger use the fries box photo
         function getFoodImage(id) {
+            id = FOOD_IMAGE_ALIASES[id] || id;
             return RENEWED_FOOD_IDS.has(id) ? `images/renewal/${id}.webp` : `images/${id}.jpg`;
         }
 
         // The static copy of what these two render lives in this file; see scripts/prerender-menu.mjs.
         function renderBS() {
-            const bsItems = [];
-            for (const cat of MENU) for (const it of cat.items) if (BS_IDS.includes(it.id)) bsItems.push(it);
+            const bsItems = BS_IDS.map(getItem).filter(Boolean);
             const grid = document.getElementById('bs-grid');
             if (!grid) return;
             grid.className = 'card-grid';
             const catIcon = (id) => { for (const c of MENU) for (const it of c.items) if (it.id === id) return c.icon; return '🍽️'; };
-            grid.innerHTML = bsItems.slice(0, 3).map(it => {
+            grid.innerHTML = bsItems.map(it => {
                 const name = typeof it.name === 'object' ? it.name[lang] : it.name;
                 const desc = it.desc ? (typeof it.desc === 'object' ? it.desc[lang] : it.desc) : '';
                 const pnote = it.priceNote ? (typeof it.priceNote === 'object' ? it.priceNote[lang] : it.priceNote) : '';
-                const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions || it.dipSauces;
+                const hasCustom = it.sauces || it.removables || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions || it.dipSauces;
                 const btnLabel = hasCustom ? (lang === 'ar' ? 'تخصيص + إضافة' : 'Customize + Add') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
                 const icon = catIcon(it.id);
                 return `<div class="icard fi">
@@ -5586,7 +5597,7 @@
     <h3 class="icard-name">${name}</h3>
     ${desc ? `<div class="icard-desc">${desc}</div>` : ''}
     ${pnote ? `<div class="icard-pnote">📏 ${pnote}</div>` : ''}
-    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${choiceRecord(s)[lang]}</span>`).join('')}</div>` : ''}
+    ${it.sauces && !ownRecord(SAUCES, it.sauces[0]) ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${choiceRecord(s)[lang]}</span>`).join('')}</div>` : ''}
     <div class="icard-footer">
       <div class="icard-price">${it.price} <small>${currencyLabel()}</small></div>
       <button class="icard-btn" id="bs-btn-${it.id}" data-has-custom="${hasCustom ? 'true' : 'false'}"
@@ -5614,7 +5625,7 @@
                         const name = typeof it.name === 'object' ? it.name[lang] : it.name;
                         const desc = it.desc ? (typeof it.desc === 'object' ? it.desc[lang] : it.desc) : '';
                         const pnote = it.priceNote ? (typeof it.priceNote === 'object' ? it.priceNote[lang] : it.priceNote) : '';
-                        const hasCustom = it.sauces || it.removables || it.extras || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions || it.dipSauces;
+                        const hasCustom = it.sauces || it.removables || it.sideOptions || it.sizeOptions || it.multiSauceOptions || it.breadOptions || it.dipSauces;
                         const btnLabel = hasCustom ? (lang === 'ar' ? 'تخصيص + إضافة' : 'Customize + Add') : (lang === 'ar' ? 'أضف للسلة' : 'Add to Cart');
                         return `<div class="icard fi">
   <div class="icard-img">
@@ -5630,7 +5641,7 @@
       ${it.tags.includes('spicy') ? `<span class="itag itag-r">🌶️ ${lang === 'ar' ? 'حار' : 'Spicy'}</span>` : ''}
       ${it.tags.includes('new') ? `<span class="itag itag-g">🆕 ${lang === 'ar' ? 'جديد' : 'New'}</span>` : ''}
     </div>
-    ${it.sauces ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${choiceRecord(s)[lang]}</span>`).join('')}</div>` : ''}
+    ${it.sauces && !ownRecord(SAUCES, it.sauces[0]) ? `<div class="icard-sauce-row">${it.sauces.map(s => `<span class="spill">${choiceRecord(s)[lang]}</span>`).join('')}</div>` : ''}
     ${pnote ? `<div class="icard-pnote">📏 ${pnote}</div>` : ''}
     <div class="icard-footer">
       <div class="icard-price">${it.price} <small>${currencyLabel()}</small></div>
@@ -5840,7 +5851,7 @@
             });
         }
 
-        cart = restoreSavedCart(_savedCart);
+        cart = restoreSavedCart(_savedCart, sessionStorage.getItem('menshos_cart_version'));
 
         selectPayment('instapay');
 
@@ -5898,10 +5909,13 @@
         // Handle bfcache: when Chrome/Safari restores the page from the
         // back-forward cache, scrollRestoration='manual' is not always honoured.
         window.addEventListener('pageshow', function(e) {
-            if (e.persisted) { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); }
+            if (!e.persisted) return;
+            if (location.hash.length > 1) scrollToHash(location.hash, 'instant');
+            else window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
         }, { once: false });
 
-        setTimeout(() => { initFade(); initSpy(); }, 80);
+        // A shared link such as /#sec-wawshi: the browser's own jump hides the heading under the header, so redo it.
+        setTimeout(() => { initFade(); initSpy(); if (location.hash.length > 1) scrollToHash(location.hash, 'instant'); }, 80);
 
         // Live validation on all order fields
         ['pickup-time','pickup-name','pickup-phone','custom-gate-val',
@@ -5911,6 +5925,27 @@
             if (el) el.addEventListener('input', validateOrder);
         });
 
+        // Scrolls to a section by its "#id", below the fixed header (and the category bar inside the menu).
+        function scrollToHash(hash, behavior) {
+            if (hash === '#top') {
+                window.scrollTo({ top: 0, behavior: behavior });
+                return;
+            }
+            var target = document.getElementById(hash.slice(1));
+            if (!target) return;
+            if (target.classList.contains('cat-block')) setCategoryOpen(target, true);
+            var headerH = (document.querySelector('header') || {}).offsetHeight || 0;
+            var menuNav = document.querySelector('.menu-nav');
+            var navH = menuNav ? menuNav.offsetHeight : 0;
+            // The category bar is sticky: once it is stuck, its own position is "wherever you are",
+            // so measure from the menu content that follows it instead.
+            if (target === menuNav) target = document.getElementById('menu-body');
+            // Only add sticky menu-nav offset when it's actually visible (in menu section)
+            var inMenu = target.id === 'menu-body' || target.closest('#menu-body') !== null || target.id.startsWith('sec-');
+            var offset = headerH + (inMenu ? navH : 0) + 8;
+            var top = target.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top: Math.max(0, top), behavior: behavior });
+        }
         // Intercept all hash anchor clicks: smooth-scroll without writing hash to URL.
         // This prevents the hash from surviving a refresh and causing mid-page load.
         document.querySelectorAll('a[href^="#"]').forEach(function(link) {
@@ -5918,24 +5953,7 @@
                 var hash = this.getAttribute('href');
                 if (!hash || hash === '#') return;
                 e.preventDefault();
-                if (hash === '#top') {
-                    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-                    return;
-                }
-                var target = document.querySelector(hash);
-                if (!target) return;
-                if (target.classList.contains('cat-block')) setCategoryOpen(target, true);
-                var headerH = (document.querySelector('header') || {}).offsetHeight || 0;
-                var menuNav = document.querySelector('.menu-nav');
-                var navH = menuNav ? menuNav.offsetHeight : 0;
-                // The category bar is sticky: once it is stuck, its own position is "wherever you are",
-                // so measure from the menu content that follows it instead.
-                if (target === menuNav) target = document.getElementById('menu-body');
-                // Only add sticky menu-nav offset when it's actually visible (in menu section)
-                var inMenu = target.id === 'menu-body' || target.closest('#menu-body') !== null || target.id.startsWith('sec-');
-                var offset = headerH + (inMenu ? navH : 0) + 8;
-                var top = target.getBoundingClientRect().top + window.scrollY - offset;
-                window.scrollTo({ top: Math.max(0, top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+                scrollToHash(hash, matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
             });
         });
 

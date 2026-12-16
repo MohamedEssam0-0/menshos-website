@@ -7,7 +7,7 @@
 //   node scripts/prerender-menu.mjs           rewrite the static menu in index.html
 //   node scripts/prerender-menu.mjs --check   exit 1 if the static menu in index.html is stale (Netlify runs this)
 //
-// Run it after changing MENU, SAUCES, EXTRAS, BS_IDS, getFoodImage or the renderBS/renderMenu templates.
+// Run it after changing MENU, SAUCES, ADD_ONS, BS_IDS, getFoodImage or the renderBS/renderMenu templates.
 // Node built-ins only: no packages.
 
 import fs from 'node:fs';
@@ -25,7 +25,7 @@ const TARGETS = [
     { id: 'menu-tabs' },
     { id: 'menu-body' },
 ];
-const EXPECTED = { categories: 16, cards: 80, bestsellers: 3 };
+const EXPECTED = { categories: 16, cards: 80, bestsellers: 5 };
 
 const fail = message => { console.error(`prerender-menu: ${message}`); process.exit(1); };
 const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
